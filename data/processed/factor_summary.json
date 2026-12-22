@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T13:41:40.348491+00:00",
+  "generated_at_utc": "2026-12-22T13:53:15.708365+00:00",
   "price_source": "Naver Finance (KRX 000660)",
   "window_6m": {
     "start": "2026-06-22",
@@ -21,7 +21,7 @@
     "latest_ma60": 1323350.0,
     "latest_rsi14": 45.5,
     "latest_realized_vol_20d_ann_pct": 79.7,
-    "latest_adr_krw_equiv": 1758125.0,
+    "latest_adr_krw_equiv": 1758782.0,
     "latest_adr_premium_pct": 50.3
   },
   "flows_6m": {
@@ -256,7 +256,7 @@
       "n_10d": 102,
       "ic_10d": 0.158,
       "p_10d": 0.1092,
-      "latest_value": 50.267
+      "latest_value": 50.323
     },
     {
       "factor": "SOX_ret_20d",
@@ -671,10 +671,10 @@
   ],
   "news_summary": {
     "total": 125,
-    "positive": 7,
-    "negative": 26,
-    "mixed": 0,
-    "neutral": 92,
+    "positive": 6,
+    "negative": 33,
+    "mixed": 1,
+    "neutral": 85,
     "by_category": {
       "CapEx/Supply": {
         "total": 6,
@@ -682,9 +682,9 @@
         "negative": 0
       },
       "Competitor": {
-        "total": 10,
+        "total": 11,
         "positive": 1,
-        "negative": 2
+        "negative": 5
       },
       "Earnings/Financials": {
         "total": 1,
@@ -692,49 +692,49 @@
         "negative": 0
       },
       "Flows/Ratings": {
-        "total": 8,
+        "total": 6,
         "positive": 2,
-        "negative": 2
-      },
-      "General": {
-        "total": 42,
-        "positive": 0,
-        "negative": 9
-      },
-      "HBM/AI/Nvidia": {
-        "total": 33,
-        "positive": 4,
         "negative": 1
       },
-      "Policy/Geopolitics": {
-        "total": 25,
+      "General": {
+        "total": 41,
         "positive": 0,
-        "negative": 12
+        "negative": 8
+      },
+      "HBM/AI/Nvidia": {
+        "total": 34,
+        "positive": 3,
+        "negative": 4
+      },
+      "Policy/Geopolitics": {
+        "total": 26,
+        "positive": 0,
+        "negative": 15
       }
     },
-    "tone_balance": -0.576
+    "tone_balance": -0.692
   },
   "tactical_score": {
-    "composite": -42.4,
+    "composite": -43.8,
     "regime": "防御偏空 / 左侧筑底观察 (Defensive Bearish)",
     "pillars": {
       "trend_price": -16.0,
       "volume_volatility": -6.0,
       "flows_buyback": -6.9,
       "cross_asset_adr": 1.4,
-      "news_policy": -14.9
+      "news_policy": -16.3
     }
   },
   "conservative_envelope": {
     "daily_vol_20d_pct": 5.02,
-    "horizon_1m_bear_krw": 858000.0,
-    "horizon_1m_base_low_krw": 989000.0,
-    "horizon_1m_base_high_krw": 1252000.0,
-    "horizon_1m_bull_krw": 1383000.0,
-    "horizon_3m_bear_krw": 641000.0,
-    "horizon_3m_base_low_krw": 891000.0,
-    "horizon_3m_base_high_krw": 1346000.0,
-    "horizon_3m_bull_krw": 1550000.0,
+    "horizon_1m_bear_krw": 856000.0,
+    "horizon_1m_base_low_krw": 987000.0,
+    "horizon_1m_base_high_krw": 1250000.0,
+    "horizon_1m_bull_krw": 1381000.0,
+    "horizon_3m_bear_krw": 638000.0,
+    "horizon_3m_base_low_krw": 888000.0,
+    "horizon_3m_base_high_krw": 1343000.0,
+    "horizon_3m_bull_krw": 1548000.0,
     "key_support_1_krw": 1003000.0,
     "key_resistance_ma20_krw": 1207000.0,
     "key_resistance_ma60_krw": 1323000.0

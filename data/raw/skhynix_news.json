@@ -6,7 +6,7 @@
     "title": "Nvidia, AMD, Micron, SK Hynix, SanDisk stocks fall: how will US chip curbs hit them? - Invezz",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZTVmZU9mZmFnOERJeDNGT2d4SmROQVhSQTJYaHNZZFVUT2tLeXZXQnVHVllwQUd3Z0VVQ0dIazBBbi0yQlJyWndndVB0bW9uMFdvOWo0UFFic3FXMTdrMFZobkxJT3o4UUkwWk03U05LbHl0UENuOFdUclU0TFJfdlVCVWZ0YTF6b2tERGpzdWloWlVoUGxqY1B0QTFPaFo1Nm9aOTdwZTVxLU55bnI3SDJsWjh6MmVFLVZ0WA?oc=5",
     "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "micron",
       "nvidia"
@@ -61,7 +61,7 @@
     "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0l0OG11TGhubVhteWRqRDh4NDRJUDU5Q3pxLTd0LWs4bFFDRjBwNkNpUFdudEd6S205SHB0eklwV3J2WXhLbWZuVmpqMEttOXFNcmhnS19oRV9LNmRHVU1TRVBib19CLU82LUtGT1NwTE5LWmhYcm12S1BsMUFWRVYwZlhrS2hzaEN4N2JCUGRPdDJsSXY5TQ?oc=5",
     "category": "Competitor",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "china",
       "samsung",
@@ -75,7 +75,7 @@
     "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5",
     "category": "Competitor",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "china",
       "samsung",
@@ -86,8 +86,8 @@
     "published_utc": "2026-12-22T12:01:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "매경이코노미",
-    "title": "병오년 빛낸 ‘올해의 CEO’ 50인",
-    "link": "https://n.news.naver.com/mnews/article/024/0000110526",
+    "title": "수출 1조달러 시대 연 반도체 투톱",
+    "link": "https://n.news.naver.com/mnews/article/024/0000110525",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -96,8 +96,8 @@
     "published_utc": "2026-12-22T12:01:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "매경이코노미",
-    "title": "수출 1조달러 시대 연 반도체 투톱",
-    "link": "https://n.news.naver.com/mnews/article/024/0000110525",
+    "title": "병오년 빛낸 ‘올해의 CEO’ 50인",
+    "link": "https://n.news.naver.com/mnews/article/024/0000110526",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -120,19 +120,6 @@
     "publisher": "대한경제",
     "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증 - 대한경제",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4VU9Pc05JSk5aR3l5WVkyeHhpS0E0Q1luNFZTM1pJejZtWWlNdlF4Q3loU1NCN1ViZ0szQk5BNmtmekE4OE9vZ0pDeWkwYWNTd1lfY3JvSHNOMnNBNmNsbEpMOTFrVENKcm1pdVJpR0xkWm8x?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai",
-      "메모리"
-    ]
-  },
-  {
-    "published_utc": "2026-12-22T11:49:06+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "글로벌이코노믹",
-    "title": "SK하이닉스, ‘AI칩+메모리’ 실전 검증 거점 美에 만든다 - 글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGlRQk9CWTJ2Q0JzMmtZTUV4SmUxNDN1ckhVcVdjVEhxZjB3Y09mWk5xZUgwOHNkcndNN2U1OVlETF92RW9Fd2VaZkVhSHIyVEVBUFlYMTFRbWppQko0OTVDQnl2ekRUTDhWMkVKY3FMTkdHVDNUNlF3dlRIdEdHOWJkVkQ?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
@@ -193,7 +180,7 @@
     "title": "Memory Stocks Micron, SanDisk, and SK Hynix Are Falling in Pre-Market Today — Here’s Why - TipRanks",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc05nRWxzVG02VDJWeldlWnRkNXFER3VLWlZRekxjR1FuUEFvVWFnYzZsSmUwUVRGMnV5bzlKS0JPUFdBeXItV2xXVFRnOVZHbGJzLW9PUHdjNVVNSWVmRkdoa0hKWnZVenFyOG16MzhwWHpnaHBveWZvWkkxTkNFNmhVd0l6TzdqMmRaa1F2MTZXOXUyZTlicGNXRUlXZkdWbmY3My1ETWNVbi16RW4tOWdwUm9VZw?oc=5",
     "category": "Competitor",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "micron"
     ]
@@ -212,7 +199,7 @@
     "published_utc": "2026-12-22T11:14:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "한국경제TV",
-    "title": "삼전닉스 무너질 때 현대차는 웃었다…엇갈린 주가, 왜 [주식R]",
+    "title": "전날 15% 폭등한 현대차, 하루 더 올랐다…32만원 넘보는 이유 [주식R...",
     "link": "https://n.news.naver.com/mnews/article/215/0001277175",
     "category": "General",
     "tone": "Neutral",
@@ -500,9 +487,9 @@
   {
     "published_utc": "2026-12-22T09:08:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
-    "title": "삼전닉스 휘청…코스피 5100선 '도돌이표'",
-    "link": "https://n.news.naver.com/mnews/article/374/0000550873",
+    "publisher": "한국경제",
+    "title": "'호남 팹' 전력·용수시설, 내년에 첫삽",
+    "link": "https://n.news.naver.com/mnews/article/015/0005368678",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -510,9 +497,9 @@
   {
     "published_utc": "2026-12-22T09:08:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "'호남 팹' 전력·용수시설, 내년에 첫삽",
-    "link": "https://n.news.naver.com/mnews/article/015/0005368678",
+    "publisher": "SBS Biz",
+    "title": "삼전닉스 휘청…코스피 5100선 '도돌이표'",
+    "link": "https://n.news.naver.com/mnews/article/374/0000550873",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -586,8 +573,8 @@
     "published_utc": "2026-12-22T08:45:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "매일경제",
-    "title": "20일 중 18일 주가 같은 방향 … 삼전닉스 동조화 더 심해졌다",
-    "link": "https://n.news.naver.com/mnews/article/009/0005781466",
+    "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세",
+    "link": "https://n.news.naver.com/mnews/article/009/0005781465",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -596,18 +583,8 @@
     "published_utc": "2026-12-22T08:45:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "매일경제",
-    "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세",
-    "link": "https://n.news.naver.com/mnews/article/009/0005781465",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-22T08:41:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "삼성·하이닉스도 장비 확보 '비상'",
-    "link": "https://n.news.naver.com/mnews/article/015/0005368622",
+    "title": "20일 중 18일 주가 같은 방향 … 삼전닉스 동조화 더 심해졌다",
+    "link": "https://n.news.naver.com/mnews/article/009/0005781466",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -623,6 +600,16 @@
     "matched_keywords": [
       "외국인"
     ]
+  },
+  {
+    "published_utc": "2026-12-22T08:41:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "돈 주고도 제때 못 구한다니…잘나가던 삼전닉스에 무슨 일?",
+    "link": "https://n.news.naver.com/mnews/article/015/0005368622",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-22T08:40:07+00:00",
@@ -700,16 +687,6 @@
   {
     "published_utc": "2026-12-22T08:26:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "서울경제",
-    "title": "[단독]업비트 싱가포르, 무기한 선물 ‘실험’ 나선다",
-    "link": "https://n.news.naver.com/mnews/article/011/0004695550",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-22T08:26:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "뉴스1",
     "title": "&quot;품귀라던 D램 내년엔 공급과잉&quot;…삼전닉스 급락 속 엇갈린 전망",
     "link": "https://n.news.naver.com/mnews/article/421/0009359986",
@@ -718,6 +695,16 @@
     "matched_keywords": [
       "d램"
     ]
+  },
+  {
+    "published_utc": "2026-12-22T08:26:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "서울경제",
+    "title": "[단독]업비트 싱가포르, 무기한 선물 ‘실험’ 나선다",
+    "link": "https://n.news.naver.com/mnews/article/011/0004695550",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-22T08:26:00+00:00",
@@ -798,18 +785,6 @@
   {
     "published_utc": "2026-12-22T08:01:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "YTN",
-    "title": "'산타 랠리' 기대감에 찬물?...미 반도체 규제 강화 파장 주목 [이슈 ...",
-    "link": "https://n.news.naver.com/mnews/article/052/0002450493",
-    "category": "Policy/Geopolitics",
-    "tone": "Negative",
-    "matched_keywords": [
-      "규제"
-    ]
-  },
-  {
-    "published_utc": "2026-12-22T08:01:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "전자신문",
     "title": "마이크론, HBM 발열 해결'SiC' 카드 꺼냈다",
     "link": "https://n.news.naver.com/mnews/article/030/0003499792",
@@ -823,12 +798,14 @@
   {
     "published_utc": "2026-12-22T08:01:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "연합뉴스TV",
-    "title": "코스피, 5,170선 하락 마감…반도체주 흔들",
-    "link": "https://n.news.naver.com/mnews/article/422/0000938843",
-    "category": "General",
+    "publisher": "YTN",
+    "title": "'산타 랠리' 기대감에 찬물?...미 반도체 규제 강화 파장 주목 [이슈 ...",
+    "link": "https://n.news.naver.com/mnews/article/052/0002450493",
+    "category": "Policy/Geopolitics",
     "tone": "Negative",
-    "matched_keywords": []
+    "matched_keywords": [
+      "규제"
+    ]
   },
   {
     "published_utc": "2026-12-22T08:01:00+00:00",
@@ -850,6 +827,16 @@
     "link": "https://n.news.naver.com/mnews/article/030/0003499790",
     "category": "General",
     "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-22T08:01:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "연합뉴스TV",
+    "title": "코스피, 5,170선 하락 마감…반도체주 흔들",
+    "link": "https://n.news.naver.com/mnews/article/422/0000938843",
+    "category": "General",
+    "tone": "Negative",
     "matched_keywords": []
   },
   {
@@ -905,18 +892,6 @@
   {
     "published_utc": "2026-12-22T07:47:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "머니투데이",
-    "title": "&quot;너무 싸&quot; 개미 '연말 반등' 베팅…외국인 7조 폭탄, ETF가 절반 받았...",
-    "link": "https://n.news.naver.com/mnews/article/008/0005458957",
-    "category": "Flows/Ratings",
-    "tone": "Positive",
-    "matched_keywords": [
-      "외국인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-22T07:47:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "조세일보",
     "title": "코스피, 美 반도체 수출통제에 2.2% 급락 마감…외인 1.1조원 순매도",
     "link": "https://n.news.naver.com/mnews/article/123/0002396745",
@@ -925,6 +900,18 @@
     "matched_keywords": [
       "수출통제",
       "순매도"
+    ]
+  },
+  {
+    "published_utc": "2026-12-22T07:47:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "머니투데이",
+    "title": "&quot;너무 싸&quot; 개미 '연말 반등' 베팅…외국인 7조 폭탄, ETF가 절반 받았...",
+    "link": "https://n.news.naver.com/mnews/article/008/0005458957",
+    "category": "Flows/Ratings",
+    "tone": "Positive",
+    "matched_keywords": [
+      "외국인"
     ]
   },
   {
@@ -975,6 +962,16 @@
   {
     "published_utc": "2026-12-22T07:35:00+00:00",
     "source_feed": "NaverStockNews",
+    "publisher": "YTN",
+    "title": "코스피, 2%대 하락 마감...코스닥도 2%가량 약세",
+    "link": "https://n.news.naver.com/mnews/article/052/0002450462",
+    "category": "General",
+    "tone": "Negative",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-22T07:35:00+00:00",
+    "source_feed": "NaverStockNews",
     "publisher": "뉴시스",
     "title": "中, 美 반도체 규제에 메모리업체 소집…대응 검토",
     "link": "https://n.news.naver.com/mnews/article/003/0014400464",
@@ -984,16 +981,6 @@
       "규제",
       "메모리"
     ]
-  },
-  {
-    "published_utc": "2026-12-22T07:35:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "YTN",
-    "title": "코스피, 2%대 하락 마감...코스닥도 2%가량 약세",
-    "link": "https://n.news.naver.com/mnews/article/052/0002450462",
-    "category": "General",
-    "tone": "Negative",
-    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-22T07:31:00+00:00",
@@ -1042,6 +1029,20 @@
     "tone": "Negative",
     "matched_keywords": [
       "수출통제"
+    ]
+  },
+  {
+    "published_utc": "2026-12-22T06:47:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "경향신문",
+    "title": "“삼성전자, 내년 HBM 1위 전망”…HBM 경쟁 구도 바뀌나 - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGthcnJiLXZGejlfRWdFQzFjMlZLamU1NjA0b3N2NDJNUHdDY3pqeHUyTWd1RzRoSlM0N0tNUW14YkdFV1U1clA5NFR1Zi0zT3E4SE5EVHh1UdIBX0FVX3lxTE5QbVlQY1FSQVFpOWF0NWtBVjMwYlZMRHF2WEtBVmc5ZkFJd04tTmpPdGFjSFZ0TG0zRk9LdUJvZzVxYS11ZFh6V0J3MThHV1lOYzlWVGtFalFGTkFlQ01r?oc=5",
+    "category": "Competitor",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "hbm",
+      "경쟁",
+      "삼성전자"
     ]
   },
   {
@@ -1097,40 +1098,6 @@
     ]
   },
   {
-    "published_utc": "2026-12-22T05:37:25+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "마켓인",
-    "title": "SK하닉, 실리콘밸리에 AI 테스트베드 구축 - 마켓인",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Pemx5YmFpMjFsLXN2c0ljVkgwRlo0MEROUGhKN2otN1gxTVI3SE45VWZpblZ6WkFBT2JTelNuS0hFeGwxd2NtV2Fwd0tHRThMa0JmUVhBU3MxamRjanhQUmVUNGtXSjdjX2FFSTRXUXpWWlU?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai"
-    ]
-  },
-  {
-    "published_utc": "2026-12-22T05:33:13+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "에너지경제신문",
-    "title": "올해 외인 순매도 85%는 삼전·하닉…‘반도체 코스피’ 1년[2026 증시 결산] - 에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56Mm1jQ2kwZXBNVWNvVXFVbHRFSl9lakp0ZmwxMW81NU9iS1M4VkxtbmRoaHpaaGs4QVZFeGh4TVplZFFwWGM1SHRXVC1Dc1FNSW5FeTZfc1U3TU0?oc=5",
-    "category": "Flows/Ratings",
-    "tone": "Negative",
-    "matched_keywords": [
-      "순매도"
-    ]
-  },
-  {
-    "published_utc": "2026-12-22T05:14:55+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Investing.com",
-    "title": "Why is SK Hynix stock dropping today? - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3lid21jdGYwRmwxdy1jYmtOTmRFWVpaVW54MS1BT2tOZUVHUGlFQXlnWU15a3oycXpTSjRzSjB4NGlFNWNRSnRFRmY5eVVFVXhtSVFicWFSekJpUFd4aHFiMnNvalFWMjRlR3B6a0tBSjl1OGFudG9jQ0xhdzZfWEtfTGZXTEs4UHZLbzdzSEtnMTlKanU4elVuYkR6Tnc?oc=5",
-    "category": "General",
-    "tone": "Negative",
-    "matched_keywords": []
-  },
-  {
     "published_utc": "2026-12-22T05:12:31+00:00",
     "source_feed": "GoogleNews-Policy",
     "publisher": "Invezz",
@@ -1172,7 +1139,7 @@
     "title": "Korean chipmakers brace for tighter US curbs on China - Aju Press",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Id1Y5ZFF2V1RLZW9scGZESWtuVU1pUEI2MkpzY0g2dXVaWmVicGpPZ2hCZ2lxaWEwRU82V3FTVEtIZUZhTkpiQWxJcU5NTXpvS0tqRkVFTDRYUVU?oc=5",
     "category": "Policy/Geopolitics",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "china"
     ]
@@ -1184,7 +1151,7 @@
     "title": "[News] HBM Profit Share at Samsung, SK hynix Reportedly to Fall Below 10% in 2026: Will 2027 Mark a Turning Point? - TrendForce",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbXZxNUZvMWkxbmpQOXF1WVRqTXNvdEVQUkxBQm1kWUVMN1ZHZ2ZOYW9jMzdET2h0RXlMUVRSWXAweEZQQlZWaHktem5TeXVlQ3lMNzFwSEdOOWl5TWRKaFRRT3VFaWozVWhtWDFzeEliMEpSakpNTEdBSjNOZm10WExYZFcyaEh1T1JyUGFvX0I5VnJ6UW93bzBRUlAydmhlU0xzTkpDX00wa0tfQXctc1VHcHhTY1ZzWU10RzBfbE5XM2I0UVpPdm5WZnRqRWRaaXdObWh2LWNXR1hfcHBCWnB3MzgxZ3gyNjJBbw?oc=5",
     "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
+    "tone": "Mixed",
     "matched_keywords": [
       "hbm",
       "samsung"
@@ -1197,7 +1164,7 @@
     "title": "SK Hynix and the Kospi slide as Asia sells AI chip stocks while Wall Street rises - Startup Fortune",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1hFX2Y4djgxQnpZdWY2MUtaeERFVnJsTVljUWxPR2pDczU5WUFScnZIUzZ0cmV4WFBjZ2NCZ2dMcGhIc0RDYWJpMnBxQ0lxeUxNR2x5aUpmcGxqRnVQMm1RVUMxa0RzNzIydl9jemJscUtSZjBkandkMVZRRTU1R2g4bjlTbnlFaVdDbTJTaFlIZTBEd3Q3bU16NEhuZnNRbnFLT0JZVE90REJET1E?oc=5",
     "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "ai"
     ]
@@ -1216,13 +1183,37 @@
     ]
   },
   {
+    "published_utc": "2026-12-22T01:47:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "뉴스핌",
+    "title": "SK하이닉스, 美 4개 부문 사업계획 하나로…커스텀 HBM 시대 대응 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VS3dkZUVCTWVkV21QTWt2THZzamMzM2c5ZWZKVlBISTVhckMyaXdsRWtGVXdDcTNFMVFiWnlxb3pnb1pPWTU1VmI4ejkxOHN6Y3N1bEZwb0hPajBK?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "hbm"
+    ]
+  },
+  {
+    "published_utc": "2026-12-22T01:44:23+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "TIKR.com",
+    "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVdCeUN6NWhkSy1BOTZtc2J1UklYbUwxOUlVLXlNd0NWREZrM3Z1M0czNnlRUUVZUkgzTmJ1OW5PWEpoUWlmRjlFd245V2hUbXNaZWhWeDVyOUdjOXFLMFRpaWE2QUpQUFFyVTVTMWVWaXMxVThETVRpUW1iRzdsMUszd3plNG1HMXhLT3RPWWctZXh3bEZnQ0NLVFl5Z1Jrd2dRSng4aDEwZ1ltVUVjZkxyZjJwY0ZvbmVUdmh3cGNQQTR2OWhjcg?oc=5",
+    "category": "Competitor",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "micron"
+    ]
+  },
+  {
     "published_utc": "2026-12-22T01:27:28+00:00",
     "source_feed": "GoogleNews-Policy",
     "publisher": "Seoul Economic Daily",
     "title": "Chip Equipment Stocks Slide Harder Than Samsung, SK hynix on Export Curbs - Seoul Economic Daily",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWN3cTFIN1VwcWdhMHBkSVUxV1ltX1N2cURJeHhmZG5yd3hOUXFleDNlZ0p3dzJxdXhvTFRLVVotWjBWcUZZeHNLUHN0NUQ1ckEzenBYMm5Vc2Z2QW5zZkdPdVpsNnZPaXRGLVhDOU9zQ0RkY2g3VEhSR2c3b0JqZ183c0pfaFpHQ3NrU3doYi15YnI0d1JpWGtyNXBzS21XS2c?oc=5",
     "category": "Policy/Geopolitics",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "ai",
       "export",
@@ -1299,7 +1290,7 @@
     "title": "SK Hynix ADR falls nearly on China demand concerns - StreetInsider",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5",
     "category": "Policy/Geopolitics",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "adr",
       "china"
@@ -1399,16 +1390,28 @@
     ]
   },
   {
-    "published_utc": "2026-12-21T01:33:47+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "TrendForce",
-    "title": "[News] Samsung, SK hynix Reportedly Step In to Source MFCs as Shortages Threaten 2027 Chip Tool Deliveries - TrendForce",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLXhkdzZuWjE2TXBFaTdURFh6VjREaXdjbjFXckpfOThBX2F3SW5nNmIzejJmZ2JJYUlCUi1LaEswNGpXUWN5bEhOeTFmUXRwcGJVZ1NJLXVJZm4tX2tmWFhBODlfemRXeWpmdVJUN3RHdTJTdDEzVHRMb3ZFZk1ncWowRU1TQVFaS3Uyd0ZVbnZLTjAyVHFTdXJ3TFAxbWlJOWpTWk5SdDVxeVFmSEFRaGpRbS15a003WGNSUmp2blA2alBwWDJ2Z1Z3NzRDUkszLXhhTGJ2bHZnQU9fTmUtTEIzYWwzQjR6a2ZwYXRiVUdYbUE?oc=5",
-    "category": "Flows/Ratings",
+    "published_utc": "2026-12-21T06:55:15+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합인포맥스",
+    "title": "삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망 - 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVXZ4ZHh0cEwyTXpkOHUwbFBxZmV6MXhfZFdORXVCc3ZXZldmbm0wNjgyWHlxU0w1OXBhTXk4eGJFM0E5RnYya1ZEYnBoMHl2ZFJBdXNUQXRPRFIxZWN2OGxDREZoU3lEVTMwQ2taNEM?oc=5",
+    "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
-      "samsung",
-      "short"
+      "hbm",
+      "삼성전자"
+    ]
+  },
+  {
+    "published_utc": "2026-12-20T17:26:15+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "TIKR.com",
+    "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOWx2RG5WVTV6S3hlUlhQU3hMOWJLOHl6V0tZT2tYTGRodS1ZdHVKTklyV2pUS1lWd1RKbzNzaEVtYUwyU1dqSW9BanpPSWw1eGMwNWt4aDd6V3VteXk4cUpDN1Jzc0kyaHJ4SzZ2MERPMVZ2NmRUVXdxcU05N3p6SzlidUFHNEo4ODJNNnRxYU8zMFNkaU1vR0tqdHE3NkllbGRZeWRMZjEyaVRPNi1XajlmQnFaRXQyS3hUb3F5Z1RPNlE0VjBqTGpGb1c5dGNEb0pTb3lucXlRMloyOHJfYXV1LUk2UQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
     ]
   },
   {
@@ -1430,21 +1433,23 @@
     "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices - TechPowerUp",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU1paXhXSWdLblhNWmVjYzdqdllUZXdLbTZvOXlOMWdhOVRZa21Ua0NHc0RUYVZrQ2UwR1hXSXVDbWFZeWVrQ1RqeTNwTzlnVm1rRXhza3ZwOG9QaS1FMThkLWpad3Q4Nk9EYmF2SVhJVU02Q2E5b1RMRVhPZXRKME90ZnB1T1lhYW5RbTE1RXBoOF94OWxVT3FyNUVXdkxfYlZzTklhRdIBrAFBVV95cUxPRDlfOEd1Sm1ZbHdKdHJiNnk4ZFpKblUzaTQtZHMwdFJiYkR5cE9YcGkyT2pKQWVJWDNsb1RrTHJfb3VsNUFXU2lYMVVWVnFoMThyRkpPX3RMRjYydS02N2Y5QkF0NUY0OWYxLWJpVC1nSXBCX3FyQ1IzdF9tRWdldGZWQl92WWdQYlZaY1hXNHBsM0l3VVhZYTlVS0JYUG1ITkFLWW5rY1hldDVN?oc=5",
     "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "tone": "Negative",
     "matched_keywords": [
       "ai"
     ]
   },
   {
-    "published_utc": "2026-12-18T15:08:06+00:00",
+    "published_utc": "2026-12-17T13:27:00+00:00",
     "source_feed": "GoogleNews-EN",
-    "publisher": "TIKR.com",
-    "title": "SK Hynix Sinks 6% as Micron CEO Cites “Factors Impacting Our Demand Outlook” - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkhRZlEtUmZLTkhhYjd6YnlTeFQybEw2Q3R6WFV4eE8tZW5LLTFNQThYZFJwNVpoaUtwSzJBUUZzZC1BY0laNXBGM3o0bWdQc09jYko1QlZJM1dvMmpBZW1raEp4ZEZ2WTZVaUJ0S1d3U21PMndreTBlRmFQRGJzLU5yUzdoYUlzNzVZWlZ4LWhZUl84LU9UYzJjMXR3MDFqSVE?oc=5",
-    "category": "Competitor",
+    "publisher": "The Information",
+    "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+    "category": "Policy/Geopolitics",
     "tone": "Neutral",
     "matched_keywords": [
-      "micron"
+      "ai",
+      "china",
+      "samsung"
     ]
   },
   {
