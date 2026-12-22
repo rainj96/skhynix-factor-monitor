@@ -1,0 +1,194 @@
+[
+  {
+    "date": "2026-06-24",
+    "category": "Market/Peak",
+    "direction": "Positive",
+    "title": "KRX股价创历史新高 ₩2,987,000（AI/HBM4超级周期顶峰）",
+    "detail": "盘中触及历史最高价₩2,987,000，市值一度超越三星电子登顶KOSPI第一；随后在纳斯达克ADR上市前出现获利了结。",
+    "source": "TradingView / HeraldCorp / MK"
+  },
+  {
+    "date": "2026-07-10",
+    "category": "Corporate/IPO",
+    "direction": "Mixed",
+    "title": "纳斯达克ADS上市（SKHYV/SKHY），募资约265亿美元",
+    "detail": "定价$149/ADS（1 ADS = 1/10股KRX普通股），7月10日when-issued挂牌、7月13日正式以SKHY交易；成为史上最大外国企业在美IPO。",
+    "source": "SK hynix / Nasdaq / SEC"
+  },
+  {
+    "date": "2026-07-13",
+    "category": "Flows/Shock",
+    "direction": "Negative",
+    "title": "单日暴跌15.37%（1996年上市以来最大单日跌幅）",
+    "detail": "UBS提出“买入ADR、卖出KRX”套利交易建议叠加美伊局势与KOSPI熔断，外资单日净卖出超1万亿韩元。",
+    "source": "Chosun / Hankyung / KRX"
+  },
+  {
+    "date": "2026-07-16",
+    "category": "Policy/Macro",
+    "direction": "Negative",
+    "title": "韩国央行(BOK)加息25bp至2.75%",
+    "detail": "AI芯片出口繁荣推升通胀与增长预期，开启下半年加息周期，边际抬升韩元融资成本。",
+    "source": "Bank of Korea"
+  },
+  {
+    "date": "2026-07-24",
+    "category": "Policy/Tariff",
+    "direction": "Positive",
+    "title": "美国Section 122 10%临时进口附加税到期失效",
+    "detail": "150天法定期限届满，全面10%临时附加税取消，关税敞口收敛至针对性的232与301条款。",
+    "source": "Trade Compliance / Federal Register"
+  },
+  {
+    "date": "2026-07-29",
+    "category": "Earnings",
+    "direction": "Mixed",
+    "title": "2026 Q2财报：营收79.32万亿、营业利润60.54万亿（OPM 76%）",
+    "detail": "净利润93.92万亿含约40万亿铠侠SPC1处置收益；营业利润创历史新高但略低于市场高企预期(约63.5-65万亿)，确认Q2启动HBM4初期出货。",
+    "source": "SK hynix Newsroom / PR Newswire"
+  },
+  {
+    "date": "2026-08-07",
+    "category": "CapEx",
+    "direction": "Mixed",
+    "title": "董事会批准54.3万亿韩元资本开支（龙仁Y2 + 清州M17）",
+    "detail": "35.2万亿投向龙仁Y2（DRAM/HBM）、19.1万亿投向清州M17（NAND），强化长期产能同时引发资本强度担忧。",
+    "source": "The Elec / BusinessKorea"
+  },
+  {
+    "date": "2026-08-11",
+    "category": "Policy/Korea",
+    "direction": "Positive",
+    "title": "韩国《半导体特别法》及实施令正式生效",
+    "detail": "授权政府承担50%-100%半导体集群水电道路基建成本并加速龙仁集群审批（未包含52小时工作制豁免）。",
+    "source": "Korea Herald / MOTIR"
+  },
+  {
+    "date": "2026-08-19",
+    "category": "Buyback",
+    "direction": "Positive",
+    "title": "宣布首轮40万亿韩元股票回购并100%注销（8月20日启动）",
+    "detail": "8月20日单日暴涨14.00%；公司“其他法人”持续日度回购成为8-10月中旬最重要的下跌托底力量。",
+    "source": "SK hynix / MK / Hankyung"
+  },
+  {
+    "date": "2026-08-27",
+    "category": "Policy/CapEx",
+    "direction": "Mixed",
+    "title": "韩国央行再加息25bp至3.00% + 美国印第安纳HBM封装厂动工",
+    "detail": "印第安纳州约40亿美元封装厂破土动工（获4.58亿美元CHIPS直接补贴），为美国关税谈判提供本地化筹码。",
+    "source": "BOK / SK hynix / State of Indiana"
+  },
+  {
+    "date": "2026-09-14",
+    "category": "Flows/Macro",
+    "direction": "Negative",
+    "title": "单日大跌8.13%，成交额居KOSPI第一（约10.3万亿韩元）",
+    "detail": "AI资本开支放缓担忧+美国8月CPI超预期+布伦特原油突破$108，外资净卖出121万股。",
+    "source": "Investing.com / Edaily"
+  },
+  {
+    "date": "2026-10-21",
+    "category": "Buyback",
+    "direction": "Negative",
+    "title": "首轮40万亿韩元回购提前约1个月完成，触发“供需真空”",
+    "detail": "每日大额回购买盘突然退出，10月22日股价跌5.49%至₩1,223,000，显示外资抛压下缺乏自然承接。",
+    "source": "SK hynix / SBS / G-enews"
+  },
+  {
+    "date": "2026-10-23",
+    "category": "Corporate/Gov",
+    "direction": "Positive",
+    "title": "正式取消Solidigm赴美IPO及Pre-IPO评估",
+    "detail": "消除母子公司双重上市稀释折价担忧，100%保留高速增长的企业级SSD盈利。",
+    "source": "The Elec / Investing.com"
+  },
+  {
+    "date": "2026-10-28",
+    "category": "Earnings/Buyback",
+    "direction": "Positive",
+    "title": "Q3炸裂财报（营收104.62万亿/OP 83.33万亿/OPM 80%）+ 20万亿二轮回购 + 2万韩元/股分红",
+    "detail": "营业利润大幅超预期，净现金升至98.7万亿；指引Q4 HBM4超越HBM3E；当日大涨10.89%，但10月30日因宏观与见顶担忧回吐7.08%。",
+    "source": "SK hynix Newsroom / AlphaSense"
+  },
+  {
+    "date": "2026-11-12",
+    "category": "Customer/Nvidia",
+    "direction": "Negative",
+    "title": "最大客户Nvidia CEO黄仁勋临时离任危机冲击",
+    "detail": "大客户集中度风险瞬间计价，引发KRX与纳斯达克SKHY ADR剧烈下挫（11月23日全票复职后ADR单日反弹约20%）。",
+    "source": "Korea Herald / StreetInsider"
+  },
+  {
+    "date": "2026-11-25",
+    "category": "Policy/Trough",
+    "direction": "Negative",
+    "title": "USTR 301条款认定韩国产能过剩（拟征15%-25%关税）+ 股价触及下半年低点₩1,003,000",
+    "detail": "11月25日单日暴跌11.05%收报₩1,030,000（盘中低点₩1,003,000），KOSPI触发卖方熔断；301听证会定于2027年1月25日、终裁约3月。",
+    "source": "USTR / Investing.com / SK hynix IR"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "Policy/Macro",
+    "direction": "Negative",
+    "title": "韩国央行年内第三次加息（+25bp至3.25%，两年新高）",
+    "detail": "BOK因芯片出口繁荣将2026年GDP预期上调至3.9%，利率走高抬升资本开支融资成本。",
+    "source": "Bank of Korea / Trading Economics"
+  },
+  {
+    "date": "2026-11-27",
+    "category": "Dividend",
+    "direction": "Mixed",
+    "title": "Q3每股20,000韩元创纪录分红除息日（总额约14.1万亿）",
+    "detail": "含1万韩元常规分红+1万韩元铠侠特别分红，除息后至11月30日放量反弹至₩1,237,000。",
+    "source": "SK hynix / Domino / Investing.com"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "Policy/Korea",
+    "direction": "Positive",
+    "title": "韩国国会通过2026税改：引入10年期“韩国版AMPC”本土生产税收抵免",
+    "detail": "2027-2036生效，按本土产量/销售额抵免税额（清州等非首都圈乘数最高1.5x），直接改善2027年起现金税负。",
+    "source": "PwC / KPMG / MOEF"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "Policy/ChinaFab",
+    "direction": "Negative",
+    "title": "Solidigm终止纽约Marcy 450亿美元NAND工厂选址（因美国拒批大连厂升级许可）",
+    "detail": "印证美国商务部严控大连厂技术升级与扩产，大连厂锁定在维护级制程，但同时避免高成本美国NAND资本开支。",
+    "source": "The Elec / BusinessKorea"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "Flows/Reversal",
+    "direction": "Negative",
+    "title": "盘中大逆转收跌（放量1.44x），开启12月外资新一轮集中抛售",
+    "detail": "受WSJ关于OpenAI增速放缓报道冲击，日内剧烈反转；12月4日至22日KOSPI出现外资连续13个交易日净流出，SK海力士近20个交易日外资累计净卖出约3.04万亿韩元（12月17-18日仅短暂小幅回补）。",
+    "source": "Investing.com / News1"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "Buyback",
+    "direction": "Negative",
+    "title": "二轮20万亿韩元股票回购提前约1个月结束（12月16-18日）",
+    "detail": "自8月20日以来合计60万亿韩元的日度护盘买盘完全退场，市场重现“回购后供需真空”担忧。",
+    "source": "QuantisNow / Investing.com / Chosun"
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Competitor/Demand",
+    "direction": "Negative",
+    "title": "美光FY27Q1超预期但披露定制NVHBM + 传中国云厂寻求重谈存储长约(LTA)",
+    "detail": "The Information报道阿里/腾讯/字节因美出口管制拟缩减或重谈DRAM/NAND长约，压制存储板块情绪。",
+    "source": "Micron / The Information / MLQ.ai"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "Policy/US",
+    "direction": "Negative",
+    "title": "美国国会全票通过《2026出口管制现代化法案》(S.6088，待总统签署) + 2027中国工厂年度许可临近12月31日到期",
+    "detail": "12月20日参议院一致通过、12月21日众议院331-0通过；其中MATCH条款保留外资既有传统工厂(无锡/大连)维护豁免，但强化盟友150天对标及AI芯片管制；12月22日KRX收盘大跌6.17%至₩1,170,000（部分盘后/海外行情报₩1,182,000）。",
+    "source": "U.S. Congress / Korea Times / Yonhap / StockAnalysis"
+  }
+]

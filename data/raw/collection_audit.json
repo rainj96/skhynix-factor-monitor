@@ -1,0 +1,52 @@
+{
+  "collected_at_utc": "2026-12-22T13:39:30.432117+00:00",
+  "sources": {
+    "naver_ohlcv": {
+      "ok": true,
+      "rows": 240,
+      "start": "2025-12-30",
+      "end": "2026-12-22",
+      "latest_close_krw": 1170000.0
+    },
+    "naver_flows_json": {
+      "ok": true,
+      "rows": 180,
+      "start": "2026-03-31",
+      "end": "2026-12-22"
+    },
+    "naver_snapshot": {
+      "ok": true
+    },
+    "peers": {
+      "ok": true,
+      "tickers_loaded": [
+        "Samsung",
+        "KOSPI",
+        "SKHY_ADR",
+        "NVDA",
+        "MU",
+        "SOX",
+        "USDKRW"
+      ],
+      "provenance": {
+        "Samsung": "naver_fchart:005930",
+        "KOSPI": "naver_fchart:KOSPI",
+        "SKHY_ADR": "naver_world:SKHY.O",
+        "NVDA": "naver_world:NVDA.O",
+        "MU": "naver_world:MU.O",
+        "SOX": "naver_world_index:.SOX",
+        "USDKRW": "naver_fx:FX_USDKRW"
+      }
+    },
+    "news": {
+      "ok": true,
+      "count": 125
+    }
+  },
+  "cross_check_fchart_vs_trend": {
+    "overlap_days": 180,
+    "max_relative_close_diff": 0.0,
+    "latest_fchart_close": 1170000.0,
+    "latest_trend_close": 1170000.0
+  }
+}

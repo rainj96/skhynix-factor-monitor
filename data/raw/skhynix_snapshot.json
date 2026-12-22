@@ -1,0 +1,113 @@
+{
+  "fetched_at_utc": "2026-12-22T13:39:33.729268+00:00",
+  "stock_name": "SK하이닉스",
+  "total_infos": {
+    "lastClosePrice": "1,247,000",
+    "openPrice": "1,238,000",
+    "highPrice": "1,242,000",
+    "lowPrice": "1,169,000",
+    "accumulatedTradingVolume": "2,776,958",
+    "accumulatedTradingValue": "3조 3,186억",
+    "marketValue": "826조 9,549억",
+    "foreignRate": "49.06%",
+    "highPriceOf52Weeks": "3,002,000",
+    "lowPriceOf52Weeks": "581,000",
+    "per": "4.47배",
+    "eps": "261,625원",
+    "cnsPer": "3.30배",
+    "cnsEps": "354,185원",
+    "pbr": "2.70배",
+    "bps": "433,826원",
+    "dividendYieldRatio": "1.81%",
+    "dividend": "22,625원"
+  },
+  "consensus": {
+    "itemCode": "000660",
+    "createDate": "2026-12-21",
+    "recommMean": "4.00",
+    "priceTargetMean": "2,920,952"
+  },
+  "deal_trend_latest": [
+    {
+      "itemCode": "000660",
+      "bizdate": "20261222",
+      "foreignerPureBuyQuant": "-256,614",
+      "foreignerHoldRatio": "49.02%",
+      "organPureBuyQuant": "-47,233",
+      "individualPureBuyQuant": "+296,764",
+      "closePrice": "1,170,000",
+      "compareToPreviousClosePrice": "-77,000",
+      "compareToPreviousPrice": {
+        "code": "5",
+        "text": "하락",
+        "name": "FALLING"
+      },
+      "accumulatedTradingVolume": "1,761,304"
+    },
+    {
+      "itemCode": "000660",
+      "bizdate": "20261221",
+      "foreignerPureBuyQuant": "-70,686",
+      "foreignerHoldRatio": "49.06%",
+      "organPureBuyQuant": "+266,137",
+      "individualPureBuyQuant": "-180,794",
+      "closePrice": "1,247,000",
+      "compareToPreviousClosePrice": "22,000",
+      "compareToPreviousPrice": {
+        "code": "2",
+        "text": "상승",
+        "name": "RISING"
+      },
+      "accumulatedTradingVolume": "2,674,815"
+    },
+    {
+      "itemCode": "000660",
+      "bizdate": "20261218",
+      "foreignerPureBuyQuant": "+28,538",
+      "foreignerHoldRatio": "49.06%",
+      "organPureBuyQuant": "+114,557",
+      "individualPureBuyQuant": "-129,418",
+      "closePrice": "1,224,000",
+      "compareToPreviousClosePrice": "0",
+      "compareToPreviousPrice": {
+        "code": "3",
+        "text": "보합",
+        "name": "UNCHANGED"
+      },
+      "accumulatedTradingVolume": "3,786,235"
+    },
+    {
+      "itemCode": "000660",
+      "bizdate": "20261217",
+      "foreignerPureBuyQuant": "+41,189",
+      "foreignerHoldRatio": "49.07%",
+      "organPureBuyQuant": "+207,223",
+      "individualPureBuyQuant": "-236,086",
+      "closePrice": "1,245,000",
+      "compareToPreviousClosePrice": "69,000",
+      "compareToPreviousPrice": {
+        "code": "2",
+        "text": "상승",
+        "name": "RISING"
+      },
+      "accumulatedTradingVolume": "2,481,166"
+    },
+    {
+      "itemCode": "000660",
+      "bizdate": "20261216",
+      "foreignerPureBuyQuant": "-297,162",
+      "foreignerHoldRatio": "49.04%",
+      "organPureBuyQuant": "-137,517",
+      "individualPureBuyQuant": "-319,234",
+      "closePrice": "1,179,000",
+      "compareToPreviousClosePrice": "24,000",
+      "compareToPreviousPrice": {
+        "code": "2",
+        "text": "상승",
+        "name": "RISING"
+      },
+      "accumulatedTradingVolume": "3,627,056"
+    }
+  ],
+  "source": "https://m.stock.naver.com/api/stock/000660/integration"
+}

@@ -1,0 +1,16 @@
+[project]
+name = "skhynix-factor-monitor"
+version = "0.1.0"
+description = "Evidence-first daily factor review, news & policy monitor, and conservative trend analysis for SK Hynix (KRX: 000660)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "yfinance>=0.2.50",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "feedparser>=6.0.11",
+    "plotly>=5.22.0",
+]
