@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fin-memory": {
+      "command": "/path/to/your/repo/.venv/bin/python",
+      "args": [
+        "/path/to/your/repo/mcp_server/fin_memory_mcp.py"
+      ],
+      "env": {}
+    }
+  }
+}

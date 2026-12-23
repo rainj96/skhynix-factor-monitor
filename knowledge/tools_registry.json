@@ -1,0 +1,77 @@
+{
+  "updated_at": "2026-12-23",
+  "tools": [
+    {
+      "name": "Naver Finance fchart XML",
+      "market": "KR",
+      "kind": "price_ohlcv",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "https://fchart.stock.naver.com/sise.nhn?symbol={code}&timeframe=day&count=240&requestType=0",
+      "notes": "Verified on both local macOS and GitHub Actions ubuntu-latest (0.000% diff vs Mobile trend across 180 days). Works for KRX stocks (000660, 005930) and KOSPI."
+    },
+    {
+      "name": "Naver Mobile Investor Trend JSON",
+      "market": "KR",
+      "kind": "investor_flows",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "https://m.stock.naver.com/api/stock/{code}/trend?pageSize=60&bizdate={YYYYMMDD}",
+      "notes": "Returns Foreign, Institutional, Retail net buy volume + foreign holding %. Zero-sum residual -(F+I+R) accurately isolates Other Corp / corporate buybacks."
+    },
+    {
+      "name": "Naver World Stock / Index / FX JSON",
+      "market": "US_GLOBAL",
+      "kind": "cross_asset_peers",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "https://api.stock.naver.com/chart/foreign/item/{sym}/day & /index/.SOX/day & FX_USDKRW",
+      "notes": "Zero Yahoo 429 rate-limit risk; verified on GitHub Actions for NVDA.O, MU.O, SKHY.O, .SOX, FX_USDKRW."
+    },
+    {
+      "name": "Google News RSS + Naver Stock News JSON",
+      "market": "GLOBAL_NEWS",
+      "kind": "news_policy",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "feedparser + httpx (5s strict timeout on Google News RSS) + m.stock.naver.com/api/news/stock/{code}",
+      "notes": "Verified on GitHub Actions: 125 live KR/EN articles fetched in <5s."
+    },
+    {
+      "name": "sharebook-kr/pykrx",
+      "market": "KR",
+      "kind": "krx_scraper",
+      "status": "degraded_auth_required",
+      "auth_required": true,
+      "endpoint_or_pkg": "pip install pykrx (requires KRX_ID / KRX_PW)",
+      "notes": "Unauthenticated KRX endpoints broke in 2025-2026; do not use in unauthenticated cloud CI."
+    },
+    {
+      "name": "akshare",
+      "market": "CN_ASHARE",
+      "kind": "ashare_market_and_filings",
+      "status": "planned_for_cn_tasks",
+      "auth_required": false,
+      "endpoint_or_pkg": "pip install akshare",
+      "notes": "Primary open-source library for China A-share qfq/hfq OHLCV, margin/LHB flows, macro indicators, and CN financial statements (test live endpoint stability before production CI)."
+    },
+    {
+      "name": "baostock",
+      "market": "CN_ASHARE",
+      "kind": "ashare_historical_ohlcv",
+      "status": "planned_for_cn_tasks",
+      "auth_required": false,
+      "endpoint_or_pkg": "pip install baostock",
+      "notes": "Reliable historical adjusted A-share OHLCV and quarterly financial ratios backup for multi-year backtesting."
+    },
+    {
+      "name": "CNINFO (巨潮资讯网)",
+      "market": "CN_ASHARE",
+      "kind": "official_filings",
+      "status": "authoritative_primary",
+      "auth_required": false,
+      "endpoint_or_pkg": "http://www.cninfo.com.cn/",
+      "notes": "Authoritative primary source for China A-share annual/quarterly PDF reports, shareholder reduction announcements, and audit opinions."
+    }
+  ]
+}

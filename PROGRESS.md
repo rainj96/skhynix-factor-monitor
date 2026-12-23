@@ -17,4 +17,13 @@
   - 产出：`docs/index.html`（174KB 交互式中文复盘看板）、`reports/daily_review_latest.md`、`data/processed/factor_summary.json`。
   - 保守综合战术评分：**`-42.4 / 100`（防御偏空 / 左侧筑底观察）**。
 - [x] **阶段 4：同步报告至 Google Drive，并部署至 GitHub Actions + GitHub Pages 完成线上定时任务实跑验证**
-  - 已完成 Google Drive 云端备份与 GitHub Actions 每日 15:35 CST 自动复盘配置。
+  - GitHub 仓库：`https://github.com/rainj96/skhynix-factor-monitor`
+  - 在线交互式复盘网页（每日自动更新）：`https://rainj96.github.io/skhynix-factor-monitor/`
+  - 首次云端实跑验收：`Run #51074572765`（耗时 36s，240天OHLCV + 180天四方筹码 + 7联动标的 + 125条实时新闻全部 `ok: true`，双接口偏差 `0.0%`）
+  - 定时规则：每个交易日（周一至周五）北京时间 **15:35（韩国收盘后 1 小时）**自动运行，无需本地电脑开机。
+- [x] **阶段 5：升级为多市场自进化金融 AI 框架（FinResearch OS）**
+  - 项目级总规则：`AGENTS.md`（自动加载，强制实锤双源校验、反过拟合、跨任务复利记忆闭环）
+  - 4 套模块化技能：`.agents/skills/`（`cn-ashare-research`、`cn-financial-report-audit`、`quant-validation-and-risk`、`knowledge-postmortem`）
+  - 复利知识库：`knowledge/`（已预填 SK 海力士 6 条真实踩坑、8 个跨市场工具、3 条可评分预测账本与跨市场规律手册）
+  - 样本外风控引擎：`src/framework/risk_engine.py`（强制 T+1、A股/韩股/美股真实税费滑点、波动率目标仓位与最大回撤熔断）
+  - 本地 Stdio MCP Server：`mcp_server/fin_memory_mcp.py`（6 个结构化工具，已通过 `tests/test_framework.py` 全链路实测）
