@@ -27,3 +27,11 @@
   - 复利知识库：`knowledge/`（已预填 SK 海力士 6 条真实踩坑、8 个跨市场工具、3 条可评分预测账本与跨市场规律手册）
   - 样本外风控引擎：`src/framework/risk_engine.py`（强制 T+1、A股/韩股/美股真实税费滑点、波动率目标仓位与最大回撤熔断）
   - 本地 Stdio MCP Server：`mcp_server/fin_memory_mcp.py`（6 个结构化工具，已通过 `tests/test_framework.py` 全链路实测）
+
+## 最新进展（2026-12-23 16:18 CST）
+
+- [x] **阶段 6：落地大A + 07709.HK 聪明钱、券商一致预期与 OOS 回撤风控每日雷达**
+  - 新增模块：`src/collectors/smart_money_monitor.py`、`src/reports/build_multi_market_report.py`，并集成进 `src/run_daily_pipeline.py`。
+  - 实测接入（零付费、零验证码）：腾讯 `fqkline`（大A + 港股 `07709.HK`/`03096.HK`/`HSI`/`HSTECH`）、东财数据中心龙虎榜机构专用席位（90日净买额）、东财研报中心90日券商一致预期PE、港股通南向资金（修正百万港元单位口径）+ GitHub 开源量化模块（`Yang-Zhang`/`KER14`/`CHOP14`/`CMF20`/`WQ Alpha101`/`Qlib RSV20`）+ `risk_engine.py` 样本外风控。
+  - 修复 `.github/workflows/daily-skhynix-review.yml`：拆分为 `build` 与 `deploy` 两个独立 job（带 `environment: github-pages`），消除 `deploy-pages@v4` 偶发 `Found 0 artifact(s)` 竞态报错；同步发布 `docs/smart_money.html` 与 `reports/smart_money_daily.md`。
+  - 当日核心信号（2026-12-23 收盘）：`07709.HK` 右侧触发 `0/4`（继续持有 `03096.HK` 吃息等待）；大A 工商银行(`601398`) 守住 `MA60(8.68)` 且 `CMF20=+0.182` 继续作防守底仓；科技备选（`002371`/`300308`/`300604`）均亮 🔴 回避，`002979` 亮 🟡 观察（严禁 688）。

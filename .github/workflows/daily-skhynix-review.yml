@@ -1,8 +1,8 @@
-name: Daily SK Hynix Factor & News Review
+name: Daily FinResearch Multi-Market & SK Hynix Review
 
 on:
   schedule:
-    # Mon-Fri 07:35 UTC = 16:35 KST (15:35 CST), ~1h after KRX close so Naver investor flows finalize
+    # Mon-Fri 07:35 UTC = 16:35 KST (15:35 CST), ~1h after KRX/A-share close
     - cron: "35 7 * * 1-5"
   workflow_dispatch:
 
@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  run-pipeline-and-publish:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -28,16 +28,16 @@ jobs:
       - name: Set up Python & install dependencies
         run: uv sync --python 3.11
 
-      - name: Run daily data collection, factor engine & report builder
+      - name: Run daily SK Hynix + A-share + 07709.HK Smart-Money pipeline
         run: uv run python -m src.run_daily_pipeline
 
-      - name: Commit updated data, reports & dashboard
+      - name: Commit updated data, reports & dashboards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/raw data/processed docs/index.html reports/
+          git add data/raw data/processed docs/ reports/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(daily): SK Hynix factor review $(date -u +%Y-%m-%d)"
+            git commit -m "chore(daily): multi-market & SK Hynix review $(date -u +%Y-%m-%d)"
             git push
           else
             echo "No changes to commit."
@@ -48,6 +48,13 @@ jobs:
         with:
           path: ./docs
 
-      - name: Deploy interactive dashboard to GitHub Pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy interactive dashboards to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -38,6 +38,33 @@
       "notes": "Verified on GitHub Actions: 125 live KR/EN articles fetched in <5s."
     },
     {
+      "name": "Eastmoney push2his / fflow / ann APIs",
+      "market": "CN_ASHARE",
+      "kind": "ashare_ohlcv_flows_announcements",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "src/collectors/cn_ashare_data.py (push2his.eastmoney.com + np-anotice-stock.eastmoney.com)",
+      "notes": "Verified 2026-12-23 on 300604, 600667, 002979, 600206 + CSI300: qfq & hfq OHLCV, turnover, 120d Main-Force flows, valuation snapshot, and 6M official CNINFO announcements (<5s total, 0.000%-0.035% diff vs Tencent)."
+    },
+    {
+      "name": "Tencent Finance fqkline API (A-Share + HKEX)",
+      "market": "CN_HK",
+      "kind": "primary_ohlcv",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={tx_sym},day,,,200,qfq",
+      "notes": "Verified 2026-12-23 for A-shares (sh601398, sz002371, sz300308, sz300604, sz002979, sh000300, sz399006) and HKEX (hk07709, hk03096, hkHSI, hkHSTECH). Zero disconnects; more reliable than Eastmoney push2his."
+    },
+    {
+      "name": "Eastmoney DataCenter Smart-Money & Broker Consensus",
+      "market": "CN_HK",
+      "kind": "smart_money_lhb_consensus_southbound",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "src/collectors/smart_money_monitor.py (RPT_ORGANIZATION_TRADE_DETAILS, RPT_MUTUAL_DEAL_HISTORY, reportapi.eastmoney.com/report/list)",
+      "notes": "Verified 2026-12-23: zero-auth, zero-CAPTCHA institutional Dragon-Tiger List net buy (CNY), 90d broker consensus PE/ratings, and Southbound HK Connect flows (unit: million HKD / 100 = 亿港元)."
+    },
+    {
       "name": "sharebook-kr/pykrx",
       "market": "KR",
       "kind": "krx_scraper",
@@ -45,24 +72,6 @@
       "auth_required": true,
       "endpoint_or_pkg": "pip install pykrx (requires KRX_ID / KRX_PW)",
       "notes": "Unauthenticated KRX endpoints broke in 2025-2026; do not use in unauthenticated cloud CI."
-    },
-    {
-      "name": "akshare",
-      "market": "CN_ASHARE",
-      "kind": "ashare_market_and_filings",
-      "status": "planned_for_cn_tasks",
-      "auth_required": false,
-      "endpoint_or_pkg": "pip install akshare",
-      "notes": "Primary open-source library for China A-share qfq/hfq OHLCV, margin/LHB flows, macro indicators, and CN financial statements (test live endpoint stability before production CI)."
-    },
-    {
-      "name": "baostock",
-      "market": "CN_ASHARE",
-      "kind": "ashare_historical_ohlcv",
-      "status": "planned_for_cn_tasks",
-      "auth_required": false,
-      "endpoint_or_pkg": "pip install baostock",
-      "notes": "Reliable historical adjusted A-share OHLCV and quarterly financial ratios backup for multi-year backtesting."
     },
     {
       "name": "CNINFO (巨潮资讯网)",

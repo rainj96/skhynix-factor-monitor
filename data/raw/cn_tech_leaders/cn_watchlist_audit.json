@@ -1,0 +1,762 @@
+{
+  "collected_at_utc": "2026-12-23T03:14:18.939405+00:00",
+  "benchmark": {
+    "CSI300": {
+      "ok": true,
+      "rows": 202,
+      "ret_6m_pct": -19.6
+    }
+  },
+  "stocks": {
+    "002371": {
+      "code": "002371",
+      "name": "北方华创",
+      "board": "深主板(±10%)",
+      "dual_source_max_diff_pct": 0.0003,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -29.04,
+        "drawdown_from_6m_high_pct": -45.31,
+        "rebound_from_6m_low_pct": 12.95,
+        "high_6m_date": "2026-07-01",
+        "low_6m_date": "2026-10-30",
+        "latest_pct_chg": 0.19,
+        "latest_turnover_pct": 0.51,
+        "avg_turnover_6m_pct": 1.43,
+        "latest_vol_ratio_20d": 0.33,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 69.9,
+        "main_net_6m_yi": -21.76,
+        "main_net_20d_yi": 12.34,
+        "main_net_5d_yi": 1.99
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-07-02",
+          "pct_chg": -10.01,
+          "turnover_pct": 1.67,
+          "vol_ratio_20d": 1.04,
+          "main_net_yi": -5.49,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 9.49,
+          "turnover_pct": 2.19,
+          "vol_ratio_20d": 1.23,
+          "main_net_yi": 16.48,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-10",
+          "pct_chg": -8.81,
+          "turnover_pct": 2.67,
+          "vol_ratio_20d": 1.46,
+          "main_net_yi": -4.7,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 10.0,
+          "turnover_pct": 2.05,
+          "vol_ratio_20d": 1.01,
+          "main_net_yi": 13.35,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-28",
+          "pct_chg": -7.14,
+          "turnover_pct": 1.8,
+          "vol_ratio_20d": 0.85,
+          "main_net_yi": -6.8,
+          "matched_announcements_t0_t1": [
+            "北方华创:2026年员工持股计划第一次持有人会议决议公告"
+          ]
+        },
+        {
+          "date": "2026-08-04",
+          "pct_chg": 7.13,
+          "turnover_pct": 2.0,
+          "vol_ratio_20d": 0.93,
+          "main_net_yi": 0.15,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-19",
+          "pct_chg": -8.24,
+          "turnover_pct": 1.5,
+          "vol_ratio_20d": 0.96,
+          "main_net_yi": -10.35,
+          "matched_announcements_t0_t1": [
+            "北方华创:2026年第一次临时股东会法律意见书",
+            "北方华创:2026年第一次临时股东会决议公告"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 10.0,
+          "turnover_pct": 1.68,
+          "vol_ratio_20d": 1.42,
+          "main_net_yi": 8.12,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-25",
+          "pct_chg": -9.55,
+          "turnover_pct": 1.82,
+          "vol_ratio_20d": 1.17,
+          "main_net_yi": -2.12,
+          "matched_announcements_t0_t1": [
+            "北方华创:关于2026年员工持股计划完成股票购买的公告"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 10.0,
+          "turnover_pct": 1.64,
+          "vol_ratio_20d": 1.02,
+          "main_net_yi": 7.94,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-30",
+          "pct_chg": 10.0,
+          "turnover_pct": 2.41,
+          "vol_ratio_20d": 1.47,
+          "main_net_yi": 1.15,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-12-15",
+          "pct_chg": 7.87,
+          "turnover_pct": 2.01,
+          "vol_ratio_20d": 1.21,
+          "main_net_yi": 7.43,
+          "matched_announcements_t0_t1": [
+            "北方华创:2026年第二次临时股东会法律意见书",
+            "北方华创:2026年第二次临时股东会决议公告"
+          ]
+        }
+      ],
+      "announcements_count_6m": 52,
+      "snapshot": {
+        "code": "002371",
+        "name": "北方华创",
+        "latest_price_cny": 529.0,
+        "pe_ttm": 53.56,
+        "pb": 9.0,
+        "total_mktcap_yi": 3850.88,
+        "float_mktcap_yi": 3847.68,
+        "turnover_pct": 0.51,
+        "pct_chg": 0.19
+      },
+      "ok": true
+    },
+    "688012": {
+      "code": "688012",
+      "name": "中微公司",
+      "board": "科创板(±20%)",
+      "dual_source_max_diff_pct": 0.0013,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -30.62,
+        "drawdown_from_6m_high_pct": -48.46,
+        "rebound_from_6m_low_pct": 28.63,
+        "high_6m_date": "2026-07-01",
+        "low_6m_date": "2026-11-03",
+        "latest_pct_chg": 0.25,
+        "latest_turnover_pct": 0.69,
+        "avg_turnover_6m_pct": 2.45,
+        "latest_vol_ratio_20d": 0.29,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 89.0,
+        "main_net_6m_yi": 25.41,
+        "main_net_20d_yi": 27.68,
+        "main_net_5d_yi": 1.11
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-06-29",
+          "pct_chg": 10.58,
+          "turnover_pct": 4.33,
+          "vol_ratio_20d": 1.42,
+          "main_net_yi": null,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-02",
+          "pct_chg": -11.49,
+          "turnover_pct": 4.63,
+          "vol_ratio_20d": 1.46,
+          "main_net_yi": -11.67,
+          "matched_announcements_t0_t1": [
+            "中微公司:关于增加注册资本并修订《公司章程》的公告",
+            "中微公司:关于参与设立私募投资基金暨关联交易的公告",
+            "中微公司:中微公司章程(2026年6月修订)"
+          ]
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 11.49,
+          "turnover_pct": 3.6,
+          "vol_ratio_20d": 1.08,
+          "main_net_yi": 17.29,
+          "matched_announcements_t0_t1": [
+            "中微公司:2026年第一次临时股东会会议资料"
+          ]
+        },
+        {
+          "date": "2026-07-10",
+          "pct_chg": -7.86,
+          "turnover_pct": 4.03,
+          "vol_ratio_20d": 1.19,
+          "main_net_yi": 3.76,
+          "matched_announcements_t0_t1": [
+            "中微公司:2026年第一次临时股东会会议资料"
+          ]
+        },
+        {
+          "date": "2026-07-16",
+          "pct_chg": -7.63,
+          "turnover_pct": 3.38,
+          "vol_ratio_20d": 0.98,
+          "main_net_yi": -12.79,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 19.09,
+          "turnover_pct": 4.78,
+          "vol_ratio_20d": 1.32,
+          "main_net_yi": 10.91,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-03",
+          "pct_chg": -9.93,
+          "turnover_pct": 3.74,
+          "vol_ratio_20d": 1.09,
+          "main_net_yi": -9.38,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-05",
+          "pct_chg": 12.67,
+          "turnover_pct": 4.03,
+          "vol_ratio_20d": 1.14,
+          "main_net_yi": 2.67,
+          "matched_announcements_t0_t1": [
+            "中微公司:2026年半年度业绩预告的自愿性披露公告"
+          ]
+        },
+        {
+          "date": "2026-09-16",
+          "pct_chg": 6.65,
+          "turnover_pct": 2.29,
+          "vol_ratio_20d": 1.49,
+          "main_net_yi": 9.99,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 16.62,
+          "turnover_pct": 4.03,
+          "vol_ratio_20d": 1.95,
+          "main_net_yi": 8.19,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-05",
+          "pct_chg": 5.83,
+          "turnover_pct": 5.11,
+          "vol_ratio_20d": 2.28,
+          "main_net_yi": 14.84,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 20.0,
+          "turnover_pct": 3.75,
+          "vol_ratio_20d": 1.38,
+          "main_net_yi": 3.13,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 69,
+      "snapshot": {
+        "code": "688012",
+        "name": "中微公司",
+        "latest_price_cny": 257.79,
+        "pe_ttm": 44.8,
+        "pb": 7.86,
+        "total_mktcap_yi": 2469.22,
+        "float_mktcap_yi": 2430.22,
+        "turnover_pct": 0.69,
+        "pct_chg": 0.3
+      },
+      "ok": true
+    },
+    "688041": {
+      "code": "688041",
+      "name": "海光信息",
+      "board": "科创板(±20%)",
+      "dual_source_max_diff_pct": 0.0,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -41.25,
+        "drawdown_from_6m_high_pct": -52.93,
+        "rebound_from_6m_low_pct": 21.31,
+        "high_6m_date": "2026-07-10",
+        "low_6m_date": "2026-11-26",
+        "latest_pct_chg": 2.69,
+        "latest_turnover_pct": 0.52,
+        "avg_turnover_6m_pct": 1.11,
+        "latest_vol_ratio_20d": 0.44,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 85.2,
+        "main_net_6m_yi": -24.67,
+        "main_net_20d_yi": 14.95,
+        "main_net_5d_yi": -6.72
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-06-25",
+          "pct_chg": 6.88,
+          "turnover_pct": 2.6,
+          "vol_ratio_20d": 1.5,
+          "main_net_yi": null,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-02",
+          "pct_chg": -7.89,
+          "turnover_pct": 1.71,
+          "vol_ratio_20d": 0.96,
+          "main_net_yi": -17.87,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 7.63,
+          "turnover_pct": 1.79,
+          "vol_ratio_20d": 1.07,
+          "main_net_yi": 6.91,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-19",
+          "pct_chg": -7.26,
+          "turnover_pct": 1.23,
+          "vol_ratio_20d": 1.28,
+          "main_net_yi": -8.33,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-27",
+          "pct_chg": 6.5,
+          "turnover_pct": 1.35,
+          "vol_ratio_20d": 1.4,
+          "main_net_yi": 8.36,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-30",
+          "pct_chg": -8.44,
+          "turnover_pct": 0.98,
+          "vol_ratio_20d": 1.2,
+          "main_net_yi": -1.28,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 10.29,
+          "turnover_pct": 1.19,
+          "vol_ratio_20d": 1.36,
+          "main_net_yi": 5.08,
+          "matched_announcements_t0_t1": [
+            "海光信息:海光信息技术股份有限公司关于对外投资进展暨完成工商登记并取得营业执照的公告"
+          ]
+        },
+        {
+          "date": "2026-11-16",
+          "pct_chg": -6.54,
+          "turnover_pct": 1.11,
+          "vol_ratio_20d": 1.19,
+          "main_net_yi": -2.67,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-19",
+          "pct_chg": -4.81,
+          "turnover_pct": 2.25,
+          "vol_ratio_20d": 2.17,
+          "main_net_yi": 4.32,
+          "matched_announcements_t0_t1": [
+            "海光信息:海光信息技术股份有限公司关于新增回购专用证券账户的公告"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "pct_chg": -8.75,
+          "turnover_pct": 1.63,
+          "vol_ratio_20d": 1.55,
+          "main_net_yi": -1.48,
+          "matched_announcements_t0_t1": [
+            "海光信息:海光信息技术股份有限公司关于以集中竞价交易方式首次回购股份的公告"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 18.05,
+          "turnover_pct": 1.85,
+          "vol_ratio_20d": 1.58,
+          "main_net_yi": 9.85,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-30",
+          "pct_chg": 7.15,
+          "turnover_pct": 2.04,
+          "vol_ratio_20d": 1.66,
+          "main_net_yi": 6.91,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 64,
+      "snapshot": {
+        "code": "688041",
+        "name": "海光信息",
+        "latest_price_cny": 186.0,
+        "pe_ttm": 113.88,
+        "pb": 16.36,
+        "total_mktcap_yi": 4322.3,
+        "float_mktcap_yi": 4322.3,
+        "turnover_pct": 0.52,
+        "pct_chg": 2.69
+      },
+      "ok": true
+    },
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "board": "创业板(±20%)",
+      "dual_source_max_diff_pct": 0.0101,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -69.61,
+        "drawdown_from_6m_high_pct": -71.67,
+        "rebound_from_6m_low_pct": 4.48,
+        "high_6m_date": "2026-06-23",
+        "low_6m_date": "2026-11-19",
+        "latest_pct_chg": -1.62,
+        "latest_turnover_pct": 1.53,
+        "avg_turnover_6m_pct": 3.25,
+        "latest_vol_ratio_20d": 0.42,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 101.6,
+        "main_net_6m_yi": -511.8,
+        "main_net_20d_yi": -51.37,
+        "main_net_5d_yi": -36.82
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-07-17",
+          "pct_chg": -12.01,
+          "turnover_pct": 5.06,
+          "vol_ratio_20d": 1.68,
+          "main_net_yi": -32.33,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 13.22,
+          "turnover_pct": 4.33,
+          "vol_ratio_20d": 1.37,
+          "main_net_yi": 30.38,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-28",
+          "pct_chg": -15.7,
+          "turnover_pct": 4.87,
+          "vol_ratio_20d": 1.53,
+          "main_net_yi": -56.64,
+          "matched_announcements_t0_t1": [
+            "中际旭创:投资者关系活动记录表20260728",
+            "中际旭创:关于境外上市股份(H股)公开发行价格的公告"
+          ]
+        },
+        {
+          "date": "2026-07-30",
+          "pct_chg": -9.16,
+          "turnover_pct": 6.25,
+          "vol_ratio_20d": 1.81,
+          "main_net_yi": -36.34,
+          "matched_announcements_t0_t1": [
+            "中际旭创:关于控股股东及其一致行动人持股比例变动超过1%整数倍的公告",
+            "中际旭创:关于境外上市股份(H股)挂牌并上市交易的公告",
+            "中际旭创:关于收到董事长提议回购公司股份的公告"
+          ]
+        },
+        {
+          "date": "2026-08-04",
+          "pct_chg": 13.26,
+          "turnover_pct": 4.56,
+          "vol_ratio_20d": 1.25,
+          "main_net_yi": 50.46,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-09-07",
+          "pct_chg": 10.39,
+          "turnover_pct": 3.89,
+          "vol_ratio_20d": 1.51,
+          "main_net_yi": 67.78,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-28",
+          "pct_chg": 10.28,
+          "turnover_pct": 3.46,
+          "vol_ratio_20d": 1.46,
+          "main_net_yi": 31.97,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-03",
+          "pct_chg": -12.69,
+          "turnover_pct": 5.25,
+          "vol_ratio_20d": 1.92,
+          "main_net_yi": -27.76,
+          "matched_announcements_t0_t1": [
+            "中际旭创:投资者关系活动记录表20261103",
+            "中际旭创:H股公告(截至2026年10月31日止股份发行人的证券变动月报表)"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 11.07,
+          "turnover_pct": 5.51,
+          "vol_ratio_20d": 1.87,
+          "main_net_yi": 17.4,
+          "matched_announcements_t0_t1": [
+            "中际旭创:投资者关系活动记录表20261103"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "pct_chg": 15.07,
+          "turnover_pct": 5.47,
+          "vol_ratio_20d": 1.54,
+          "main_net_yi": 29.87,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-16",
+          "pct_chg": -12.28,
+          "turnover_pct": 4.98,
+          "vol_ratio_20d": 1.25,
+          "main_net_yi": -19.3,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 19.98,
+          "turnover_pct": 6.38,
+          "vol_ratio_20d": 1.36,
+          "main_net_yi": 37.69,
+          "matched_announcements_t0_t1": [
+            "中际旭创:2026年第三次临时股东会决议公告",
+            "中际旭创:北京中银(苏州)律师事务所关于公司2026年第三次临时股东会之法律意见书"
+          ]
+        }
+      ],
+      "announcements_count_6m": 109,
+      "snapshot": {
+        "code": "300308",
+        "name": "中际旭创",
+        "latest_price_cny": 394.91,
+        "pe_ttm": 15.61,
+        "pb": 4.91,
+        "total_mktcap_yi": 4629.36,
+        "float_mktcap_yi": 4360.93,
+        "turnover_pct": 1.53,
+        "pct_chg": -1.62
+      },
+      "ok": true
+    },
+    "688008": {
+      "code": "688008",
+      "name": "澜起科技",
+      "board": "科创板(±20%)",
+      "dual_source_max_diff_pct": 0.0022,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -45.3,
+        "drawdown_from_6m_high_pct": -57.99,
+        "rebound_from_6m_low_pct": 13.5,
+        "high_6m_date": "2026-07-01",
+        "low_6m_date": "2026-11-23",
+        "latest_pct_chg": -1.31,
+        "latest_turnover_pct": 0.72,
+        "avg_turnover_6m_pct": 3.8,
+        "latest_vol_ratio_20d": 0.28,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 73.2,
+        "main_net_6m_yi": -221.43,
+        "main_net_20d_yi": 14.66,
+        "main_net_5d_yi": 1.57
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-06-29",
+          "pct_chg": 13.11,
+          "turnover_pct": 9.31,
+          "vol_ratio_20d": 1.54,
+          "main_net_yi": null,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-02",
+          "pct_chg": -14.82,
+          "turnover_pct": 7.85,
+          "vol_ratio_20d": 1.26,
+          "main_net_yi": -28.65,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 15.68,
+          "turnover_pct": 7.18,
+          "vol_ratio_20d": 1.12,
+          "main_net_yi": 19.33,
+          "matched_announcements_t0_t1": [
+            "澜起科技:H股公告-翌日披露报表",
+            "澜起科技:澜起科技关于2025年第二次回购股份方案股份回购实施结果暨股份变动的公告"
+          ]
+        },
+        {
+          "date": "2026-07-16",
+          "pct_chg": -16.48,
+          "turnover_pct": 10.13,
+          "vol_ratio_20d": 1.5,
+          "main_net_yi": -21.67,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-17",
+          "pct_chg": -13.08,
+          "turnover_pct": 8.53,
+          "vol_ratio_20d": 1.25,
+          "main_net_yi": -15.51,
+          "matched_announcements_t0_t1": [
+            "澜起科技:澜起科技2026年半年度业绩预增的自愿性公告",
+            "澜起科技:澜起科技关于董事长兼首席执行官提议公司回购A股股份的公告",
+            "澜起科技:澜起科技关于配合韩国相关调查的说明公告"
+          ]
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 15.66,
+          "turnover_pct": 8.12,
+          "vol_ratio_20d": 1.18,
+          "main_net_yi": -0.42,
+          "matched_announcements_t0_t1": [
+            "澜起科技:-投资者关系活动记录表(2026-008)"
+          ]
+        },
+        {
+          "date": "2026-07-28",
+          "pct_chg": -9.44,
+          "turnover_pct": 5.43,
+          "vol_ratio_20d": 0.85,
+          "main_net_yi": -20.24,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-27",
+          "pct_chg": 10.07,
+          "turnover_pct": 5.88,
+          "vol_ratio_20d": 1.54,
+          "main_net_yi": 14.83,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-03",
+          "pct_chg": -8.85,
+          "turnover_pct": 4.09,
+          "vol_ratio_20d": 1.42,
+          "main_net_yi": -6.28,
+          "matched_announcements_t0_t1": [
+            "澜起科技:H股公告-翌日披露报表",
+            "澜起科技:澜起科技关于2026年第二次回购A股股份方案回购股份进展的公告",
+            "澜起科技:澜起科技关于2026年第二次回购A股股份事项前十名股东和前十名无限售条件股东持股情况的公告"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 11.87,
+          "turnover_pct": 4.04,
+          "vol_ratio_20d": 1.36,
+          "main_net_yi": 0.49,
+          "matched_announcements_t0_t1": [
+            "澜起科技:H股公告-翌日披露报表",
+            "澜起科技:H股公告-翌日披露报表",
+            "澜起科技:澜起科技关于2026年第二次回购A股股份方案回购股份进展的公告"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "pct_chg": -8.36,
+          "turnover_pct": 3.87,
+          "vol_ratio_20d": 1.27,
+          "main_net_yi": -0.31,
+          "matched_announcements_t0_t1": [
+            "澜起科技:H股公告-翌日披露报表"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 15.69,
+          "turnover_pct": 4.51,
+          "vol_ratio_20d": 1.42,
+          "main_net_yi": 6.23,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 96,
+      "snapshot": {
+        "code": "688008",
+        "name": "澜起科技",
+        "latest_price_cny": 139.6,
+        "pe_ttm": 39.48,
+        "pb": 7.78,
+        "total_mktcap_yi": 1703.87,
+        "float_mktcap_yi": 1598.09,
+        "turnover_pct": 0.72,
+        "pct_chg": -1.31
+      },
+      "ok": true
+    }
+  }
+}

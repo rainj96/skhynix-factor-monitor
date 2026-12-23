@@ -1,0 +1,600 @@
+{
+  "collected_at_utc": "2026-12-23T03:03:34.717869+00:00",
+  "benchmark": {
+    "CSI300": {
+      "ok": true,
+      "rows": 202,
+      "ret_6m_pct": -19.63
+    }
+  },
+  "stocks": {
+    "300604": {
+      "code": "300604",
+      "name": "长川科技",
+      "board": "创业板(±20%)",
+      "dual_source_max_diff_pct": 0.0,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -28.61,
+        "drawdown_from_6m_high_pct": -49.56,
+        "rebound_from_6m_low_pct": 29.34,
+        "high_6m_date": "2026-07-10",
+        "low_6m_date": "2026-11-03",
+        "latest_pct_chg": -0.55,
+        "latest_turnover_pct": 1.19,
+        "avg_turnover_6m_pct": 4.85,
+        "latest_vol_ratio_20d": 0.26,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 108.0,
+        "main_net_6m_yi": -62.78,
+        "main_net_20d_yi": 4.68,
+        "main_net_5d_yi": -7.93
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-06-24",
+          "pct_chg": 10.01,
+          "turnover_pct": 8.28,
+          "vol_ratio_20d": 1.38,
+          "main_net_yi": null,
+          "matched_announcements_t0_t1": [
+            "长川科技:杭州长川科技股份有限公司2026年半年度业绩预告"
+          ]
+        },
+        {
+          "date": "2026-07-02",
+          "pct_chg": -9.66,
+          "turnover_pct": 8.07,
+          "vol_ratio_20d": 1.28,
+          "main_net_yi": -12.51,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 17.9,
+          "turnover_pct": 8.13,
+          "vol_ratio_20d": 1.26,
+          "main_net_yi": 11.59,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 20.01,
+          "turnover_pct": 8.47,
+          "vol_ratio_20d": 1.23,
+          "main_net_yi": 4.89,
+          "matched_announcements_t0_t1": [
+            "长川科技:杭州长川科技股份有限公司关于收到2026年中期利润分配方案提议的公告"
+          ]
+        },
+        {
+          "date": "2026-08-03",
+          "pct_chg": -12.41,
+          "turnover_pct": 7.31,
+          "vol_ratio_20d": 1.08,
+          "main_net_yi": -8.28,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-05",
+          "pct_chg": 10.65,
+          "turnover_pct": 6.27,
+          "vol_ratio_20d": 0.92,
+          "main_net_yi": 4.57,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-26",
+          "pct_chg": -10.65,
+          "turnover_pct": 5.5,
+          "vol_ratio_20d": 1.5,
+          "main_net_yi": -6.32,
+          "matched_announcements_t0_t1": [
+            "长川科技:杭州长川科技股份有限公司2026年半年度权益分派实施公告"
+          ]
+        },
+        {
+          "date": "2026-10-28",
+          "pct_chg": 9.26,
+          "turnover_pct": 5.21,
+          "vol_ratio_20d": 1.4,
+          "main_net_yi": 2.3,
+          "matched_announcements_t0_t1": [
+            "长川科技:杭州长川科技股份有限公司关于召开2026年第三季度业绩说明会的公告",
+            "长川科技:杭州长川科技股份有限公司董事会议事规则(2026年10月)",
+            "长川科技:杭州长川科技股份有限公司2026年第三季度报告披露的提示性公告"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 18.01,
+          "turnover_pct": 7.16,
+          "vol_ratio_20d": 1.67,
+          "main_net_yi": 5.34,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-16",
+          "pct_chg": -10.11,
+          "turnover_pct": 5.74,
+          "vol_ratio_20d": 1.2,
+          "main_net_yi": -2.86,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 20.0,
+          "turnover_pct": 6.51,
+          "vol_ratio_20d": 1.24,
+          "main_net_yi": 6.04,
+          "matched_announcements_t0_t1": [
+            "长川科技:杭州长川科技股份有限公司关于签署募集资金四方监管协议的公告"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "pct_chg": 18.91,
+          "turnover_pct": 9.36,
+          "vol_ratio_20d": 1.71,
+          "main_net_yi": 3.75,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 97,
+      "snapshot": {
+        "code": "300604",
+        "name": "长川科技",
+        "latest_price_cny": 199.19,
+        "pe_ttm": 54.94,
+        "pb": 13.7,
+        "total_mktcap_yi": 1292.61,
+        "float_mktcap_yi": 981.59,
+        "turnover_pct": 1.19,
+        "pct_chg": -0.55
+      },
+      "ok": true
+    },
+    "600667": {
+      "code": "600667",
+      "name": "太极实业",
+      "board": "沪主板(±10%)",
+      "dual_source_max_diff_pct": 0.0349,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -44.39,
+        "drawdown_from_6m_high_pct": -64.82,
+        "rebound_from_6m_low_pct": 6.61,
+        "high_6m_date": "2026-07-01",
+        "low_6m_date": "2026-11-26",
+        "latest_pct_chg": -0.7,
+        "latest_turnover_pct": 1.11,
+        "avg_turnover_6m_pct": 10.03,
+        "latest_vol_ratio_20d": 0.25,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 59.7,
+        "main_net_6m_yi": -111.51,
+        "main_net_20d_yi": -1.06,
+        "main_net_5d_yi": -1.06
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-07-01",
+          "pct_chg": 10.01,
+          "turnover_pct": 19.85,
+          "vol_ratio_20d": 1.21,
+          "main_net_yi": 6.73,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-02",
+          "pct_chg": -10.0,
+          "turnover_pct": 18.76,
+          "vol_ratio_20d": 1.14,
+          "main_net_yi": -18.86,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 10.01,
+          "turnover_pct": 16.33,
+          "vol_ratio_20d": 0.96,
+          "main_net_yi": 1.92,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-13",
+          "pct_chg": -10.02,
+          "turnover_pct": 13.71,
+          "vol_ratio_20d": 0.81,
+          "main_net_yi": -7.02,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 10.03,
+          "turnover_pct": 17.62,
+          "vol_ratio_20d": 1.12,
+          "main_net_yi": 1.52,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-30",
+          "pct_chg": -10.01,
+          "turnover_pct": 15.48,
+          "vol_ratio_20d": 1.02,
+          "main_net_yi": -5.7,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-31",
+          "pct_chg": 10.03,
+          "turnover_pct": 17.66,
+          "vol_ratio_20d": 1.17,
+          "main_net_yi": 23.85,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-11",
+          "pct_chg": 10.02,
+          "turnover_pct": 15.29,
+          "vol_ratio_20d": 0.97,
+          "main_net_yi": 13.57,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-09-10",
+          "pct_chg": 10.03,
+          "turnover_pct": 9.13,
+          "vol_ratio_20d": 0.9,
+          "main_net_yi": 18.91,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 8.71,
+          "turnover_pct": 9.98,
+          "vol_ratio_20d": 1.61,
+          "main_net_yi": 2.23,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 10.02,
+          "turnover_pct": 6.78,
+          "vol_ratio_20d": 1.22,
+          "main_net_yi": 3.16,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-30",
+          "pct_chg": 8.94,
+          "turnover_pct": 8.07,
+          "vol_ratio_20d": 1.43,
+          "main_net_yi": -0.72,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 31,
+      "snapshot": {
+        "code": "600667",
+        "name": "太极实业",
+        "latest_price_cny": 11.29,
+        "pe_ttm": 43.77,
+        "pb": 2.68,
+        "total_mktcap_yi": 236.14,
+        "float_mktcap_yi": 236.14,
+        "turnover_pct": 1.11,
+        "pct_chg": -0.7
+      },
+      "ok": true
+    },
+    "002979": {
+      "code": "002979",
+      "name": "雷赛智能",
+      "board": "深主板(±10%)",
+      "dual_source_max_diff_pct": 0.002,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": 6.72,
+        "drawdown_from_6m_high_pct": -24.78,
+        "rebound_from_6m_low_pct": 41.95,
+        "high_6m_date": "2026-07-06",
+        "low_6m_date": "2026-11-23",
+        "latest_pct_chg": -1.8,
+        "latest_turnover_pct": 3.6,
+        "avg_turnover_6m_pct": 6.47,
+        "latest_vol_ratio_20d": 0.52,
+        "above_ma20": true,
+        "above_ma60": true,
+        "realized_vol_20d_ann_pct": 68.9,
+        "main_net_6m_yi": 4.9,
+        "main_net_20d_yi": 2.19,
+        "main_net_5d_yi": -1.59
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-07-06",
+          "pct_chg": 5.37,
+          "turnover_pct": 26.67,
+          "vol_ratio_20d": 3.77,
+          "main_net_yi": 0.38,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-30",
+          "pct_chg": -9.54,
+          "turnover_pct": 6.93,
+          "vol_ratio_20d": 0.79,
+          "main_net_yi": -0.27,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-31",
+          "pct_chg": 10.01,
+          "turnover_pct": 5.99,
+          "vol_ratio_20d": 0.67,
+          "main_net_yi": 0.33,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-08-19",
+          "pct_chg": -10.01,
+          "turnover_pct": 8.15,
+          "vol_ratio_20d": 1.16,
+          "main_net_yi": -0.76,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-09",
+          "pct_chg": 9.99,
+          "turnover_pct": 5.91,
+          "vol_ratio_20d": 2.31,
+          "main_net_yi": 1.19,
+          "matched_announcements_t0_t1": [
+            "雷赛智能:关于变更向特定对象发行股票项目保荐代表人的公告",
+            "雷赛智能:中信建投证券股份有限公司关于深圳市雷赛智能控制股份有限公司向特定对象发行股票之发行保荐书",
+            "雷赛智能:深圳市雷赛智能控制股份有限公司向特定对象发行股票募集说明书(注册稿)"
+          ]
+        },
+        {
+          "date": "2026-10-13",
+          "pct_chg": 6.62,
+          "turnover_pct": 7.71,
+          "vol_ratio_20d": 2.67,
+          "main_net_yi": 0.58,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-15",
+          "pct_chg": -9.49,
+          "turnover_pct": 7.26,
+          "vol_ratio_20d": 2.21,
+          "main_net_yi": -0.33,
+          "matched_announcements_t0_t1": [
+            "雷赛智能:2026年前三季度业绩预告"
+          ]
+        },
+        {
+          "date": "2026-10-23",
+          "pct_chg": 9.99,
+          "turnover_pct": 8.81,
+          "vol_ratio_20d": 2.01,
+          "main_net_yi": 0.61,
+          "matched_announcements_t0_t1": [
+            "雷赛智能:第六届董事会第二次会议决议公告",
+            "雷赛智能:关于授权公司董事长兼总经理李卫平先生审议批准公司分子公司和办事处相关事项的公告",
+            "雷赛智能:2026年三季度报告"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "pct_chg": 9.55,
+          "turnover_pct": 8.63,
+          "vol_ratio_20d": 1.03,
+          "main_net_yi": 0.38,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 10.0,
+          "turnover_pct": 6.77,
+          "vol_ratio_20d": 0.95,
+          "main_net_yi": 0.91,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-30",
+          "pct_chg": 9.99,
+          "turnover_pct": 8.22,
+          "vol_ratio_20d": 1.17,
+          "main_net_yi": 0.28,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-12-16",
+          "pct_chg": 10.0,
+          "turnover_pct": 13.29,
+          "vol_ratio_20d": 2.07,
+          "main_net_yi": 2.72,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 98,
+      "snapshot": {
+        "code": "002979",
+        "name": "雷赛智能",
+        "latest_price_cny": 57.38,
+        "pe_ttm": 45.46,
+        "pb": 8.55,
+        "total_mktcap_yi": 181.36,
+        "float_mktcap_yi": 129.85,
+        "turnover_pct": 3.6,
+        "pct_chg": -1.76
+      },
+      "ok": true
+    },
+    "600206": {
+      "code": "600206",
+      "name": "有研新材",
+      "board": "沪主板(±10%)",
+      "dual_source_max_diff_pct": 0.0102,
+      "dual_source_overlap_days": 151,
+      "window_6m": {
+        "start": "2026-06-23",
+        "end": "2026-12-23",
+        "days": 126,
+        "ret_6m_pct": -21.27,
+        "drawdown_from_6m_high_pct": -45.44,
+        "rebound_from_6m_low_pct": 19.9,
+        "high_6m_date": "2026-06-30",
+        "low_6m_date": "2026-11-03",
+        "latest_pct_chg": 0.08,
+        "latest_turnover_pct": 2.23,
+        "avg_turnover_6m_pct": 10.76,
+        "latest_vol_ratio_20d": 0.29,
+        "above_ma20": false,
+        "above_ma60": false,
+        "realized_vol_20d_ann_pct": 67.1,
+        "main_net_6m_yi": -104.56,
+        "main_net_20d_yi": -14.38,
+        "main_net_5d_yi": -5.64
+      },
+      "top_anomaly_days": [
+        {
+          "date": "2026-06-29",
+          "pct_chg": 9.07,
+          "turnover_pct": 18.4,
+          "vol_ratio_20d": 1.39,
+          "main_net_yi": null,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-01",
+          "pct_chg": -10.01,
+          "turnover_pct": 16.93,
+          "vol_ratio_20d": 1.18,
+          "main_net_yi": -10.46,
+          "matched_announcements_t0_t1": [
+            "有研新材:有研新材料股份有限公司股票交易风险提示公告",
+            "有研新材:有研新材料股份有限公司第九届董事会第二十五次会议决议公告",
+            "有研新材:有研新材料股份有限公司2026年第一次临时股东会决议公告"
+          ]
+        },
+        {
+          "date": "2026-07-09",
+          "pct_chg": 10.01,
+          "turnover_pct": 15.57,
+          "vol_ratio_20d": 0.96,
+          "main_net_yi": 4.37,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-13",
+          "pct_chg": -10.01,
+          "turnover_pct": 13.98,
+          "vol_ratio_20d": 0.89,
+          "main_net_yi": -5.4,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-07-21",
+          "pct_chg": 10.02,
+          "turnover_pct": 13.96,
+          "vol_ratio_20d": 0.95,
+          "main_net_yi": -0.09,
+          "matched_announcements_t0_t1": [
+            "有研新材:有研新材料股份有限公司关于股票价格异常波动的公告"
+          ]
+        },
+        {
+          "date": "2026-08-06",
+          "pct_chg": 10.01,
+          "turnover_pct": 12.17,
+          "vol_ratio_20d": 0.94,
+          "main_net_yi": 5.92,
+          "matched_announcements_t0_t1": [
+            "有研新材:有研新材料股份有限公司第九届董事会第二十九次临时会议决议公告",
+            "有研新材:有研新材料股份有限公司2026年第二次临时股东会决议公告",
+            "有研新材:北京市汉达律师事务所关于有研新材料股份有限公司2026年第二次临时股东大会的法律意见书"
+          ]
+        },
+        {
+          "date": "2026-09-16",
+          "pct_chg": 9.99,
+          "turnover_pct": 8.97,
+          "vol_ratio_20d": 0.97,
+          "main_net_yi": 9.09,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-10-14",
+          "pct_chg": -10.0,
+          "turnover_pct": 8.82,
+          "vol_ratio_20d": 0.96,
+          "main_net_yi": -5.81,
+          "matched_announcements_t0_t1": [
+            "有研新材:有研新材料股份有限公司关于第三季度计提资产减值准备的公告",
+            "有研新材:有研新材料股份有限公司第九届董事会第三十次临时会议决议公告",
+            "有研新材:有研新材料股份有限公司2026年第三季度报告"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "pct_chg": 9.99,
+          "turnover_pct": 9.15,
+          "vol_ratio_20d": 1.16,
+          "main_net_yi": 5.2,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-05",
+          "pct_chg": 10.0,
+          "turnover_pct": 10.98,
+          "vol_ratio_20d": 1.34,
+          "main_net_yi": 7.87,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-17",
+          "pct_chg": 10.01,
+          "turnover_pct": 14.51,
+          "vol_ratio_20d": 1.6,
+          "main_net_yi": 14.89,
+          "matched_announcements_t0_t1": []
+        },
+        {
+          "date": "2026-11-27",
+          "pct_chg": 10.0,
+          "turnover_pct": 11.51,
+          "vol_ratio_20d": 1.11,
+          "main_net_yi": 5.84,
+          "matched_announcements_t0_t1": []
+        }
+      ],
+      "announcements_count_6m": 60,
+      "snapshot": {
+        "code": "600206",
+        "name": "有研新材",
+        "latest_price_cny": 37.84,
+        "pe_ttm": 91.25,
+        "pb": 7.16,
+        "total_mktcap_yi": 320.34,
+        "float_mktcap_yi": 320.34,
+        "turnover_pct": 2.23,
+        "pct_chg": 0.08
+      },
+      "ok": true
+    }
+  }
+}

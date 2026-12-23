@@ -1,0 +1,490 @@
+{
+  "generated_at_utc": "2026-12-23T08:17:11.967563+00:00",
+  "southbound_hk_flows": {
+    "ok": true,
+    "unit": "亿港元",
+    "latest_date": "2026-12-22",
+    "latest_net_yi": -14.08,
+    "sum_5d_yi": -39.64,
+    "history": [
+      {
+        "date": "2026-12-22",
+        "net_yi": -14.08
+      },
+      {
+        "date": "2026-12-21",
+        "net_yi": 13.51
+      },
+      {
+        "date": "2026-12-18",
+        "net_yi": -126.49
+      },
+      {
+        "date": "2026-12-17",
+        "net_yi": 22.35
+      },
+      {
+        "date": "2026-12-16",
+        "net_yi": 65.07
+      }
+    ]
+  },
+  "ashare_benchmarks": {
+    "000300": {
+      "name": "沪深300",
+      "date": "2026-12-23",
+      "close": 3929.45,
+      "pct_chg": -0.68,
+      "ker_14d": 0.551,
+      "chop_14d": 50.4,
+      "vol_yz_20d_ann_pct": 15.7
+    },
+    "399006": {
+      "name": "创业板指",
+      "date": "2026-12-23",
+      "close": 2227.33,
+      "pct_chg": -2.52,
+      "ker_14d": 0.448,
+      "chop_14d": 50.0,
+      "vol_yz_20d_ann_pct": 39.4
+    }
+  },
+  "ashare_watchlist": [
+    {
+      "code": "601398",
+      "secid": "1.601398",
+      "tx_sym": "sh601398",
+      "name": "工商银行",
+      "role": "当前防守底仓",
+      "board": "沪主板(±10%)",
+      "quant": {
+        "latest_date": "2026-12-23",
+        "latest_close": 8.81,
+        "latest_pct_chg": 0.92,
+        "dd_from_6m_high_pct": -7.17,
+        "above_ma20": false,
+        "above_ma60": true,
+        "ma20": 8.909,
+        "ma60": 8.676,
+        "vol_yz_20d_ann_pct": 22.7,
+        "ker_14d": 0.209,
+        "chop_14d": 53.1,
+        "cmf_20d": 0.182,
+        "qlib_rsv20": 0.347,
+        "wq_alpha101": 0.687,
+        "vol_ratio_20d": 0.99,
+        "vol_pct_rank_6m": 62.5,
+        "crowding_flag": "正常",
+        "regime_label": "强震荡绞肉区(禁止追高)",
+        "vol_target_pos_cap_pct": 79.3,
+        "traffic_light": "🟡 观察支撑",
+        "action_advice": "跌破MA20或资金转弱，守住MA60可继续持有，破位减半",
+        "oos_backtest": {
+          "strategy_ret_pct": -10.02,
+          "bh_ret_pct": 25.42,
+          "strategy_mdd_pct": -10.47,
+          "bh_mdd_pct": -6.03,
+          "mdd_saved_pct_pts": -4.44,
+          "win_rate_pct": 33.3,
+          "profit_factor": 0.31,
+          "calmar": -1.19,
+          "exposure_pct": 13.4
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 1,
+        "org_count": 1,
+        "buy_add_ratio_pct": 0.0,
+        "pe_this_year": null,
+        "pe_next_year": null,
+        "latest_broker": "北京智研科信咨询 (2026-10-07, )"
+      },
+      "ok": true
+    },
+    {
+      "code": "002371",
+      "secid": "0.002371",
+      "tx_sym": "sz002371",
+      "name": "北方华创",
+      "role": "进攻备选(设备龙头)",
+      "board": "深主板(±10%)",
+      "quant": {
+        "latest_date": "2026-12-23",
+        "latest_close": 515.0,
+        "latest_pct_chg": -2.46,
+        "dd_from_6m_high_pct": -46.76,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 541.211,
+        "ma60": 554.924,
+        "vol_yz_20d_ann_pct": 63.8,
+        "ker_14d": 0.182,
+        "chop_14d": 65.5,
+        "cmf_20d": -0.158,
+        "qlib_rsv20": 0.384,
+        "wq_alpha101": -0.712,
+        "vol_ratio_20d": 0.7,
+        "vol_pct_rank_6m": 35.0,
+        "crowding_flag": "正常",
+        "regime_label": "强震荡绞肉区(禁止追高)",
+        "vol_target_pos_cap_pct": 34.5,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 10.31,
+          "bh_ret_pct": -13.79,
+          "strategy_mdd_pct": -10.41,
+          "bh_mdd_pct": -58.77,
+          "mdd_saved_pct_pts": 48.36,
+          "win_rate_pct": 55.6,
+          "profit_factor": 1.39,
+          "calmar": 1.26,
+          "exposure_pct": 26.9
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 7,
+        "org_count": 7,
+        "buy_add_ratio_pct": 85.7,
+        "pe_this_year": 49.6,
+        "pe_next_year": 34.8,
+        "latest_broker": "华安证券 (2026-12-04, 买入)"
+      },
+      "ok": true
+    },
+    {
+      "code": "300308",
+      "secid": "0.300308",
+      "tx_sym": "sz300308",
+      "name": "中际旭创",
+      "role": "进攻备选(光模块)",
+      "board": "创业板(±20%)",
+      "quant": {
+        "latest_date": "2026-12-23",
+        "latest_close": 375.83,
+        "latest_pct_chg": -6.38,
+        "dd_from_6m_high_pct": -72.03,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 443.406,
+        "ma60": 540.688,
+        "vol_yz_20d_ann_pct": 74.7,
+        "ker_14d": 0.469,
+        "chop_14d": 43.8,
+        "cmf_20d": -0.086,
+        "qlib_rsv20": 0.014,
+        "wq_alpha101": -0.831,
+        "vol_ratio_20d": 1.09,
+        "vol_pct_rank_6m": 75.8,
+        "crowding_flag": "正常",
+        "regime_label": "顺畅趋势区",
+        "vol_target_pos_cap_pct": 29.4,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 31.12,
+          "bh_ret_pct": -65.23,
+          "strategy_mdd_pct": -5.03,
+          "bh_mdd_pct": -85.8,
+          "mdd_saved_pct_pts": 80.77,
+          "win_rate_pct": 65.0,
+          "profit_factor": 2.29,
+          "calmar": 8.08,
+          "exposure_pct": 29.9
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 9,
+        "org_count": 8,
+        "buy_add_ratio_pct": 88.9,
+        "pe_this_year": 18.2,
+        "pe_next_year": 9.0,
+        "latest_broker": "国盛证券 (2026-11-20, )"
+      },
+      "ok": true
+    },
+    {
+      "code": "300604",
+      "secid": "0.300604",
+      "tx_sym": "sz300604",
+      "name": "长川科技",
+      "role": "进攻备选(测试设备)",
+      "board": "创业板(±20%)",
+      "quant": {
+        "latest_date": "2026-12-23",
+        "latest_close": 190.39,
+        "latest_pct_chg": -4.95,
+        "dd_from_6m_high_pct": -51.79,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 219.637,
+        "ma60": 206.04,
+        "vol_yz_20d_ann_pct": 78.6,
+        "ker_14d": 0.604,
+        "chop_14d": 37.5,
+        "cmf_20d": -0.175,
+        "qlib_rsv20": 0.273,
+        "wq_alpha101": -0.636,
+        "vol_ratio_20d": 0.72,
+        "vol_pct_rank_6m": 23.3,
+        "crowding_flag": "缩量冰点",
+        "regime_label": "顺畅趋势区",
+        "vol_target_pos_cap_pct": 28.0,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 16.22,
+          "bh_ret_pct": -59.14,
+          "strategy_mdd_pct": -6.33,
+          "bh_mdd_pct": -85.89,
+          "mdd_saved_pct_pts": 79.55,
+          "win_rate_pct": 58.0,
+          "profit_factor": 1.7,
+          "calmar": 3.29,
+          "exposure_pct": 24.9
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 1,
+        "inst_net_buy_90d_wan": 14018.5,
+        "latest": {
+          "date": "2026-11-27",
+          "inst_net_buy_wan": 14018.5,
+          "explanation": "日涨幅达到15%的前5只证券"
+        }
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 2,
+        "org_count": 2,
+        "buy_add_ratio_pct": 100.0,
+        "pe_this_year": 46.8,
+        "pe_next_year": 32.6,
+        "latest_broker": "东吴证券 (2026-10-29, 买入)"
+      },
+      "ok": true
+    },
+    {
+      "code": "002979",
+      "secid": "0.002979",
+      "tx_sym": "sz002979",
+      "name": "雷赛智能",
+      "role": "进攻备选(机器人伺服)",
+      "board": "深主板(±10%)",
+      "quant": {
+        "latest_date": "2026-12-23",
+        "latest_close": 56.79,
+        "latest_pct_chg": -2.77,
+        "dd_from_6m_high_pct": -25.53,
+        "above_ma20": true,
+        "above_ma60": true,
+        "ma20": 51.867,
+        "ma60": 51.44,
+        "vol_yz_20d_ann_pct": 62.8,
+        "ker_14d": 0.297,
+        "chop_14d": 44.4,
+        "cmf_20d": 0.001,
+        "qlib_rsv20": 0.821,
+        "wq_alpha101": -0.494,
+        "vol_ratio_20d": 0.95,
+        "vol_pct_rank_6m": 55.0,
+        "crowding_flag": "正常",
+        "regime_label": "温和过渡区",
+        "vol_target_pos_cap_pct": 35.0,
+        "traffic_light": "🟡 轻仓试探/观察",
+        "action_advice": "信号分歧，严格控制单票仓位≤15%",
+        "oos_backtest": {
+          "strategy_ret_pct": 14.25,
+          "bh_ret_pct": 2.58,
+          "strategy_mdd_pct": -17.66,
+          "bh_mdd_pct": -47.8,
+          "mdd_saved_pct_pts": 30.14,
+          "win_rate_pct": 59.2,
+          "profit_factor": 1.46,
+          "calmar": 1.03,
+          "exposure_pct": 24.4
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 1,
+        "inst_net_buy_90d_wan": -1141.1,
+        "latest": {
+          "date": "2026-12-16",
+          "inst_net_buy_wan": -1141.1,
+          "explanation": "日涨幅偏离值达到7%的前5只证券"
+        }
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 5,
+        "org_count": 4,
+        "buy_add_ratio_pct": 100.0,
+        "pe_this_year": 42.3,
+        "pe_next_year": 28.3,
+        "latest_broker": "华龙证券 (2026-10-28, 增持)"
+      },
+      "ok": true
+    }
+  ],
+  "hk_watchlist": [
+    {
+      "code": "07709.HK",
+      "tx_sym": "hk07709",
+      "name": "南方两倍做多海力士",
+      "role": "核心盯盘目标(2x杠杆)",
+      "latest_date": "2026-12-23",
+      "close": 13.8,
+      "pct_chg": 1.17,
+      "ma20": 14.963,
+      "above_ma20": false,
+      "vol_yz_20d_ann_pct": 148.4,
+      "ker_14d": 0.361,
+      "chop_14d": 38.0,
+      "cmf_20d": -0.096,
+      "ok": true
+    },
+    {
+      "code": "03096.HK",
+      "tx_sym": "hk03096",
+      "name": "南方美元货币ETF",
+      "role": "当前港股现金避风港",
+      "latest_date": "2026-12-23",
+      "close": 983.2,
+      "pct_chg": 0.04,
+      "ma20": 982.15,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 2.0,
+      "ker_14d": 0.16,
+      "chop_14d": 47.9,
+      "cmf_20d": 0.589,
+      "ok": true
+    },
+    {
+      "code": "HSI",
+      "tx_sym": "hkHSI",
+      "name": "恒生指数",
+      "role": "港股大盘基准",
+      "latest_date": "2026-12-23",
+      "close": 22593.49,
+      "pct_chg": 1.63,
+      "ma20": 22371.552,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 18.5,
+      "ker_14d": 0.026,
+      "chop_14d": 51.9,
+      "cmf_20d": 0.218,
+      "ok": true
+    },
+    {
+      "code": "HSTECH",
+      "tx_sym": "hkHSTECH",
+      "name": "恒生科技指数",
+      "role": "港股科技情绪基准",
+      "latest_date": "2026-12-23",
+      "close": 3592.58,
+      "pct_chg": 1.32,
+      "ma20": 3559.939,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 33.2,
+      "ker_14d": 0.129,
+      "chop_14d": 67.7,
+      "cmf_20d": 0.093,
+      "ok": true
+    }
+  ],
+  "radar_07709": {
+    "latest_date": "2026-12-23",
+    "price_07709_hkd": 13.8,
+    "ma20_07709_hkd": 14.96,
+    "vol_yz_20d_ann_pct": 148.4,
+    "right_side_score": "0/4",
+    "verdict": "🔴 继续持有 03096.HK 吃息等待：07709 仍处高波动震荡损耗区，严禁提前接回",
+    "underlying_skhynix": {
+      "date": "2026-12-22",
+      "close_krw": 1170000,
+      "ma20_krw": 1207450,
+      "above_ma20": false,
+      "vol_yz_20d_ann_pct": 78.7,
+      "ker_14d": 0.165,
+      "chop_14d": 46.9,
+      "cmf_20d": -0.014,
+      "foreign_streak_days": -2,
+      "foreign_5d_net_krw_bn": -652.5
+    },
+    "triggers": [
+      {
+        "id": "T1_FOREIGN_FLOW",
+        "name": "外资连续净买入 ≥ 2天 (000660.KS)",
+        "passed": false,
+        "current": "连续净卖 2 天 (5日净额 -652.5B KRW)",
+        "threshold": "连续净买 ≥ 2 天"
+      },
+      {
+        "id": "T2_EXIT_CHOP",
+        "name": "脱离震荡损耗区 (KER14 ≥ 0.30 且 CHOP14 ≤ 55)",
+        "passed": false,
+        "current": "KER14=0.165, CHOP14=46.9",
+        "threshold": "KER14 ≥ 0.30 & CHOP14 ≤ 55"
+      },
+      {
+        "id": "T3_TREND_RECLAIM",
+        "name": "正股与7709双双站稳MA20且CMF20>0",
+        "passed": false,
+        "current": "07709=13.80 (MA20=14.96), 正股CMF20=-0.014",
+        "threshold": "双站MA20 + CMF20 > 0"
+      },
+      {
+        "id": "T4_POLICY_CLEAR",
+        "name": "12/31 BIS无锡/大连年度许可续期落地",
+        "passed": false,
+        "current": "当前日期 2026-12-23 (距12/31事件窗口未过)",
+        "threshold": "2027-01-01 后靴子落地"
+      },
+      {
+        "id": "T5_PANIC_LEFT_SIDE",
+        "name": "左侧极端恐慌低吸线 (07709 < 10.50 HKD)",
+        "passed": false,
+        "current": "当前 13.80 HKD (距10.50尚差 -23.9%)",
+        "threshold": "< 10.50 HKD 轻仓试探 / < 9.00 HKD 恐慌加档"
+      }
+    ]
+  }
+}

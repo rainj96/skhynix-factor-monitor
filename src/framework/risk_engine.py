@@ -50,6 +50,8 @@ def evaluate_signal_oos(
     cooldown_days: int = 5,
     signal_threshold: float = 0.0,
     allow_short: bool = False,
+    vol_estimator: str = "yang_zhang",
+    chop_gate_max: float | None = None,
 ) -> dict[str, Any]:
     """Run a strict T+1 out-of-sample risk-controlled backtest on a precomputed signal column.
 
@@ -66,9 +68,20 @@ def evaluate_signal_oos(
     if close_col not in df.columns or signal_col not in df.columns:
         raise ValueError(f"DataFrame must contain '{close_col}' and '{signal_col}'")
 
-    work = df[[c for c in ["date", close_col, signal_col] if c in df.columns]].copy()
+    keep_cols = [c for c in ["date", "open", "high", "low", close_col, signal_col, "chop_14d"] if c in df.columns]
+    work = df[keep_cols].copy()
     work["ret"] = work[close_col].pct_change().fillna(0.0)
-    work["vol_20d_ann"] = work["ret"].rolling(20, min_periods=10).std() * math.sqrt(252)
+    if vol_estimator == "yang_zhang" and all(c in work.columns for c in ("open", "high", "low", "close")):
+        from src.framework.alpha_modules import yang_zhang_volatility
+        work["vol_20d_ann"] = yang_zhang_volatility(work, window=20)
+        vol_used = "yang_zhang"
+    else:
+        work["vol_20d_ann"] = work["ret"].rolling(20, min_periods=10).std() * math.sqrt(252)
+        vol_used = "close_to_close"
+    if chop_gate_max is not None and "chop_14d" not in work.columns and all(c in work.columns for c in ("high", "low", "close")):
+        from src.framework.alpha_modules import choppiness_index
+        work["chop_14d"] = choppiness_index(work, window=14)
+    chop_shifted = work["chop_14d"].shift(1) if "chop_14d" in work.columns else pd.Series(np.nan, index=work.index)
 
     costs = MARKET_COSTS.get(market.upper(), MARKET_COSTS["CN_ASHARE"])
     n = len(work)
@@ -104,6 +117,8 @@ def evaluate_signal_oos(
             breaker_trips += 1
         elif pd.isna(raw_sig):
             target_w = 0.0
+        elif chop_gate_max is not None and pd.notna(chop_shifted.iloc[i]) and chop_shifted.iloc[i] > chop_gate_max:
+            target_w = 0.0  # Chop regime gate: disable trend-chasing during noisy sideways chop
         else:
             if raw_sig > signal_threshold:
                 direction = 1.0
@@ -171,6 +186,7 @@ def evaluate_signal_oos(
     return {
         "market": market.upper(),
         "signal_col": signal_col,
+        "vol_estimator": vol_used,
         "trading_days": int(n),
         "active_exposure_pct": round(float((np.abs(weights) > 1e-6).mean() * 100.0), 1),
         "avg_abs_weight": round(float(np.abs(weights).mean()), 3),
