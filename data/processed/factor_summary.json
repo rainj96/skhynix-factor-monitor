@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-23T07:56:20.593150+00:00",
+  "generated_at_utc": "2026-12-23T08:30:47.233121+00:00",
   "price_source": "Naver Finance (KRX 000660)",
   "window_6m": {
     "start": "2026-06-23",
     "end": "2026-12-23",
     "trading_days": 126,
     "start_close_krw": 2555000.0,
-    "latest_close_krw": 1186000.0,
-    "period_return_pct": -53.58,
+    "latest_close_krw": 1181000.0,
+    "period_return_pct": -53.78,
     "high_6m_krw": 2987000.0,
     "high_6m_date": "2026-06-25",
     "low_6m_krw": 1003000.0,
     "low_6m_date": "2026-11-25",
-    "drawdown_from_6m_high_pct": -60.29,
-    "latest_daily_ret_pct": 1.37,
-    "latest_volume": 1650008.0,
+    "drawdown_from_6m_high_pct": -60.46,
+    "latest_daily_ret_pct": 0.94,
+    "latest_volume": 1654273.0,
     "latest_vol_ratio_20d": 0.48,
-    "latest_turnover_krw_t": 1.96,
-    "latest_ma20": 1216050.0,
-    "latest_ma60": 1313767.0,
-    "latest_rsi14": 46.8,
+    "latest_turnover_krw_t": 1.95,
+    "latest_ma20": 1215800.0,
+    "latest_ma60": 1313683.0,
+    "latest_rsi14": 46.4,
     "latest_realized_vol_20d_ann_pct": 71.8,
-    "latest_adr_krw_equiv": 1678804.0,
-    "latest_adr_premium_pct": 41.6
+    "latest_adr_krw_equiv": 1679932.0,
+    "latest_adr_premium_pct": 42.2
   },
   "flows_6m": {
     "available": true,
@@ -66,7 +66,7 @@
     },
     "Normal": {
       "count": 119,
-      "avg_t0_ret_pct": -0.59,
+      "avg_t0_ret_pct": -0.6,
       "avg_fwd_1d_pct": -0.37,
       "avg_fwd_5d_pct": -2.5,
       "avg_fwd_10d_pct": -5.26,
@@ -83,8 +83,8 @@
     },
     "No Active Buyback (无回购/真空期)": {
       "days": 48,
-      "avg_daily_ret_pct": -0.78,
-      "cum_ret_pct": -41.7,
+      "avg_daily_ret_pct": -0.79,
+      "cum_ret_pct": -41.95,
       "avg_foreign_daily_krw_b": -436.0,
       "avg_vol_ratio": 0.96
     }
@@ -96,11 +96,11 @@
       "group": "价量趋势",
       "n_5d": 121,
       "ic_5d": -0.155,
-      "p_5d": 0.0879,
+      "p_5d": 0.087,
       "n_10d": 116,
       "ic_10d": -0.164,
       "p_10d": 0.0761,
-      "latest_value": 0.006
+      "latest_value": 0.002
     },
     {
       "factor": "ret_20d",
@@ -112,19 +112,19 @@
       "n_10d": 116,
       "ic_10d": -0.29,
       "p_10d": 0.0012,
-      "latest_value": 0.17
+      "latest_value": 0.165
     },
     {
       "factor": "dist_ma20_pct",
       "label": "20日均线乖离率 (%)",
       "group": "价量趋势",
       "n_5d": 121,
-      "ic_5d": -0.225,
-      "p_5d": 0.0116,
+      "ic_5d": -0.226,
+      "p_5d": 0.0115,
       "n_10d": 116,
       "ic_10d": -0.25,
       "p_10d": 0.0058,
-      "latest_value": -2.471
+      "latest_value": -2.862
     },
     {
       "factor": "rsi_14",
@@ -136,7 +136,7 @@
       "n_10d": 116,
       "ic_10d": -0.443,
       "p_10d": 0.0,
-      "latest_value": 46.828
+      "latest_value": 46.405
     },
     {
       "factor": "vol_ratio_20d",
@@ -144,43 +144,43 @@
       "group": "放量异动",
       "n_5d": 121,
       "ic_5d": 0.013,
-      "p_5d": 0.8871,
+      "p_5d": 0.8887,
       "n_10d": 116,
       "ic_10d": -0.103,
       "p_10d": 0.2689,
-      "latest_value": 0.481
+      "latest_value": 0.482
     },
     {
       "factor": "signed_vol_pressure",
       "label": "带方向放量强度 (符号×放量倍数)",
       "group": "放量异动",
       "n_5d": 121,
-      "ic_5d": -0.056,
-      "p_5d": 0.5389,
+      "ic_5d": -0.058,
+      "p_5d": 0.5281,
       "n_10d": 116,
       "ic_10d": -0.056,
       "p_10d": 0.551,
-      "latest_value": 0.481
+      "latest_value": 0.482
     },
     {
       "factor": "realized_vol_20d_ann",
       "label": "20日年化波动率 (%)",
       "group": "风险波动",
       "n_5d": 121,
-      "ic_5d": 0.011,
-      "p_5d": 0.9011,
+      "ic_5d": 0.013,
+      "p_5d": 0.8908,
       "n_10d": 116,
       "ic_10d": 0.127,
       "p_10d": 0.172,
-      "latest_value": 71.781
+      "latest_value": 71.759
     },
     {
       "factor": "foreign_cum_5d_t",
       "label": "外资5日累计净买入 (万亿韩元)",
       "group": "资金流向",
       "n_5d": 116,
-      "ic_5d": 0.019,
-      "p_5d": 0.841,
+      "ic_5d": 0.018,
+      "p_5d": 0.8437,
       "n_10d": 111,
       "ic_10d": 0.085,
       "p_10d": 0.374,
@@ -191,8 +191,8 @@
       "label": "外资20日累计净买入 (万亿韩元)",
       "group": "资金流向",
       "n_5d": 101,
-      "ic_5d": 0.1,
-      "p_5d": 0.3168,
+      "ic_5d": 0.099,
+      "p_5d": 0.3199,
       "n_10d": 96,
       "ic_10d": 0.312,
       "p_10d": 0.0014,
@@ -204,7 +204,7 @@
       "group": "资金流向",
       "n_5d": 116,
       "ic_5d": -0.156,
-      "p_5d": 0.0918,
+      "p_5d": 0.0928,
       "n_10d": 111,
       "ic_10d": -0.094,
       "p_10d": 0.3242,
@@ -215,8 +215,8 @@
       "label": "外资持股比例20日变化 (pct)",
       "group": "资金流向",
       "n_5d": 119,
-      "ic_5d": -0.003,
-      "p_5d": 0.9718,
+      "ic_5d": -0.004,
+      "p_5d": 0.9625,
       "n_10d": 114,
       "ic_10d": 0.111,
       "p_10d": 0.2383,
@@ -227,8 +227,8 @@
       "label": "其他法人(含公司回购)5日净买入 (万亿)",
       "group": "公司行为/资金",
       "n_5d": 116,
-      "ic_5d": 0.02,
-      "p_5d": 0.8315,
+      "ic_5d": 0.019,
+      "p_5d": 0.837,
       "n_10d": 111,
       "ic_10d": 0.049,
       "p_10d": 0.6108,
@@ -240,7 +240,7 @@
       "group": "公司行为/资金",
       "n_5d": 121,
       "ic_5d": 0.037,
-      "p_5d": 0.6846,
+      "p_5d": 0.6886,
       "n_10d": 116,
       "ic_10d": 0.203,
       "p_10d": 0.0272,
@@ -251,12 +251,12 @@
       "label": "纳斯达克SKHY ADR对KRX溢价率 (%)",
       "group": "跨市场套利",
       "n_5d": 108,
-      "ic_5d": 0.257,
-      "p_5d": 0.0063,
+      "ic_5d": 0.256,
+      "p_5d": 0.0064,
       "n_10d": 103,
       "ic_10d": 0.158,
       "p_10d": 0.1076,
-      "latest_value": 41.552
+      "latest_value": 42.247
     },
     {
       "factor": "SOX_ret_20d",
@@ -264,7 +264,7 @@
       "group": "全球半导体联动",
       "n_5d": 121,
       "ic_5d": -0.233,
-      "p_5d": 0.009,
+      "p_5d": 0.0089,
       "n_10d": 116,
       "ic_10d": -0.252,
       "p_10d": 0.0055,
@@ -275,8 +275,8 @@
       "label": "英伟达(NVDA) 20日涨跌",
       "group": "核心客户联动",
       "n_5d": 121,
-      "ic_5d": -0.004,
-      "p_5d": 0.9691,
+      "ic_5d": -0.003,
+      "p_5d": 0.9739,
       "n_10d": 116,
       "ic_10d": 0.037,
       "p_10d": 0.6929,
@@ -287,8 +287,8 @@
       "label": "美光(MU) 20日涨跌",
       "group": "同业存储联动",
       "n_5d": 121,
-      "ic_5d": -0.158,
-      "p_5d": 0.0812,
+      "ic_5d": -0.159,
+      "p_5d": 0.0794,
       "n_10d": 116,
       "ic_10d": -0.232,
       "p_10d": 0.0109,
@@ -299,12 +299,12 @@
       "label": "美元/韩元 20日涨跌",
       "group": "汇率宏观",
       "n_5d": 121,
-      "ic_5d": -0.251,
-      "p_5d": 0.0046,
+      "ic_5d": -0.252,
+      "p_5d": 0.0044,
       "n_10d": 116,
       "ic_10d": -0.318,
       "p_10d": 0.0003,
-      "latest_value": -0.005
+      "latest_value": -0.004
     }
   ],
   "event_study": [
@@ -634,7 +634,7 @@
       "close_krw": 1179000.0,
       "t0_ret_pct": 2.52,
       "t_plus_3d_pct": 5.77,
-      "t_plus_5d_pct": 0.59,
+      "t_plus_5d_pct": 0.17,
       "vol_ratio_20d": 0.98,
       "foreign_net_krw_b": -350.4
     },
@@ -670,71 +670,71 @@
     }
   ],
   "news_summary": {
-    "total": 126,
-    "positive": 19,
-    "negative": 18,
-    "mixed": 8,
-    "neutral": 81,
+    "total": 127,
+    "positive": 16,
+    "negative": 19,
+    "mixed": 10,
+    "neutral": 82,
     "by_category": {
       "CapEx/Supply": {
-        "total": 12,
-        "positive": 1,
-        "negative": 0
-      },
-      "Competitor": {
-        "total": 8,
-        "positive": 1,
-        "negative": 4
-      },
-      "Earnings/Financials": {
-        "total": 4,
+        "total": 15,
         "positive": 2,
         "negative": 0
       },
+      "Competitor": {
+        "total": 10,
+        "positive": 1,
+        "negative": 3
+      },
+      "Earnings/Financials": {
+        "total": 5,
+        "positive": 3,
+        "negative": 0
+      },
       "Flows/Ratings": {
-        "total": 16,
-        "positive": 8,
+        "total": 13,
+        "positive": 5,
         "negative": 2
       },
       "General": {
-        "total": 43,
-        "positive": 5,
+        "total": 39,
+        "positive": 3,
         "negative": 1
       },
       "HBM/AI/Nvidia": {
-        "total": 35,
+        "total": 32,
         "positive": 2,
         "negative": 8
       },
       "Policy/Geopolitics": {
-        "total": 8,
+        "total": 13,
         "positive": 0,
-        "negative": 3
+        "negative": 5
       }
     },
-    "tone_balance": 0.027
+    "tone_balance": -0.086
   },
   "tactical_score": {
-    "composite": -35.0,
+    "composite": -36.8,
     "regime": "防御偏空 / 左侧筑底观察 (Defensive Bearish)",
     "pillars": {
       "trend_price": -16.0,
       "volume_volatility": -6.0,
       "flows_buyback": -5.0,
       "cross_asset_adr": -0.8,
-      "news_policy": -7.2
+      "news_policy": -9.0
     }
   },
   "conservative_envelope": {
     "daily_vol_20d_pct": 4.52,
-    "horizon_1m_bear_krw": 905000.0,
-    "horizon_1m_base_low_krw": 1025000.0,
-    "horizon_1m_base_high_krw": 1264000.0,
-    "horizon_1m_bull_krw": 1384000.0,
-    "horizon_3m_bear_krw": 708000.0,
-    "horizon_3m_base_low_krw": 937000.0,
-    "horizon_3m_base_high_krw": 1352000.0,
-    "horizon_3m_bull_krw": 1539000.0,
+    "horizon_1m_bear_krw": 899000.0,
+    "horizon_1m_base_low_krw": 1018000.0,
+    "horizon_1m_base_high_krw": 1257000.0,
+    "horizon_1m_bull_krw": 1376000.0,
+    "horizon_3m_bear_krw": 702000.0,
+    "horizon_3m_base_low_krw": 930000.0,
+    "horizon_3m_base_high_krw": 1343000.0,
+    "horizon_3m_bull_krw": 1529000.0,
     "key_support_1_krw": 1003000.0,
     "key_resistance_ma20_krw": 1216000.0,
     "key_resistance_ma60_krw": 1314000.0
