@@ -1,29 +1,29 @@
 {
-  "fetched_at_utc": "2026-12-22T13:53:04.597515+00:00",
+  "fetched_at_utc": "2026-12-23T07:56:07.029055+00:00",
   "stock_name": "SK하이닉스",
   "total_infos": {
-    "lastClosePrice": "1,247,000",
-    "openPrice": "1,238,000",
-    "highPrice": "1,242,000",
-    "lowPrice": "1,169,000",
-    "accumulatedTradingVolume": "2,776,958",
-    "accumulatedTradingValue": "3조 3,186억",
-    "marketValue": "826조 9,549억",
-    "foreignRate": "49.06%",
+    "lastClosePrice": "1,182,000",
+    "openPrice": "1,186,000",
+    "highPrice": "1,215,000",
+    "lowPrice": "1,172,000",
+    "accumulatedTradingVolume": "2,444,301",
+    "accumulatedTradingValue": "2조 9,042억",
+    "marketValue": "838조 2,637억",
+    "foreignRate": "49.02%",
     "highPriceOf52Weeks": "3,002,000",
-    "lowPriceOf52Weeks": "581,000",
-    "per": "4.47배",
+    "lowPriceOf52Weeks": "584,000",
+    "per": "4.53배",
     "eps": "261,625원",
-    "cnsPer": "3.30배",
+    "cnsPer": "3.35배",
     "cnsEps": "354,185원",
-    "pbr": "2.70배",
+    "pbr": "2.73배",
     "bps": "433,826원",
-    "dividendYieldRatio": "1.81%",
+    "dividendYieldRatio": "1.91%",
     "dividend": "22,625원"
   },
   "consensus": {
     "itemCode": "000660",
-    "createDate": "2026-12-21",
+    "createDate": "2026-12-22",
     "recommMean": "4.00",
     "priceTargetMean": "2,920,952"
   },
@@ -42,7 +42,7 @@
         "text": "하락",
         "name": "FALLING"
       },
-      "accumulatedTradingVolume": "1,761,304"
+      "accumulatedTradingVolume": "1,764,513"
     },
     {
       "itemCode": "000660",
