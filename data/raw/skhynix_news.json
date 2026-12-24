@@ -129,16 +129,6 @@
     "published_utc": "2026-12-24T09:09:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "SBS Biz",
-    "title": "연휴 앞둔 코스피 이틀째 상승…산타 랠리 변수는",
-    "link": "https://n.news.naver.com/mnews/article/374/0000551325",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-24T09:09:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
     "title": "28일 넘기면 배당 못 받는다…삼전닉스 지금 살까 말까",
     "link": "https://n.news.naver.com/mnews/article/374/0000551326",
     "category": "Earnings/Financials",
@@ -146,6 +136,16 @@
     "matched_keywords": [
       "배당"
     ]
+  },
+  {
+    "published_utc": "2026-12-24T09:09:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "SBS Biz",
+    "title": "연휴 앞둔 코스피 이틀째 상승…산타 랠리 변수는",
+    "link": "https://n.news.naver.com/mnews/article/374/0000551325",
+    "category": "General",
+    "tone": "Positive",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T09:06:06+00:00",
@@ -211,16 +211,6 @@
   {
     "published_utc": "2026-12-24T08:47:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "매일경제",
-    "title": "美中 무역휴전 연장… 반도체 뇌관은 여전",
-    "link": "https://n.news.naver.com/mnews/article/009/0005782550",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-24T08:47:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "서울경제",
     "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
     "link": "https://n.news.naver.com/mnews/article/011/0004696430",
@@ -229,6 +219,16 @@
     "matched_keywords": [
       "ai"
     ]
+  },
+  {
+    "published_utc": "2026-12-24T08:47:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "매일경제",
+    "title": "美中 무역휴전 연장… 반도체 뇌관은 여전",
+    "link": "https://n.news.naver.com/mnews/article/009/0005782550",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T08:46:00+00:00",
@@ -256,6 +256,16 @@
   {
     "published_utc": "2026-12-24T08:43:00+00:00",
     "source_feed": "NaverStockNews",
+    "publisher": "한국일보",
+    "title": "삼전닉스, 1년간 국가예산 90% 벌었다… 4분기 합산 영업익은 230조",
+    "link": "https://n.news.naver.com/mnews/article/469/0000973524",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T08:43:00+00:00",
+    "source_feed": "NaverStockNews",
     "publisher": "디지털데일리",
     "title": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감",
     "link": "https://n.news.naver.com/mnews/article/138/0002253322",
@@ -264,16 +274,6 @@
     "matched_keywords": [
       "외국인"
     ]
-  },
-  {
-    "published_utc": "2026-12-24T08:43:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국일보",
-    "title": "삼전닉스, 1년간 국가예산 90% 벌었다… 4분기 합산 영업익은 230조",
-    "link": "https://n.news.naver.com/mnews/article/469/0000973524",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T08:42:00+00:00",
@@ -290,19 +290,6 @@
   {
     "published_utc": "2026-12-24T08:41:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "주간동아",
-    "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
-    "link": "https://n.news.naver.com/mnews/article/037/0000039391",
-    "category": "Flows/Ratings",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "기관",
-      "외국인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-24T08:41:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "매일경제",
     "title": "“AI서버 투자했는데 불안합니다”…이달에만 두 차례 전망치 하향",
     "link": "https://n.news.naver.com/mnews/article/009/0005782513",
@@ -312,6 +299,19 @@
       "ai",
       "서버",
       "투자"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T08:41:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "주간동아",
+    "title": "외국인·개미 4조 던질 때 기관은 3.8조 담았다",
+    "link": "https://n.news.naver.com/mnews/article/037/0000039391",
+    "category": "Flows/Ratings",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "기관",
+      "외국인"
     ]
   },
   {
@@ -383,6 +383,16 @@
   {
     "published_utc": "2026-12-24T08:20:00+00:00",
     "source_feed": "NaverStockNews",
+    "publisher": "뉴시스",
+    "title": "[올댓차이나] 홍콩 증시, 미중 무역휴전 연장에 상승 마감…H주 0.55%↑",
+    "link": "https://n.news.naver.com/mnews/article/003/0014406110",
+    "category": "General",
+    "tone": "Positive",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T08:20:00+00:00",
+    "source_feed": "NaverStockNews",
     "publisher": "머니투데이",
     "title": "동부건설, AI 반도체 시설 7189억원 수주…플랜트 성장 '청신호'",
     "link": "https://n.news.naver.com/mnews/article/008/0005460121",
@@ -391,16 +401,6 @@
     "matched_keywords": [
       "ai"
     ]
-  },
-  {
-    "published_utc": "2026-12-24T08:20:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "뉴시스",
-    "title": "[올댓차이나] 홍콩 증시, 미중 무역휴전 연장에 상승 마감…H주 0.55%↑",
-    "link": "https://n.news.naver.com/mnews/article/003/0014406110",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T08:20:00+00:00",
@@ -453,6 +453,28 @@
     ]
   },
   {
+    "published_utc": "2026-12-24T08:10:06+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "매일경제 마켓",
+    "title": "SK하이닉스, AI·반도체 펀드에 13조 출자 - 매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zaEdYU0xtUjVsWTZjTW5UN0hRdWhtdnc0bGNkam9lVkNqcmdILXlqZEl4NlNZYlhHdmlMRGw0TmduWXVsbV8xUzFrblhWQWtDbWc?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T08:07:47+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "매일일보",
+    "title": "SK하이닉스 강남 신사옥, 개발계획 조정 여부 주목 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bzF6TVJDeVR2SHFvb1dQa19WWTdBdE5vVF93NWQzU0w2UXFJWHk2VzVPU2ZUOFcxMm1BQmxxdFZZaFZnRFBHRlowUFBvWHRuV1hETVB6Tms2cnRUX3h4T29PVXo?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
     "published_utc": "2026-12-24T08:01:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "신동아",
@@ -492,6 +514,16 @@
     "publisher": "조세일보",
     "title": "SK하이닉스, 'SK' 두 글자 쓰는 데 내년 6532억 낸다",
     "link": "https://n.news.naver.com/mnews/article/123/0002396910",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T07:47:44+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "조세일보",
+    "title": "SK하이닉스, 'SK' 두 글자 쓰는 데 내년 6532억 낸다 - 조세일보",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVlDbGZFOUZ2bDJKQXd6TUNyWEtvTTNrMVRXS1pBRmZBTzdLdDZhNnBPalRrbTFrWjFhWTN6QTlEWFBPQzFydjFVb3JRalVNSnNmd0RzaU9ZbGJYczdJ?oc=5",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
@@ -630,6 +662,18 @@
     "matched_keywords": []
   },
   {
+    "published_utc": "2026-12-24T07:17:59+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "제민일보",
+    "title": "SK하이닉스, 118만 2,000원 마감…미국 반도체 훈풍에 사흘 만에 반등 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VFN0LVc5TlZqYU9sOXluZGJ6RVRvUXlBRzlVMVRCM3BuOFdOeE9aRDE4Z1lMZG5qQU83VEIxY1RObjdNZzFfM1BGTGkyNkI3SkFCMm9zSEphY29PME1zR09MU2x5V0U?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Positive",
+    "matched_keywords": [
+      "미국"
+    ]
+  },
+  {
     "published_utc": "2026-12-24T07:16:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "아이뉴스24",
@@ -664,21 +708,21 @@
   {
     "published_utc": "2026-12-24T07:10:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "이데일리",
-    "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
-    "link": "https://n.news.naver.com/mnews/article/018/0006430706",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-24T07:10:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "매일경제",
     "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
     "link": "https://n.news.naver.com/mnews/article/009/0005782428",
     "category": "General",
     "tone": "Mixed",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T07:10:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "이데일리",
+    "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
+    "link": "https://n.news.naver.com/mnews/article/018/0006430706",
+    "category": "General",
+    "tone": "Neutral",
     "matched_keywords": []
   },
   {
@@ -749,6 +793,16 @@
     "matched_keywords": []
   },
   {
+    "published_utc": "2026-12-24T06:59:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "스마트투데이",
+    "title": "SK하이닉스, 대치동 떠난 지 11년 만에 강남 신사옥 추진 - 스마트투데이",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pOEp5OVNYSkhkMDBhb2hBcTFubDZlTFBPSjNTUjd3OEYxbnY4ZjV2b3B4QzQ2aHhFdEhaS3dtRUZBTmxTSm1xQXF2UnhUZGxGQnJka3NSNk9vVFMwWE93?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
     "published_utc": "2026-12-24T06:55:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "더팩트",
@@ -800,18 +854,6 @@
   {
     "published_utc": "2026-12-24T06:50:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "MBC",
-    "title": "코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락",
-    "link": "https://n.news.naver.com/mnews/article/214/0001544297",
-    "category": "Flows/Ratings",
-    "tone": "Mixed",
-    "matched_keywords": [
-      "기관"
-    ]
-  },
-  {
-    "published_utc": "2026-12-24T06:50:00+00:00",
-    "source_feed": "NaverStockNews",
     "publisher": "뉴시스",
     "title": "코스피, 성탄절 휴장 앞두고 5240선 강보합 마감…외국인은 '팔자'",
     "link": "https://n.news.naver.com/mnews/article/003/0014405832",
@@ -832,6 +874,28 @@
     "matched_keywords": []
   },
   {
+    "published_utc": "2026-12-24T06:50:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "MBC",
+    "title": "코스피, 기관 매수세에 소폭 상승 마감‥코스닥은 하락",
+    "link": "https://n.news.naver.com/mnews/article/214/0001544297",
+    "category": "Flows/Ratings",
+    "tone": "Mixed",
+    "matched_keywords": [
+      "기관"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T06:47:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "Chosunbiz",
+    "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
     "published_utc": "2026-12-24T06:40:04+00:00",
     "source_feed": "GoogleNews-EN",
     "publisher": "Coinpedia",
@@ -842,6 +906,26 @@
     "matched_keywords": [
       "ai"
     ]
+  },
+  {
+    "published_utc": "2026-12-24T06:30:27+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "아이뉴스24",
+    "title": "SK하이닉스, 강남에 신사옥 짓는다⋯옛 르메르디앙호텔 부지 매입 - 아이뉴스24",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VUmhTY3kyZ0FMOWhaQnBoRTE4cnYtR01fZE5iYzEyRGVNVm50cm5xX1NGNEFYaDg3UGxkZktaajlidWYxMWtIYjFTNA?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T06:06:40+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "서울경제",
+    "title": "SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진 - 서울경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HazlZQXF5NEt3RkZITF94S0xRRG0wS2liWERORF94LWpsRkRZdUZDRG12SmNXdlJJWDNaUXhsZ3oyZFh0YS1BSjZHY2RzWVBkeEHSAVNBVV95cUxPVWJ3RFJ6VThfVDRMbFlYRlhLcFZOSlNialk0c3liLTFSbGJtc3BucVJWbVdhcFRyNWs1VFlRU1VmZnQ0LVNjZFdpeUx2dWFLd2oyYw?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T05:53:35+00:00",
@@ -856,6 +940,76 @@
       "investment",
       "skhy"
     ]
+  },
+  {
+    "published_utc": "2026-12-24T05:50:22+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "파이낸셜뉴스",
+    "title": "삼성·SK하이닉스 중 2학년 때 선택…서울대, 입학정원 40명 규모 '취업 보장' 학과 만든다 - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43a0cxeU5BTTNLWmNiRnVreERFQWNqV2daNVNfQ1NybXJnR2RJWmllM0FFOWRFbmh3X2JrUDZMSEk4MTc1TW9Mb1ZuTkxfcWFUamlqLVl5N1FBdw?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T05:49:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "JTBC",
+    "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 - JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T05:35:11+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "전남일보|진일보",
+    "title": "SK하이닉스, 옛 르메르디앙 부지 매입…강남 신사옥 추진 - 전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxMjdQQjJfZFQyUUo0VHJoRkNhWDU4Q2pFY2s4eHJCZ3U4Mk9qeUZuY0FoVkltb2ZOb3dQYkZqQjNjZGhEZXZtdlBua2psc0hVMXpYZEtIamhoSkRDcFN1MFBGUHpxTWNCV1daUjZScw?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-24T05:30:14+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "녹색경제신문",
+    "title": "삼성전자·SK하이닉스, 연말 장비 발주 속도…내년 메모리 증설 본격화 - 녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSHpFbEtTbzM1dmNVN2Q5d1FQekJaYjRDb2NZOS1KQlpLWkFWVnpjeUJIcFJfNDlWMVgzN29UTTF2NjRKM1ZPSFZicG8zbUc0czJSTU5NdS11Z3p2TWVjMFZOQXJWUVND?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Positive",
+    "matched_keywords": [
+      "메모리",
+      "삼성전자",
+      "증설"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T05:27:13+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "인공지능신문",
+    "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대 - 인공지능신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeGc0T1p6ZzV3bG9QODlBX3NYdDVBQ1I5WlV2ZlVGLWkwMFYzR1RRUm53MGIya09CVWJnQ1p6V0M3T3BMSExzcWFqcm12S2tJb01iQzRxazctT2hGZTBycENNYWNyeGM?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai",
+      "인공지능",
+      "투자"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T05:04:52+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합뉴스",
+    "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxamgzdzk4TEE5SGQyY1lPZUdDdURqeF8zdHFlSTctaVVsUlRVd05aek9DM1VxaDZyMWpQbWR6Mm9yc3dLVkVndDFZUGl5V2x4d0Y5T01zZ2NkLTTSAWBBVV95cUxPTzNYWWZJTkdCME9KVXdtX3VuanpYQ3JBUEhYbDBWR21pWm4zOHdITWJBOHlrd1lCcnhTVE1jS1MxUG0ycHlETTJVRWxjd19OdVFueU1EUENxLVZwRF8zR3I?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-24T04:45:10+00:00",
@@ -884,6 +1038,18 @@
     ]
   },
   {
+    "published_utc": "2026-12-24T04:20:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "더나은미래",
+    "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화 - 더나은미래",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
     "published_utc": "2026-12-24T03:45:51+00:00",
     "source_feed": "GoogleNews-Policy",
     "publisher": "digitimes",
@@ -908,6 +1074,19 @@
     ]
   },
   {
+    "published_utc": "2026-12-24T02:23:05+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "AI타임스",
+    "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개 - AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rbWlpWGNIUEhNaWdrWkRoY0drc1RhSTNrRVZvNFpnVExINEtESFRZemJSVks5aC1GMy1hTFNXWkxDQWxvNjYtZDFmLWJJVG5QQlYyNkFOei1zb0JpclB0RjFtcXlraWlFd2c?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai",
+      "미국"
+    ]
+  },
+  {
     "published_utc": "2026-12-24T02:08:25+00:00",
     "source_feed": "GoogleNews-Policy",
     "publisher": "매일경제",
@@ -918,6 +1097,18 @@
     "matched_keywords": [
       "china",
       "samsung"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T01:34:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "경향신문",
+    "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자 - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84VDlhZEZ0eFZWZFpWM25fZW02SDRnSUVJaVBhcnRlNzVkRW5MS3VKbml5Z2pYeHNBNklpeTFDOFg4dVFCYnNSSlJLdElVU0xVZS1LRGZnUnZUd9IBX0FVX3lxTE5qdVRnOS1qQnE2SGR4Q0Y4S0pic09ObTl0dkRVZUNMeEtUQk1XZE5iamg5bnRjYzZjS05IZ3JPaXZWLUNNWm1pRS1VU2JybXk4bWxvaWJsVmI1VzBlZzg4?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
     ]
   },
   {
@@ -952,6 +1143,18 @@
     "publisher": "Yahoo Finance",
     "title": "SK Hynix to invest $10 billion in AI, semiconductor fund - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWVCdzlPQUd4bTREUU02Q3FvcDBlWDZGM2EwQ2xIdFdIMkl3NDVLcTJVb2FZakRaTG0yaDZQYkN1ck9FQ2RCSVNqYXFvRjZNckloY2lmZUZvWkp4bWtlbWduajNXckotNXduYjJEdmV3cEtSbDJ1RjJXM2FObEFUUXlkLWFOTHpBS1J2V0JXSWNJY1dY?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-24T00:21:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "인베스트조선",
+    "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 결정 - 인베스트조선",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjAwR3FuV0VOSEtPUDVKaEZWdTkwODZWR2tZOTU2UmgyN2xhYjVxUV9SMTROMXhGOFJTTl8zRFg1RFR1bi1QSk9fUTNsRjRTakFodG9NUUFIN181VkJYZ1Jhdmk5MnJQYl9WM2QybE9zbTFfSExPWTJOUXZma1E4VzlQQQ?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
@@ -1019,6 +1222,28 @@
     ]
   },
   {
+    "published_utc": "2026-12-23T23:28:38+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "전자신문",
+    "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화 - 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81cjZXT2hXeER1Skc2T2FJWnhVM3JvZ2N4Q1lPbGRWYTRQNkJpTGx6UXEtWTBvWGZXUUUwV3VsQTZ6WlpheTRqOXpkUzJSUQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-23T23:26:08+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "글로벌이코노믹",
+    "title": "[개장 전 주요 공시] SK하이닉스·중앙일보·두산에너빌리티·에스텍 등 - 글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlabC1kN1dzd1pGdHN2YlA1U0FuM29yWEVFVUFGNWp5aTc5QUVIU2czd2V2bGxfNHpobkpuUTBmU2JXVGpvSkNGT1JuSThwQ1B4THIwOGF4T3I0REhpaXZVeU90ZFFrcHhhSkNEa0p3dnFreU12ZzJUZXNWUVdBc1NoekI?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
     "published_utc": "2026-12-23T23:26:06+00:00",
     "source_feed": "GoogleNews-EN",
     "publisher": "CASRAI",
@@ -1028,6 +1253,19 @@
     "tone": "Neutral",
     "matched_keywords": [
       "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-23T23:23:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "Investing.com 한국어",
+    "title": "빅테크가 삼성전자·SK하이닉스 붙잡나…메모리 계약 ’10년 요구설’ By FinancialPost - Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDby1TbXJzNGIwcjJJUUhkNU5aNjRiWUE2dGF3eWxkU1FqbFduRDRIMXlIMlBraEphemRDTlpMeEVadmFnS0YtT2k1cXhHMFo3WFB6aGZPMUc3bzF6bkc4R19kM0lranlYVERfX1BkLXY?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "메모리",
+      "삼성전자"
     ]
   },
   {
@@ -1052,6 +1290,21 @@
     "tone": "Neutral",
     "matched_keywords": [
       "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-23T23:07:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "이투데이",
+    "title": "KB證 “삼성전자·SK하이닉스, 자사주 소각 재평가 기대…배당소득 분리과세 확대 수혜” - 이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McTRvdElvM2JWZmsxQldQMnBRN01aR0FGM1FUd1MwZ3djZHhRa3ZLckZ0WG9vaUZ0VUhwYUxTd19WVUFPbkg4Wm5CZ1FYZGtTLV9HNQ?oc=5",
+    "category": "Earnings/Financials",
+    "tone": "Positive",
+    "matched_keywords": [
+      "배당",
+      "삼성전자",
+      "소각",
+      "자사주"
     ]
   },
   {
@@ -1129,6 +1382,42 @@
       "ai",
       "samsung"
     ]
+  },
+  {
+    "published_utc": "2026-12-23T05:22:13+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합뉴스",
+    "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1M4WlNHUWxUR0VBa2RzMnBUZE9ubThubkNzcWpUWmJxNWRsVmQyaG9JektvdGJBV1hzOFBKMERJOEVoaFlPVHJqY1BqVVJZc0dHdWFZcExJckXSAWBBVV95cUxQME55ZjZOLWo3dUV1ZmtoQmZWNkxvdllkLWZ1RzB1TUJvSHhUTmFLZVZGT3BxZ28wU0s4dTZobEhTZXpFZlJLUzVBaVQ2d3c2c21rLV9EWXFjTkVDcDhWYUk?oc=5",
+    "category": "CapEx/Supply",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "용인",
+      "클러스터"
+    ]
+  },
+  {
+    "published_utc": "2026-12-23T04:34:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합인포맥스",
+    "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\" - 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQXQxVHNxMzBSNndScFlZeWhDUXVvamt1OThCckFNRzhKQzFIQ1psbkY0dzJxbldMWlJpMGpQaHJ6NXBxZzBOTm4tVTJUdU9URXJ2QzVoaFZBNkpUTmExTE55UHhPdlNpZHZuNERtMEw?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "메모리",
+      "삼성전자"
+    ]
+  },
+  {
+    "published_utc": "2026-12-23T02:46:46+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "서울경제",
+    "title": "“삼성·SK하이닉스 기초기술 공동연구 길 터라”…최종현학술원의 제언 - 서울경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QR3BFYmQ4akk2TTczSWhiVlVoUGxZakZTZ0FoeXVvSTFnYzNFcFRkek1EWmpsNTBYMVRPNENXLUJjUU9aUU4walBuZ0huMmlHUEHSAVNBVV95cUxQWlpmcnFNdWduZzRzYXE4VktueElOR0t0NjhXTS0xRnp4aG9vQ0p1TGMxRlpLemthRTZlSFc1MzQzWjNDQWVFUDRIZkVYMFNxYVpJWQ?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-22T22:44:14+00:00",

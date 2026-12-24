@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T12:01:16.283950+00:00",
+  "generated_at_utc": "2026-12-24T12:10:11.269877+00:00",
   "price_source": "Naver Finance (KRX 000660)",
   "window_6m": {
     "start": "2026-06-24",
@@ -21,7 +21,7 @@
     "latest_ma60": 1303533.0,
     "latest_rsi14": 46.0,
     "latest_realized_vol_20d_ann_pct": 71.1,
-    "latest_adr_krw_equiv": 1701227.0,
+    "latest_adr_krw_equiv": 1701864.0,
     "latest_adr_premium_pct": 44.8
   },
   "flows_6m": {
@@ -256,7 +256,7 @@
       "n_10d": 104,
       "ic_10d": 0.158,
       "p_10d": 0.1062,
-      "latest_value": 44.785
+      "latest_value": 44.839
     },
     {
       "factor": "SOX_ret_20d",
@@ -670,14 +670,14 @@
     }
   ],
   "news_summary": {
-    "total": 105,
-    "positive": 13,
+    "total": 130,
+    "positive": 16,
     "negative": 15,
     "mixed": 5,
-    "neutral": 72,
+    "neutral": 94,
     "by_category": {
       "CapEx/Supply": {
-        "total": 3,
+        "total": 4,
         "positive": 0,
         "negative": 0
       },
@@ -687,8 +687,8 @@
         "negative": 1
       },
       "Earnings/Financials": {
-        "total": 5,
-        "positive": 3,
+        "total": 6,
+        "positive": 4,
         "negative": 0
       },
       "Flows/Ratings": {
@@ -697,44 +697,44 @@
         "negative": 4
       },
       "General": {
-        "total": 26,
+        "total": 37,
         "positive": 4,
         "negative": 2
       },
       "HBM/AI/Nvidia": {
-        "total": 36,
-        "positive": 0,
+        "total": 46,
+        "positive": 1,
         "negative": 4
       },
       "Policy/Geopolitics": {
-        "total": 10,
-        "positive": 0,
+        "total": 12,
+        "positive": 1,
         "negative": 4
       }
     },
-    "tone_balance": -0.071
+    "tone_balance": 0.032
   },
   "tactical_score": {
-    "composite": -32.1,
+    "composite": -30.4,
     "regime": "防御偏空 / 左侧筑底观察 (Defensive Bearish)",
     "pillars": {
       "trend_price": -16.0,
       "volume_volatility": -6.0,
       "flows_buyback": -3.2,
       "cross_asset_adr": 1.9,
-      "news_policy": -8.9
+      "news_policy": -7.1
     }
   },
   "conservative_envelope": {
     "daily_vol_20d_pct": 4.48,
-    "horizon_1m_bear_krw": 902000.0,
-    "horizon_1m_base_low_krw": 1020000.0,
-    "horizon_1m_base_high_krw": 1255000.0,
-    "horizon_1m_bull_krw": 1373000.0,
-    "horizon_3m_bear_krw": 711000.0,
-    "horizon_3m_base_low_krw": 935000.0,
-    "horizon_3m_base_high_krw": 1343000.0,
-    "horizon_3m_bull_krw": 1526000.0,
+    "horizon_1m_bear_krw": 904000.0,
+    "horizon_1m_base_low_krw": 1022000.0,
+    "horizon_1m_base_high_krw": 1257000.0,
+    "horizon_1m_bull_krw": 1375000.0,
+    "horizon_3m_bear_krw": 714000.0,
+    "horizon_3m_base_low_krw": 938000.0,
+    "horizon_3m_base_high_krw": 1346000.0,
+    "horizon_3m_bull_krw": 1529000.0,
     "key_support_1_krw": 1003000.0,
     "key_resistance_ma20_krw": 1222000.0,
     "key_resistance_ma60_krw": 1304000.0
