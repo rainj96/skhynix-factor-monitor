@@ -1,22 +1,22 @@
 {
-  "fetched_at_utc": "2026-12-24T08:32:20.841061+00:00",
+  "fetched_at_utc": "2026-12-24T12:01:04.348142+00:00",
   "stock_name": "SK하이닉스",
   "total_infos": {
     "lastClosePrice": "1,177,000",
     "openPrice": "1,198,000",
     "highPrice": "1,208,000",
     "lowPrice": "1,171,000",
-    "accumulatedTradingVolume": "2,621,263",
-    "accumulatedTradingValue": "3조 1,047억",
-    "marketValue": "833조 3,161억",
+    "accumulatedTradingVolume": "2,754,025",
+    "accumulatedTradingValue": "3조 2,608억",
+    "marketValue": "830조 4,889억",
     "foreignRate": "49.04%",
     "highPriceOf52Weeks": "3,002,000",
     "lowPriceOf52Weeks": "590,000",
-    "per": "4.51배",
+    "per": "4.49배",
     "eps": "261,625원",
-    "cnsPer": "3.33배",
+    "cnsPer": "3.32배",
     "cnsEps": "354,185원",
-    "pbr": "2.72배",
+    "pbr": "2.71배",
     "bps": "433,826원",
     "dividendYieldRatio": "1.92%",
     "dividend": "22,625원"
@@ -28,6 +28,22 @@
     "priceTargetMean": "2,920,952"
   },
   "deal_trend_latest": [
+    {
+      "itemCode": "000660",
+      "bizdate": "20261224",
+      "foreignerPureBuyQuant": "-125,529",
+      "foreignerHoldRatio": "49.02%",
+      "organPureBuyQuant": "+386,821",
+      "individualPureBuyQuant": "-255,937",
+      "closePrice": "1,175,000",
+      "compareToPreviousClosePrice": "-2,000",
+      "compareToPreviousPrice": {
+        "code": "5",
+        "text": "하락",
+        "name": "FALLING"
+      },
+      "accumulatedTradingVolume": "1,819,439"
+    },
     {
       "itemCode": "000660",
       "bizdate": "20261223",
@@ -91,22 +107,6 @@
         "name": "UNCHANGED"
       },
       "accumulatedTradingVolume": "3,786,235"
-    },
-    {
-      "itemCode": "000660",
-      "bizdate": "20261217",
-      "foreignerPureBuyQuant": "+41,189",
-      "foreignerHoldRatio": "49.07%",
-      "organPureBuyQuant": "+207,223",
-      "individualPureBuyQuant": "-236,086",
-      "closePrice": "1,245,000",
-      "compareToPreviousClosePrice": "69,000",
-      "compareToPreviousPrice": {
-        "code": "2",
-        "text": "상승",
-        "name": "RISING"
-      },
-      "accumulatedTradingVolume": "2,481,166"
     }
   ],
   "source": "https://m.stock.naver.com/api/stock/000660/integration"
