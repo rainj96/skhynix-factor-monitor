@@ -37,6 +37,10 @@ def build_multi_market_reports(
     hks = data.get("hk_watchlist") or []
     bms = data.get("ashare_benchmarks") or {}
     gen_time = str(data.get("generated_at_utc", ""))[:19].replace("T", " ") + " UTC"
+    cal_path = proc_dir / "factor_calibration.json"
+    cal = json.loads(cal_path.read_text(encoding="utf-8")) if cal_path.exists() else {}
+    ledger_sum = cal.get("ledger_summary") or {}
+    fw_rows = cal.get("self_iterating_factor_weights") or []
 
     # 1. Markdown report
     md_lines = [
@@ -79,6 +83,18 @@ def build_multi_market_reports(
             f"{pe_str} | {q['crowding_flag']} / KER {q['ker_14d']} | "
             f"{oos['strategy_mdd_pct']}% vs {oos['bh_mdd_pct']}% | {q['action_advice']} |"
         )
+
+    if fw_rows:
+        md_lines += [
+            "",
+            "## 三、预测胜率账本与自我迭代因子权重",
+            f"- 预测账本：总计 `{ledger_sum.get('total_predictions', 0)}` 条 | 已结单 `{ledger_sum.get('closed_count', 0)}` 条 | 胜率 `{ledger_sum.get('closed_win_rate_pct', '待首批到期')}` | 下批到期 `{', '.join(ledger_sum.get('next_due_dates', []))}`",
+            "",
+            "| 因子 | 10日滚动IC | 校准后权重 | 状态 |",
+            "| :--- | :---: | :---: | :---: |",
+        ]
+        for fw in fw_rows:
+            md_lines.append(f"| {fw['factor']} | {fw['ic_value']:+.3f} | {fw['calibrated_weight_pct']}% | {fw['status']} |")
 
     md_path = reports_dir / "smart_money_daily.md"
     md_path.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
@@ -137,6 +153,29 @@ def build_multi_market_reports(
         for v in bms.values()
         if "close" in v
     )
+
+    fw_html_rows = "".join(
+        f"<tr><td>{_esc(fw['factor'])}</td><td>{fw['ic_value']:+.3f}</td>"
+        f"<td><strong>{fw['calibrated_weight_pct']}%</strong></td><td>{_esc(fw['status'])}</td></tr>"
+        for fw in fw_rows
+    )
+    cal_panel_html = ""
+    if ledger_sum or fw_rows:
+        win_txt = f"{ledger_sum.get('closed_win_rate_pct')}%" if ledger_sum.get("closed_win_rate_pct") is not None else "待首批预测到期自动打分"
+        cal_panel_html = f"""
+  <div class="panel">
+    <h2 style="margin-top:0;font-size:18px;">三、预测胜率账本与自我迭代因子权重</h2>
+    <div class="sub" style="margin-bottom:10px;">
+      账本总计 <strong>{_esc(ledger_sum.get('total_predictions', 0))}</strong> 条 · 已核验 <strong>{_esc(ledger_sum.get('closed_count', 0))}</strong> 条 ·
+      实盘胜率 <strong>{_esc(win_txt)}</strong> · 下批到期 <strong>{_esc(', '.join(ledger_sum.get('next_due_dates', [])))}</strong>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>因子名称</th><th>10日滚动 Spearman IC</th><th>自迭代权重</th><th>状态</th></tr></thead>
+        <tbody>{fw_html_rows}</tbody>
+      </table>
+    </div>
+  </div>"""
 
     html_doc = f"""<!doctype html>
 <html lang="zh-CN">
@@ -207,6 +246,7 @@ def build_multi_market_reports(
     </div>
     <div class="sub" style="margin-top:10px;">注：A股红涨绿跌；OOS回测强制执行 T+1、A股双边真实佣金/印花税/滑点、Yang-Zhang 20日波动率定仓与 CHOP&gt;61.8 震荡屏蔽。</div>
   </div>
+  {cal_panel_html}
 </div>
 </body>
 </html>

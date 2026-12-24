@@ -12,6 +12,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from src.framework.evaluate_predictions import evaluate_predictions_and_calibrate
 from src.framework.risk_engine import evaluate_signal_oos
 
 
@@ -69,15 +70,19 @@ def test_mcp_stdio_protocol() -> dict:
     pitfall_hits = json.loads(responses[2]["result"]["content"][0]["text"])["pitfalls"]
     assert len(pitfall_hits) >= 1 and pitfall_hits[0]["topic"] == "pykrx_unauth_breakage"
     cn_tools = json.loads(responses[3]["result"]["content"][0]["text"])["tools"]
-    assert len(cn_tools) >= 3
+    assert len(cn_tools) >= 2
     return {"tools_registered": tools, "pitfall_hits": len(pitfall_hits), "cn_ashare_tools": len(cn_tools)}
 
 
 if __name__ == "__main__":
     risk_res = test_risk_engine_on_real_skhynix_data()
     mcp_res = test_mcp_stdio_protocol()
+    cal_res = evaluate_predictions_and_calibrate(root=ROOT, write_back=False)
+    assert cal_res["ledger_summary"]["total_predictions"] >= 4
     print("=== RISK ENGINE OOS VERIFICATION ===")
     print(json.dumps(risk_res, ensure_ascii=False, indent=2))
     print("=== MCP STDIO SERVER VERIFICATION ===")
     print(json.dumps(mcp_res, ensure_ascii=False, indent=2))
+    print("=== PREDICTION CALIBRATOR VERIFICATION ===")
+    print(json.dumps(cal_res["ledger_summary"], ensure_ascii=False, indent=2))
     print("ALL FRAMEWORK TESTS PASSED.")

@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-23",
+  "hk_portfolio": {
+    "target_max_dd_pct": 10.0,
+    "cash_weight_pct_range": [80, 90],
+    "positions": [
+      {
+        "code": "07709.HK",
+        "name": "南方两倍做多海力士",
+        "cost_basis_hkd": 15.60,
+        "weight_pct_range": [10, 20],
+        "reference_close_20261223_hkd": 13.80,
+        "unrealized_pnl_per_share_hkd": -1.80,
+        "unrealized_pnl_pct": -11.54,
+        "portfolio_impact_pct_range": [-2.31, -1.15],
+        "breakeven_gain_needed_pct": 13.04,
+        "underlying_skhynix_gain_needed_approx_pct": 6.5
+      }
+    ]
+  },
+  "ashare_portfolio": {
+    "no_688_constraint": true,
+    "positions": [
+      {
+        "code": "601398.SH",
+        "name": "工商银行",
+        "role": "defensive_core",
+        "reference_close_20261223_cny": 8.81,
+        "defense_line_ma60_cny": 8.68
+      }
+    ]
+  }
+}
