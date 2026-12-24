@@ -1,33 +1,49 @@
 {
-  "fetched_at_utc": "2026-12-23T08:30:36.232556+00:00",
+  "fetched_at_utc": "2026-12-24T08:32:20.841061+00:00",
   "stock_name": "SK하이닉스",
   "total_infos": {
-    "lastClosePrice": "1,182,000",
-    "openPrice": "1,186,000",
-    "highPrice": "1,215,000",
-    "lowPrice": "1,172,000",
-    "accumulatedTradingVolume": "2,459,477",
-    "accumulatedTradingValue": "2조 9,222억",
-    "marketValue": "834조 7,297억",
-    "foreignRate": "49.02%",
+    "lastClosePrice": "1,177,000",
+    "openPrice": "1,198,000",
+    "highPrice": "1,208,000",
+    "lowPrice": "1,171,000",
+    "accumulatedTradingVolume": "2,621,263",
+    "accumulatedTradingValue": "3조 1,047억",
+    "marketValue": "833조 3,161억",
+    "foreignRate": "49.04%",
     "highPriceOf52Weeks": "3,002,000",
-    "lowPriceOf52Weeks": "584,000",
+    "lowPriceOf52Weeks": "590,000",
     "per": "4.51배",
     "eps": "261,625원",
     "cnsPer": "3.33배",
     "cnsEps": "354,185원",
     "pbr": "2.72배",
     "bps": "433,826원",
-    "dividendYieldRatio": "1.91%",
+    "dividendYieldRatio": "1.92%",
     "dividend": "22,625원"
   },
   "consensus": {
     "itemCode": "000660",
-    "createDate": "2026-12-22",
+    "createDate": "2026-12-23",
     "recommMean": "4.00",
     "priceTargetMean": "2,920,952"
   },
   "deal_trend_latest": [
+    {
+      "itemCode": "000660",
+      "bizdate": "20261223",
+      "foreignerPureBuyQuant": "+88,746",
+      "foreignerHoldRatio": "49.04%",
+      "organPureBuyQuant": "+142,955",
+      "individualPureBuyQuant": "-225,873",
+      "closePrice": "1,187,000",
+      "compareToPreviousClosePrice": "5,000",
+      "compareToPreviousPrice": {
+        "code": "2",
+        "text": "상승",
+        "name": "RISING"
+      },
+      "accumulatedTradingVolume": "1,687,026"
+    },
     {
       "itemCode": "000660",
       "bizdate": "20261222",
@@ -91,22 +107,6 @@
         "name": "RISING"
       },
       "accumulatedTradingVolume": "2,481,166"
-    },
-    {
-      "itemCode": "000660",
-      "bizdate": "20261216",
-      "foreignerPureBuyQuant": "-297,162",
-      "foreignerHoldRatio": "49.04%",
-      "organPureBuyQuant": "-137,517",
-      "individualPureBuyQuant": "-319,234",
-      "closePrice": "1,179,000",
-      "compareToPreviousClosePrice": "24,000",
-      "compareToPreviousPrice": {
-        "code": "2",
-        "text": "상승",
-        "name": "RISING"
-      },
-      "accumulatedTradingVolume": "3,627,056"
     }
   ],
   "source": "https://m.stock.naver.com/api/stock/000660/integration"
