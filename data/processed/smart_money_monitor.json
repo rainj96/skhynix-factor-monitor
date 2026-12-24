@@ -1,17 +1,52 @@
 {
-  "generated_at_utc": "2026-12-24T11:50:24.144626+00:00",
+  "generated_at_utc": "2026-12-24T12:01:16.611597+00:00",
   "southbound_hk_flows": {
-    "ok": false,
-    "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+    "ok": true,
+    "unit": "亿港元",
+    "latest_date": "2026-12-24",
+    "latest_net_yi": 6.64,
+    "sum_5d_yi": -139.65,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "net_yi": 6.64
+      },
+      {
+        "date": "2026-12-23",
+        "net_yi": -19.23
+      },
+      {
+        "date": "2026-12-22",
+        "net_yi": -14.08
+      },
+      {
+        "date": "2026-12-21",
+        "net_yi": 13.51
+      },
+      {
+        "date": "2026-12-18",
+        "net_yi": -126.49
+      }
+    ]
   },
   "ashare_benchmarks": {
     "000300": {
       "name": "沪深300",
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "date": "2026-12-24",
+      "close": 3929.5,
+      "pct_chg": 0.0,
+      "ker_14d": 0.417,
+      "chop_14d": 53.7,
+      "vol_yz_20d_ann_pct": 15.3
     },
     "399006": {
       "name": "创业板指",
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "date": "2026-12-24",
+      "close": 2238.04,
+      "pct_chg": 0.48,
+      "ker_14d": 0.27,
+      "chop_14d": 62.6,
+      "vol_yz_20d_ann_pct": 38.5
     }
   },
   "ashare_watchlist": [
@@ -22,8 +57,59 @@
       "name": "工商银行",
       "role": "当前防守底仓",
       "board": "沪主板(±10%)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "quant": {
+        "latest_date": "2026-12-24",
+        "latest_close": 8.83,
+        "latest_pct_chg": 0.23,
+        "dd_from_6m_high_pct": -6.95,
+        "above_ma20": false,
+        "above_ma60": true,
+        "ma20": 8.889,
+        "ma60": 8.691,
+        "vol_yz_20d_ann_pct": 22.2,
+        "ker_14d": 0.268,
+        "chop_14d": 53.2,
+        "cmf_20d": 0.16,
+        "qlib_rsv20": 0.373,
+        "wq_alpha101": 0.4,
+        "vol_ratio_20d": 0.74,
+        "vol_pct_rank_6m": 20.0,
+        "crowding_flag": "缩量冰点",
+        "regime_label": "温和过渡区",
+        "vol_target_pos_cap_pct": 81.1,
+        "traffic_light": "🟡 观察支撑",
+        "action_advice": "跌破MA20或资金转弱，守住MA60可继续持有，破位减半",
+        "oos_backtest": {
+          "strategy_ret_pct": -10.55,
+          "bh_ret_pct": 26.11,
+          "strategy_mdd_pct": -10.55,
+          "bh_mdd_pct": -6.03,
+          "mdd_saved_pct_pts": -4.51,
+          "win_rate_pct": 30.8,
+          "profit_factor": 0.27,
+          "calmar": -1.24,
+          "exposure_pct": 12.9
+        }
+      },
+      "main_flow_5d_yi": -2.28,
+      "main_flow_20d_yi": -20.48,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 1,
+        "org_count": 1,
+        "buy_add_ratio_pct": 0.0,
+        "pe_this_year": null,
+        "pe_next_year": null,
+        "latest_broker": "北京智研科信咨询 (2026-10-07, )"
+      },
+      "ok": true
     },
     {
       "code": "002371",
@@ -32,8 +118,59 @@
       "name": "北方华创",
       "role": "进攻备选(设备龙头)",
       "board": "深主板(±10%)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "quant": {
+        "latest_date": "2026-12-24",
+        "latest_close": 513.0,
+        "latest_pct_chg": -0.39,
+        "dd_from_6m_high_pct": -46.96,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 542.889,
+        "ma60": 552.338,
+        "vol_yz_20d_ann_pct": 63.6,
+        "ker_14d": 0.19,
+        "chop_14d": 62.9,
+        "cmf_20d": -0.139,
+        "qlib_rsv20": 0.304,
+        "wq_alpha101": -0.128,
+        "vol_ratio_20d": 0.78,
+        "vol_pct_rank_6m": 43.3,
+        "crowding_flag": "正常",
+        "regime_label": "强震荡绞肉区(禁止追高)",
+        "vol_target_pos_cap_pct": 34.6,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 10.3,
+          "bh_ret_pct": 14.5,
+          "strategy_mdd_pct": -10.4,
+          "bh_mdd_pct": -48.78,
+          "mdd_saved_pct_pts": 38.37,
+          "win_rate_pct": 55.6,
+          "profit_factor": 1.39,
+          "calmar": 1.26,
+          "exposure_pct": 26.9
+        }
+      },
+      "main_flow_5d_yi": -0.97,
+      "main_flow_20d_yi": 13.65,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 7,
+        "org_count": 7,
+        "buy_add_ratio_pct": 85.7,
+        "pe_this_year": 49.6,
+        "pe_next_year": 34.8,
+        "latest_broker": "华安证券 (2026-12-04, 买入)"
+      },
+      "ok": true
     },
     {
       "code": "300308",
@@ -42,8 +179,59 @@
       "name": "中际旭创",
       "role": "进攻备选(光模块)",
       "board": "创业板(±20%)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "quant": {
+        "latest_date": "2026-12-24",
+        "latest_close": 377.6,
+        "latest_pct_chg": 0.47,
+        "dd_from_6m_high_pct": -71.9,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 440.777,
+        "ma60": 531.626,
+        "vol_yz_20d_ann_pct": 73.8,
+        "ker_14d": 0.331,
+        "chop_14d": 48.3,
+        "cmf_20d": -0.104,
+        "qlib_rsv20": 0.041,
+        "wq_alpha101": -0.375,
+        "vol_ratio_20d": 0.7,
+        "vol_pct_rank_6m": 31.7,
+        "crowding_flag": "正常",
+        "regime_label": "温和过渡区",
+        "vol_target_pos_cap_pct": 29.8,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 31.09,
+          "bh_ret_pct": -29.66,
+          "strategy_mdd_pct": -5.03,
+          "bh_mdd_pct": -72.79,
+          "mdd_saved_pct_pts": 67.76,
+          "win_rate_pct": 65.0,
+          "profit_factor": 2.29,
+          "calmar": 8.08,
+          "exposure_pct": 29.9
+        }
+      },
+      "main_flow_5d_yi": -65.36,
+      "main_flow_20d_yi": -89.51,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 0,
+        "inst_net_buy_90d_wan": 0.0,
+        "latest": null
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 9,
+        "org_count": 8,
+        "buy_add_ratio_pct": 88.9,
+        "pe_this_year": 18.2,
+        "pe_next_year": 9.0,
+        "latest_broker": "国盛证券 (2026-11-20, )"
+      },
+      "ok": true
     },
     {
       "code": "300604",
@@ -52,8 +240,63 @@
       "name": "长川科技",
       "role": "进攻备选(测试设备)",
       "board": "创业板(±20%)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "quant": {
+        "latest_date": "2026-12-24",
+        "latest_close": 192.2,
+        "latest_pct_chg": 0.95,
+        "dd_from_6m_high_pct": -51.33,
+        "above_ma20": false,
+        "above_ma60": false,
+        "ma20": 220.887,
+        "ma60": 204.725,
+        "vol_yz_20d_ann_pct": 78.1,
+        "ker_14d": 0.499,
+        "chop_14d": 34.8,
+        "cmf_20d": -0.167,
+        "qlib_rsv20": 0.251,
+        "wq_alpha101": 0.222,
+        "vol_ratio_20d": 0.51,
+        "vol_pct_rank_6m": 5.8,
+        "crowding_flag": "缩量冰点",
+        "regime_label": "顺畅趋势区",
+        "vol_target_pos_cap_pct": 28.2,
+        "traffic_light": "🔴 观望/回避",
+        "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
+        "oos_backtest": {
+          "strategy_ret_pct": 16.22,
+          "bh_ret_pct": -58.82,
+          "strategy_mdd_pct": -6.33,
+          "bh_mdd_pct": -85.75,
+          "mdd_saved_pct_pts": 79.42,
+          "win_rate_pct": 58.0,
+          "profit_factor": 1.7,
+          "calmar": 3.29,
+          "exposure_pct": 24.9
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 1,
+        "inst_net_buy_90d_wan": 14018.5,
+        "latest": {
+          "date": "2026-11-27",
+          "inst_net_buy_wan": 14018.5,
+          "explanation": "日涨幅达到15%的前5只证券"
+        }
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 2,
+        "org_count": 2,
+        "buy_add_ratio_pct": 100.0,
+        "pe_this_year": 46.8,
+        "pe_next_year": 32.6,
+        "latest_broker": "东吴证券 (2026-10-29, 买入)"
+      },
+      "ok": true
     },
     {
       "code": "002979",
@@ -62,8 +305,63 @@
       "name": "雷赛智能",
       "role": "进攻备选(机器人伺服)",
       "board": "深主板(±10%)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "quant": {
+        "latest_date": "2026-12-24",
+        "latest_close": 62.47,
+        "latest_pct_chg": 10.0,
+        "dd_from_6m_high_pct": -18.08,
+        "above_ma20": true,
+        "above_ma60": true,
+        "ma20": 52.876,
+        "ma60": 51.579,
+        "vol_yz_20d_ann_pct": 61.9,
+        "ker_14d": 0.506,
+        "chop_14d": 39.9,
+        "cmf_20d": 0.087,
+        "qlib_rsv20": 1.0,
+        "wq_alpha101": 0.958,
+        "vol_ratio_20d": 1.47,
+        "vol_pct_rank_6m": 92.5,
+        "crowding_flag": "高拥挤警惕",
+        "regime_label": "顺畅趋势区",
+        "vol_target_pos_cap_pct": 35.5,
+        "traffic_light": "🟡 轻仓试探/观察",
+        "action_advice": "信号分歧，严格控制单票仓位≤15%",
+        "oos_backtest": {
+          "strategy_ret_pct": 15.73,
+          "bh_ret_pct": 13.2,
+          "strategy_mdd_pct": -16.6,
+          "bh_mdd_pct": -42.58,
+          "mdd_saved_pct_pts": 25.98,
+          "win_rate_pct": 58.0,
+          "profit_factor": 1.51,
+          "calmar": 1.22,
+          "exposure_pct": 24.9
+        }
+      },
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
+      "lhb_institution_90d": {
+        "ok": true,
+        "appearances_90d": 1,
+        "inst_net_buy_90d_wan": -1141.1,
+        "latest": {
+          "date": "2026-12-16",
+          "inst_net_buy_wan": -1141.1,
+          "explanation": "日涨幅偏离值达到7%的前5只证券"
+        }
+      },
+      "broker_consensus": {
+        "ok": true,
+        "available": true,
+        "reports_90d": 5,
+        "org_count": 4,
+        "buy_add_ratio_pct": 100.0,
+        "pe_this_year": 42.3,
+        "pe_next_year": 28.3,
+        "latest_broker": "华龙证券 (2026-10-28, 增持)"
+      },
+      "ok": true
     }
   ],
   "hk_watchlist": [
@@ -72,33 +370,121 @@
       "tx_sym": "hk07709",
       "name": "南方两倍做多海力士",
       "role": "核心盯盘目标(2x杠杆)",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "latest_date": "2026-12-24",
+      "close": 13.68,
+      "pct_chg": -0.87,
+      "ma20": 15.078,
+      "above_ma20": false,
+      "vol_yz_20d_ann_pct": 144.9,
+      "ker_14d": 0.236,
+      "chop_14d": 55.8,
+      "cmf_20d": -0.067,
+      "ok": true
     },
     {
       "code": "03096.HK",
       "tx_sym": "hk03096",
       "name": "南方美元货币ETF",
       "role": "当前港股现金避风港",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "latest_date": "2026-12-24",
+      "close": 983.95,
+      "pct_chg": 0.08,
+      "ma20": 982.332,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 2.0,
+      "ker_14d": 0.292,
+      "chop_14d": 48.4,
+      "cmf_20d": 0.596,
+      "ok": true
     },
     {
       "code": "HSI",
       "tx_sym": "hkHSI",
       "name": "恒生指数",
       "role": "港股大盘基准",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "latest_date": "2026-12-24",
+      "close": 22697.41,
+      "pct_chg": 0.46,
+      "ma20": 22395.079,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 17.2,
+      "ker_14d": 0.213,
+      "chop_14d": 50.4,
+      "cmf_20d": 0.302,
+      "ok": true
     },
     {
       "code": "HSTECH",
       "tx_sym": "hkHSTECH",
       "name": "恒生科技指数",
       "role": "港股科技情绪基准",
-      "ok": false,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)"
+      "latest_date": "2026-12-24",
+      "close": 3621.78,
+      "pct_chg": 0.81,
+      "ma20": 3570.16,
+      "above_ma20": true,
+      "vol_yz_20d_ann_pct": 31.3,
+      "ker_14d": 0.273,
+      "chop_14d": 67.6,
+      "cmf_20d": 0.103,
+      "ok": true
     }
   ],
-  "radar_07709": {}
+  "radar_07709": {
+    "latest_date": "2026-12-24",
+    "price_07709_hkd": 13.68,
+    "ma20_07709_hkd": 15.08,
+    "vol_yz_20d_ann_pct": 144.9,
+    "right_side_score": "0/4",
+    "verdict": "🔴 继续持有 03096.HK 吃息等待：07709 仍处高波动震荡损耗区，严禁提前接回",
+    "underlying_skhynix": {
+      "date": "2026-12-24",
+      "close_krw": 1175000,
+      "ma20_krw": 1222100,
+      "above_ma20": false,
+      "vol_yz_20d_ann_pct": 75.4,
+      "ker_14d": 0.197,
+      "chop_14d": 56.5,
+      "cmf_20d": 0.027,
+      "foreign_streak_days": -1,
+      "foreign_5d_net_krw_bn": -395.6
+    },
+    "triggers": [
+      {
+        "id": "T1_FOREIGN_FLOW",
+        "name": "外资连续净买入 ≥ 2天 (000660.KS)",
+        "passed": false,
+        "current": "连续净卖 1 天 (5日净额 -395.6B KRW)",
+        "threshold": "连续净买 ≥ 2 天"
+      },
+      {
+        "id": "T2_EXIT_CHOP",
+        "name": "脱离震荡损耗区 (KER14 ≥ 0.30 且 CHOP14 ≤ 55)",
+        "passed": false,
+        "current": "KER14=0.197, CHOP14=56.5",
+        "threshold": "KER14 ≥ 0.30 & CHOP14 ≤ 55"
+      },
+      {
+        "id": "T3_TREND_RECLAIM",
+        "name": "正股与7709双双站稳MA20且CMF20>0",
+        "passed": false,
+        "current": "07709=13.68 (MA20=15.08), 正股CMF20=+0.027",
+        "threshold": "双站MA20 + CMF20 > 0"
+      },
+      {
+        "id": "T4_POLICY_CLEAR",
+        "name": "12/31 BIS无锡/大连年度许可续期落地",
+        "passed": false,
+        "current": "当前日期 2026-12-24 (距12/31事件窗口未过)",
+        "threshold": "2027-01-01 后靴子落地"
+      },
+      {
+        "id": "T5_PANIC_LEFT_SIDE",
+        "name": "左侧极端恐慌低吸线 (07709 < 10.50 HKD)",
+        "passed": false,
+        "current": "当前 13.68 HKD (距10.50尚差 -23.2%)",
+        "threshold": "< 10.50 HKD 轻仓试探 / < 9.00 HKD 恐慌加档"
+      }
+    ]
+  }
 }
