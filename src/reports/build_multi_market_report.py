@@ -38,16 +38,29 @@ def build_multi_market_reports(
     bms = data.get("ashare_benchmarks") or {}
     sectors = data.get("ashare_sector_sentiment") or []
     sec_sum = data.get("ashare_sentiment_summary") or {}
+    macro = data.get("macro_guardrail") or {}
     gen_time = str(data.get("generated_at_utc", ""))[:19].replace("T", " ") + " UTC"
     cal_path = proc_dir / "factor_calibration.json"
     cal = json.loads(cal_path.read_text(encoding="utf-8")) if cal_path.exists() else {}
     ledger_sum = cal.get("ledger_summary") or {}
     fw_rows = cal.get("self_iterating_factor_weights") or []
 
+    vix = macro.get("cboe_vix") or {}
+    ry = macro.get("fred_dfii10_real_yield") or {}
+    sp = macro.get("fred_t10y2y_spread") or {}
+    tga = macro.get("treasury_tga") or {}
+    macro_line = (
+        f"{macro.get('macro_light', '—')} | "
+        f"VIX: {vix.get('vix_close', '—')} (1990以来 {vix.get('pct_rank_since_1990', '—')}% 分位) | "
+        f"10Y实际利率(DFII10): {ry.get('latest', '—')}% | 10Y-2Y利差: {sp.get('latest', '—')}% | "
+        f"财政部TGA: {tga.get('tga_bn_usd', '—')}B (5日 {tga.get('chg_5d_bn_usd', '—')}B)"
+    )
+
     # 1. Markdown report
     md_lines = [
         f"# 大A + 07709.HK 聪明钱与风控每日决策雷达",
         f"- 更新时间：`{gen_time}`",
+        f"- **宏观流动性与VIX风控**：{macro_line}",
         f"- 南向资金最新净流入：`{sb.get('latest_net_yi', 'N/A')} 亿元`（5日累计 `{sb.get('sum_5d_yi', 'N/A')} 亿元`，日期 `{sb.get('latest_date', 'N/A')}`）",
         "",
         "## 一、07709.HK（南方2x海力士）切回信号雷达（对比 03096.HK 美元货币避风港）",
@@ -265,6 +278,16 @@ def build_multi_market_reports(
       <div class="sub">更新时间: {_esc(gen_time)} · 大A基准: {_esc(bm_summary)} · 南向最新: {_esc(sb.get('latest_net_yi'))}亿 (5日 {_esc(sb.get('sum_5d_yi'))}亿)</div>
     </div>
     <div><a href="./index.html">← 返回 SK海力士 6M 深度看板</a></div>
+  </div>
+
+  <div class="panel" style="padding:12px 16px;">
+    <div style="font-weight:700;margin-bottom:4px;">{_esc(macro.get('macro_light', '宏观流动性与VIX风控'))}</div>
+    <div class="sub">
+      Cboe VIX: <strong>{_esc(vix.get('vix_close'))}</strong> (1990以来 {_esc(vix.get('pct_rank_since_1990'))}% 分位) ·
+      FRED 10Y实际利率: <strong>{_esc(ry.get('latest'))}%</strong> ·
+      10Y-2Y利差: <strong>{_esc(sp.get('latest'))}%</strong> ·
+      财政部TGA: <strong>{_esc(tga.get('tga_bn_usd'))}B</strong> (5日 {_esc(tga.get('chg_5d_bn_usd'))}B USD)
+    </div>
   </div>
 
   <div class="panel">

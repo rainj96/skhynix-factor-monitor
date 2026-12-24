@@ -31,6 +31,7 @@ import numpy as np
 import pandas as pd
 
 from src.collectors.cn_ashare_data import HEADERS, fetch_em_capital_flows
+from src.collectors.macro_guardrail import collect_macro_guardrail
 from src.framework.alpha_modules import add_github_alpha_modules
 from src.framework.risk_engine import evaluate_signal_oos
 
@@ -460,6 +461,7 @@ def run_smart_money_monitor(
 
     result: dict[str, Any] = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "macro_guardrail": collect_macro_guardrail(),
         "southbound_hk_flows": fetch_southbound_flows(days=10),
         "ashare_benchmarks": {},
         "ashare_sector_sentiment": [],

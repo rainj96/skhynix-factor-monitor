@@ -74,6 +74,15 @@
       "notes": "Unauthenticated KRX endpoints broke in 2025-2026; do not use in unauthenticated cloud CI."
     },
     {
+      "name": "FRED + US Treasury FiscalData TGA + Cboe VIX CSV",
+      "market": "US_GLOBAL",
+      "kind": "macro_liquidity_and_volatility",
+      "status": "verified_working",
+      "auth_required": false,
+      "endpoint_or_pkg": "src/collectors/macro_guardrail.py (fredgraph.csv, api.fiscaldata.treasury.gov, cdn.cboe.com VIX_History.csv)",
+      "notes": "Added 2026-12-24: zero-auth official endpoints for DFII10 real yield, T10Y2Y spread, WALCL Fed assets, TGA cash drain, and Cboe VIX historical percentile since 1990."
+    },
+    {
       "name": "CNINFO (巨潮资讯网)",
       "market": "CN_ASHARE",
       "kind": "official_filings",
