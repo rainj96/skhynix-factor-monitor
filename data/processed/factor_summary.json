@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T12:10:11.269877+00:00",
+  "generated_at_utc": "2026-12-24T12:26:42.170021+00:00",
   "price_source": "Naver Finance (KRX 000660)",
   "window_6m": {
     "start": "2026-06-24",
@@ -21,8 +21,8 @@
     "latest_ma60": 1303533.0,
     "latest_rsi14": 46.0,
     "latest_realized_vol_20d_ann_pct": 71.1,
-    "latest_adr_krw_equiv": 1701864.0,
-    "latest_adr_premium_pct": 44.8
+    "latest_adr_krw_equiv": 1702374.0,
+    "latest_adr_premium_pct": 44.9
   },
   "flows_6m": {
     "available": true,
@@ -256,7 +256,7 @@
       "n_10d": 104,
       "ic_10d": 0.158,
       "p_10d": 0.1062,
-      "latest_value": 44.839
+      "latest_value": 44.883
     },
     {
       "factor": "SOX_ret_20d",
@@ -304,7 +304,7 @@
       "n_10d": 116,
       "ic_10d": -0.309,
       "p_10d": 0.0005,
-      "latest_value": -0.007
+      "latest_value": -0.006
     }
   ],
   "event_study": [
@@ -671,10 +671,10 @@
   ],
   "news_summary": {
     "total": 130,
-    "positive": 16,
+    "positive": 15,
     "negative": 15,
     "mixed": 5,
-    "neutral": 94,
+    "neutral": 95,
     "by_category": {
       "CapEx/Supply": {
         "total": 4,
@@ -703,7 +703,7 @@
       },
       "HBM/AI/Nvidia": {
         "total": 46,
-        "positive": 1,
+        "positive": 0,
         "negative": 4
       },
       "Policy/Geopolitics": {
@@ -712,29 +712,29 @@
         "negative": 4
       }
     },
-    "tone_balance": 0.032
+    "tone_balance": 0.0
   },
   "tactical_score": {
-    "composite": -30.4,
+    "composite": -30.8,
     "regime": "防御偏空 / 左侧筑底观察 (Defensive Bearish)",
     "pillars": {
       "trend_price": -16.0,
       "volume_volatility": -6.0,
       "flows_buyback": -3.2,
       "cross_asset_adr": 1.9,
-      "news_policy": -7.1
+      "news_policy": -7.5
     }
   },
   "conservative_envelope": {
     "daily_vol_20d_pct": 4.48,
     "horizon_1m_bear_krw": 904000.0,
-    "horizon_1m_base_low_krw": 1022000.0,
-    "horizon_1m_base_high_krw": 1257000.0,
-    "horizon_1m_bull_krw": 1375000.0,
-    "horizon_3m_bear_krw": 714000.0,
-    "horizon_3m_base_low_krw": 938000.0,
-    "horizon_3m_base_high_krw": 1346000.0,
-    "horizon_3m_bull_krw": 1529000.0,
+    "horizon_1m_base_low_krw": 1021000.0,
+    "horizon_1m_base_high_krw": 1256000.0,
+    "horizon_1m_bull_krw": 1374000.0,
+    "horizon_3m_bear_krw": 713000.0,
+    "horizon_3m_base_low_krw": 937000.0,
+    "horizon_3m_base_high_krw": 1345000.0,
+    "horizon_3m_bull_krw": 1528000.0,
     "key_support_1_krw": 1003000.0,
     "key_resistance_ma20_krw": 1222000.0,
     "key_resistance_ma60_krw": 1304000.0

@@ -1,5 +1,36 @@
 {
-  "generated_at_utc": "2026-12-24T12:10:11.739948+00:00",
+  "generated_at_utc": "2026-12-24T12:26:42.600602+00:00",
+  "macro_guardrail": {
+    "collected_at_utc": "2026-12-24T12:27:28.309872+00:00",
+    "macro_light": "🟢 宏观风控绿灯：VIX与美元流动性平稳，无系统性抽水警报",
+    "warnings": [],
+    "cboe_vix": {
+      "ok": true,
+      "date": "12/23/2026",
+      "vix_close": 15.68,
+      "chg_5d": -8.09,
+      "pct_rank_since_1990": 36.6,
+      "pct_rank_1y": 18.7
+    },
+    "fred_dfii10_real_yield": {
+      "ok": false,
+      "error": "The read operation timed out"
+    },
+    "fred_t10y2y_spread": {
+      "ok": false,
+      "error": "The read operation timed out"
+    },
+    "fred_walcl_assets_mn": {
+      "ok": false,
+      "error": "The read operation timed out"
+    },
+    "treasury_tga": {
+      "ok": true,
+      "date": "2026-12-22",
+      "tga_bn_usd": 916.2,
+      "chg_5d_bn_usd": 13.3
+    }
+  },
   "southbound_hk_flows": {
     "ok": true,
     "unit": "亿港元",
@@ -394,10 +425,10 @@
       "main_flow_5d_yi": -65.36,
       "main_flow_20d_yi": -89.51,
       "lhb_institution_90d": {
-        "ok": true,
+        "ok": false,
+        "error": "The read operation timed out",
         "appearances_90d": 0,
-        "inst_net_buy_90d_wan": 0.0,
-        "latest": null
+        "inst_net_buy_90d_wan": 0.0
       },
       "broker_consensus": {
         "ok": true,
@@ -452,8 +483,8 @@
           "exposure_pct": 24.9
         }
       },
-      "main_flow_5d_yi": -8.12,
-      "main_flow_20d_yi": 1.91,
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
       "lhb_institution_90d": {
         "ok": true,
         "appearances_90d": 1,
@@ -517,8 +548,8 @@
           "exposure_pct": 24.9
         }
       },
-      "main_flow_5d_yi": 3.18,
-      "main_flow_20d_yi": 5.18,
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
       "lhb_institution_90d": {
         "ok": true,
         "appearances_90d": 1,
