@@ -44,9 +44,20 @@ ASHARE_WATCHLIST: list[dict[str, str]] = [
 
 HK_WATCHLIST: list[dict[str, str]] = [
     {"code": "07709.HK", "tx_sym": "hk07709", "name": "南方两倍做多海力士", "role": "核心盯盘目标(2x杠杆)"},
-    {"code": "03096.HK", "tx_sym": "hk03096", "name": "南方美元货币ETF", "role": "当前港股现金避风港"},
+    {"code": "03096.HK", "tx_sym": "hk03096", "name": "南方美元货币ETF", "role": "备用现金避风港(流动性较清淡)"},
     {"code": "HSI", "tx_sym": "hkHSI", "name": "恒生指数", "role": "港股大盘基准"},
     {"code": "HSTECH", "tx_sym": "hkHSTECH", "name": "恒生科技指数", "role": "港股科技情绪基准"},
+]
+
+ASHARE_SECTOR_ETFS: list[dict[str, str]] = [
+    {"code": "512800", "tx_sym": "sh512800", "name": "银行ETF", "style": "防守红利"},
+    {"code": "512880", "tx_sym": "sh512880", "name": "证券ETF", "style": "情绪旗手"},
+    {"code": "562500", "tx_sym": "sh562500", "name": "机器人ETF", "style": "游资快钱"},
+    {"code": "159995", "tx_sym": "sz159995", "name": "芯片ETF", "style": "硬科技"},
+    {"code": "159819", "tx_sym": "sz159819", "name": "人工智能ETF", "style": "AI算力应用"},
+    {"code": "515880", "tx_sym": "sh515880", "name": "通信ETF", "style": "光模块CPO"},
+    {"code": "512100", "tx_sym": "sh512100", "name": "中证1000ETF", "style": "小盘情绪"},
+    {"code": "518880", "tx_sym": "sh518880", "name": "黄金ETF", "style": "宏观避险"},
 ]
 
 
@@ -451,6 +462,8 @@ def run_smart_money_monitor(
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "southbound_hk_flows": fetch_southbound_flows(days=10),
         "ashare_benchmarks": {},
+        "ashare_sector_sentiment": [],
+        "ashare_sentiment_summary": {},
         "ashare_watchlist": [],
         "hk_watchlist": [],
         "radar_07709": {},
@@ -544,6 +557,76 @@ def run_smart_money_monitor(
 
     if not df_7709.empty:
         result["radar_07709"] = build_07709_reentry_radar(df_7709, raw_dir)
+
+    # 4. A-share Sector Sentiment & Fast-Money Rotation Radar (zero 688 restriction)
+    sector_rows: list[dict[str, Any]] = []
+    for sec in ASHARE_SECTOR_ETFS:
+        code, tx_sym = sec["code"], sec["tx_sym"]
+        srec: dict[str, Any] = dict(sec)
+        try:
+            sdf = fetch_tencent_kline(tx_sym, count=200, adj="qfq")
+            sdf.to_csv(out_raw / f"etf_{code}_daily.csv", index=False)
+            q = _compute_signal_and_decision(sdf, market="CN_ASHARE", is_defensive=(sec["style"] in ("防守红利", "宏观避险")), target_vol=0.20, max_dd=0.10)
+            ret_5d = round((float(sdf["close"].iloc[-1]) / float(sdf["close"].iloc[-6]) - 1.0) * 100.0, 2) if len(sdf) >= 6 else 0.0
+            ret_20d = round((float(sdf["close"].iloc[-1]) / float(sdf["close"].iloc[-21]) - 1.0) * 100.0, 2) if len(sdf) >= 21 else 0.0
+            above_ma20 = q["above_ma20"]
+            cmf20 = q["cmf_20d"]
+            vr = q["vol_ratio_20d"]
+            vrank = q["vol_pct_rank_6m"]
+
+            if above_ma20 and cmf20 > 0.03 and vr >= 1.2 and vrank < 88.0:
+                stag = "🔥 主线加速"
+            elif above_ma20 and vrank >= 88.0:
+                stag = "⚠️ 高潮拥挤(防回落)"
+            elif above_ma20 and cmf20 >= -0.02:
+                stag = "🌱 情绪回暖"
+            elif not above_ma20 and cmf20 < 0:
+                stag = "❄️ 冰点退潮(观望)"
+            else:
+                stag = "〰️ 轮动震荡"
+
+            srec.update({
+                "ok": True,
+                "latest_date": q["latest_date"],
+                "close": q["latest_close"],
+                "pct_chg": q["latest_pct_chg"],
+                "ret_5d_pct": ret_5d,
+                "ret_20d_pct": ret_20d,
+                "above_ma20": above_ma20,
+                "vol_ratio_20d": vr,
+                "vol_pct_rank_6m": vrank,
+                "cmf_20d": cmf20,
+                "ker_14d": q["ker_14d"],
+                "chop_14d": q["chop_14d"],
+                "sentiment_tag": stag,
+                "oos_mdd_pct": q["oos_backtest"]["strategy_mdd_pct"],
+                "bh_mdd_pct": q["oos_backtest"]["bh_mdd_pct"],
+            })
+        except Exception as exc:
+            srec.update({"ok": False, "error": str(exc)})
+        sector_rows.append(srec)
+        time.sleep(0.08)
+
+    ok_sectors = [r for r in sector_rows if r.get("ok")]
+    ok_sectors.sort(key=lambda r: (r.get("ret_5d_pct", -999.0), r.get("cmf_20d", -1.0)), reverse=True)
+    result["ashare_sector_sentiment"] = ok_sectors + [r for r in sector_rows if not r.get("ok")]
+
+    if ok_sectors:
+        above_cnt = sum(1 for r in ok_sectors if r.get("above_ma20"))
+        breadth = round(above_cnt / len(ok_sectors) * 100.0, 1)
+        hot_names = [r["name"] for r in ok_sectors if "主线" in r.get("sentiment_tag", "") or "回暖" in r.get("sentiment_tag", "")][:3]
+        if breadth >= 65.0:
+            temp = "🟢 情绪做多期：快钱活跃，可跟随主线ETF（严设-10%止损）"
+        elif breadth >= 35.0:
+            temp = "🟡 结构轮动期：电风扇行情，只低吸主线不追高，拿稳工商银行底仓"
+        else:
+            temp = "🔴 情绪退潮期：多数板块破位，拿稳工商银行/现金防守，严禁重仓抄底"
+        result["ashare_sentiment_summary"] = {
+            "sectors_above_ma20": f"{above_cnt}/{len(ok_sectors)}",
+            "breadth_pct": breadth,
+            "temperature": temp,
+            "top_momentum_sectors": hot_names,
+        }
 
     out_json = proc_dir / "smart_money_monitor.json"
     out_json.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

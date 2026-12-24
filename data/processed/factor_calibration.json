@@ -1,5 +1,5 @@
 {
-  "calibrated_at_utc": "2026-12-24T11:53:10.502532+00:00",
+  "calibrated_at_utc": "2026-12-24T12:06:43.210990+00:00",
   "ledger_summary": {
     "total_predictions": 9,
     "closed_count": 0,
@@ -20,50 +20,50 @@
   "self_iterating_factor_weights": [
     {
       "factor": "rsi_14",
-      "ic_value": -0.454,
-      "calibrated_weight_pct": 13.5,
+      "ic_value": -0.438,
+      "calibrated_weight_pct": 13.8,
       "status": "核心有效"
     },
     {
       "factor": "USDKRW_ret_20d",
-      "ic_value": -0.329,
-      "calibrated_weight_pct": 9.8,
+      "ic_value": -0.309,
+      "calibrated_weight_pct": 9.7,
       "status": "核心有效"
     },
     {
       "factor": "foreign_cum_20d_t",
-      "ic_value": 0.32,
-      "calibrated_weight_pct": 9.5,
+      "ic_value": 0.297,
+      "calibrated_weight_pct": 9.4,
       "status": "核心有效"
     },
     {
       "factor": "ret_20d",
-      "ic_value": -0.305,
-      "calibrated_weight_pct": 9.1,
+      "ic_value": -0.283,
+      "calibrated_weight_pct": 8.9,
       "status": "核心有效"
     },
     {
       "factor": "dist_ma20_pct",
-      "ic_value": -0.267,
-      "calibrated_weight_pct": 8.0,
+      "ic_value": -0.242,
+      "calibrated_weight_pct": 7.6,
       "status": "核心有效"
     },
     {
       "factor": "SOX_ret_20d",
-      "ic_value": -0.267,
-      "calibrated_weight_pct": 8.0,
+      "ic_value": -0.24,
+      "calibrated_weight_pct": 7.6,
       "status": "核心有效"
     },
     {
       "factor": "MU_ret_20d",
-      "ic_value": -0.249,
-      "calibrated_weight_pct": 7.4,
+      "ic_value": -0.221,
+      "calibrated_weight_pct": 7.0,
       "status": "核心有效"
     },
     {
       "factor": "buyback_regime",
-      "ic_value": 0.21,
-      "calibrated_weight_pct": 6.3,
+      "ic_value": 0.196,
+      "calibrated_weight_pct": 6.2,
       "status": "核心有效"
     }
   ],

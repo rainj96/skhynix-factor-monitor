@@ -36,6 +36,8 @@ def build_multi_market_reports(
     ashares = data.get("ashare_watchlist") or []
     hks = data.get("hk_watchlist") or []
     bms = data.get("ashare_benchmarks") or {}
+    sectors = data.get("ashare_sector_sentiment") or []
+    sec_sum = data.get("ashare_sentiment_summary") or {}
     gen_time = str(data.get("generated_at_utc", ""))[:19].replace("T", " ") + " UTC"
     cal_path = proc_dir / "factor_calibration.json"
     cal = json.loads(cal_path.read_text(encoding="utf-8")) if cal_path.exists() else {}
@@ -59,9 +61,27 @@ def build_multi_market_reports(
         st = "✅ 达标" if t.get("passed") else "❌ 未达标"
         md_lines.append(f"| {t['name']} | {st} | {t['current']} | {t['threshold']} |")
 
+    if sectors:
+        md_lines += [
+            "",
+            "## 二、大A 分板块情绪与快钱轮动雷达（零688限制 · 按5日快钱强度排序）",
+            f"- **大A情绪温度计**：**{sec_sum.get('temperature', 'N/A')}**（站上MA20板块：`{sec_sum.get('sectors_above_ma20', 'N/A')}`，强势方向：`{', '.join(sec_sum.get('top_momentum_sectors', [])) or '无'}`）",
+            "",
+            "| 板块ETF | 风格 | 今日涨跌 | 5日涨幅 | 20日涨幅 | 量能比(分位) | CMF20资金 | 情绪阶段 | OOS MDD vs 死拿 |",
+            "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        ]
+        for sec in sectors:
+            if not sec.get("ok"):
+                continue
+            md_lines.append(
+                f"| {sec['name']}({sec['code']}) | {sec['style']} | {sec['pct_chg']:+.2f}% | {sec['ret_5d_pct']:+.2f}% | "
+                f"{sec['ret_20d_pct']:+.2f}% | {sec['vol_ratio_20d']}x ({sec['vol_pct_rank_6m']}%) | "
+                f"{sec['cmf_20d']:+.3f} | {sec['sentiment_tag']} | {sec['oos_mdd_pct']}% vs {sec['bh_mdd_pct']}% |"
+            )
+
     md_lines += [
         "",
-        "## 二、大A 持仓与进攻备选红绿灯（严禁688，含机构一致预期 + 龙虎榜 + OOS风控）",
+        "## 三、重点持仓与备选个股红绿灯（含工商银行防守底仓）",
         "| 标的 | 定位 | 现价 / 涨跌 | 信号灯 | 5日主力(亿) | 龙虎榜机构90d(万) | 券商一致PE(今年/明年) | 拥挤度/状态 | OOS策略MDD vs 死拿MDD | 操作建议 |",
         "| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |",
     ]
@@ -148,6 +168,36 @@ def build_multi_market_reports(
           <div class="sub">MA20: {_esc(h.get('ma20'))} · YZ波动: {_esc(h.get('vol_yz_20d_ann_pct'))}% · KER: {_esc(h.get('ker_14d'))} · CHOP: {_esc(h.get('chop_14d'))}</div>
         </div>"""
 
+    sec_html_rows = ""
+    for sec in sectors:
+        if not sec.get("ok"):
+            continue
+        p_cls = "up" if sec["pct_chg"] >= 0 else "down"
+        r5_cls = "up" if sec["ret_5d_pct"] >= 0 else "down"
+        sec_html_rows += (
+            f"<tr><td><strong>{_esc(sec['name'])}</strong><div class='sub'>{_esc(sec['code'])} · {_esc(sec['style'])}</div></td>"
+            f"<td class='{p_cls}'>{sec['pct_chg']:+.2f}%</td>"
+            f"<td class='{r5_cls}'><strong>{sec['ret_5d_pct']:+.2f}%</strong></td>"
+            f"<td>{sec['ret_20d_pct']:+.2f}%</td>"
+            f"<td>{sec['vol_ratio_20d']}x <span class='sub'>({sec['vol_pct_rank_6m']}%)</span></td>"
+            f"<td>{sec['cmf_20d']:+.3f}</td>"
+            f"<td><strong>{_esc(sec['sentiment_tag'])}</strong></td>"
+            f"<td><strong>{sec['oos_mdd_pct']}%</strong> vs {sec['bh_mdd_pct']}%</td></tr>"
+        )
+    sector_panel_html = ""
+    if sec_html_rows:
+        sector_panel_html = f"""
+  <div class="panel">
+    <h2 style="margin-top:0;font-size:18px;">二、大A 分板块情绪与快钱轮动雷达（零688限制 · 按5日快钱强弱排序）</h2>
+    <div class="verdict">{_esc(sec_sum.get('temperature'))} &nbsp; <span class="sub">(站上MA20板块: {_esc(sec_sum.get('sectors_above_ma20'))})</span></div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>板块ETF</th><th>今日</th><th>5日快钱</th><th>20日趋势</th><th>量能比(6M分位)</th><th>CMF20</th><th>情绪阶段</th><th>OOS MDD vs 死拿</th></tr></thead>
+        <tbody>{sec_html_rows}</tbody>
+      </table>
+    </div>
+  </div>"""
+
     bm_summary = " | ".join(
         f"{v.get('name')}: {v.get('close')} ({v.get('pct_chg', 0):+.2f}%, CHOP {v.get('chop_14d')})"
         for v in bms.values()
@@ -230,8 +280,10 @@ def build_multi_market_reports(
 
   <div class="grid">{hk_cards}</div>
 
+  {sector_panel_html}
+
   <div class="panel">
-    <h2 style="margin-top:0;font-size:18px;">二、大A 持仓与进攻备选红绿灯（严禁688 · 含主力/龙虎榜机构/券商一致预期/OOS回撤风控）</h2>
+    <h2 style="margin-top:0;font-size:18px;">三、大A 持仓(工商银行)与个股参考红绿灯（严禁688 · 含OOS回撤风控）</h2>
     <div class="scroll">
       <table>
         <thead>
