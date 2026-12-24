@@ -1,5 +1,5 @@
 {
-  "calibrated_at_utc": "2026-12-24T12:06:43.210990+00:00",
+  "calibrated_at_utc": "2026-12-24T12:10:42.957291+00:00",
   "ledger_summary": {
     "total_predictions": 9,
     "closed_count": 0,
@@ -27,12 +27,12 @@
     {
       "factor": "USDKRW_ret_20d",
       "ic_value": -0.309,
-      "calibrated_weight_pct": 9.7,
+      "calibrated_weight_pct": 9.8,
       "status": "核心有效"
     },
     {
       "factor": "foreign_cum_20d_t",
-      "ic_value": 0.297,
+      "ic_value": 0.299,
       "calibrated_weight_pct": 9.4,
       "status": "核心有效"
     },
