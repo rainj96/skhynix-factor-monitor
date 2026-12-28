@@ -1,17 +1,16 @@
 {
-  "calibrated_at_utc": "2026-12-25T08:29:15.504452+00:00",
+  "calibrated_at_utc": "2026-12-28T08:47:10.118542+00:00",
   "ledger_summary": {
     "total_predictions": 9,
-    "closed_count": 1,
-    "open_count": 8,
+    "closed_count": 2,
+    "open_count": 7,
     "newly_closed_today": 1,
-    "wins": 1,
+    "wins": 2,
     "partials": 0,
     "losses": 0,
     "closed_win_rate_pct": 100.0,
     "next_due_dates": [
       "2026-12-25",
-      "2026-12-28",
       "2027-01-22",
       "2027-03-22",
       "2027-03-23"
@@ -20,50 +19,50 @@
   "self_iterating_factor_weights": [
     {
       "factor": "rsi_14",
-      "ic_value": -0.438,
-      "calibrated_weight_pct": 13.8,
+      "ic_value": -0.405,
+      "calibrated_weight_pct": 15.4,
       "status": "核心有效"
     },
     {
       "factor": "USDKRW_ret_20d",
-      "ic_value": -0.309,
-      "calibrated_weight_pct": 9.8,
-      "status": "核心有效"
-    },
-    {
-      "factor": "foreign_cum_20d_t",
-      "ic_value": 0.299,
-      "calibrated_weight_pct": 9.4,
+      "ic_value": -0.271,
+      "calibrated_weight_pct": 10.3,
       "status": "核心有效"
     },
     {
       "factor": "ret_20d",
-      "ic_value": -0.283,
-      "calibrated_weight_pct": 8.9,
+      "ic_value": -0.247,
+      "calibrated_weight_pct": 9.4,
+      "status": "核心有效"
+    },
+    {
+      "factor": "foreign_cum_20d_t",
+      "ic_value": 0.203,
+      "calibrated_weight_pct": 7.7,
       "status": "核心有效"
     },
     {
       "factor": "dist_ma20_pct",
-      "ic_value": -0.242,
-      "calibrated_weight_pct": 7.6,
+      "ic_value": -0.203,
+      "calibrated_weight_pct": 7.7,
       "status": "核心有效"
     },
     {
       "factor": "SOX_ret_20d",
-      "ic_value": -0.24,
-      "calibrated_weight_pct": 7.6,
+      "ic_value": -0.192,
+      "calibrated_weight_pct": 7.3,
       "status": "核心有效"
     },
     {
       "factor": "MU_ret_20d",
-      "ic_value": -0.221,
-      "calibrated_weight_pct": 7.0,
+      "ic_value": -0.176,
+      "calibrated_weight_pct": 6.7,
       "status": "核心有效"
     },
     {
       "factor": "buyback_regime",
-      "ic_value": 0.196,
-      "calibrated_weight_pct": 6.2,
+      "ic_value": 0.166,
+      "calibrated_weight_pct": 6.3,
       "status": "核心有效"
     }
   ],
@@ -71,37 +70,37 @@
     {
       "code": "601398",
       "name": "工商银行",
-      "win_rate_pct": 32.0,
-      "profit_factor": 0.28,
-      "mdd_saved_pct_pts": -4.37
+      "win_rate_pct": 29.2,
+      "profit_factor": 0.25,
+      "mdd_saved_pct_pts": -4.44
     },
     {
       "code": "002371",
       "name": "北方华创",
       "win_rate_pct": 55.6,
       "profit_factor": 1.39,
-      "mdd_saved_pct_pts": 50.11
+      "mdd_saved_pct_pts": 49.94
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "win_rate_pct": 65.0,
-      "profit_factor": 2.28,
-      "mdd_saved_pct_pts": 81.3
+      "win_rate_pct": 66.1,
+      "profit_factor": 2.43,
+      "mdd_saved_pct_pts": 81.02
     },
     {
       "code": "300604",
       "name": "长川科技",
       "win_rate_pct": 58.0,
       "profit_factor": 1.7,
-      "mdd_saved_pct_pts": 80.55
+      "mdd_saved_pct_pts": 80.42
     },
     {
       "code": "002979",
       "name": "雷赛智能",
       "win_rate_pct": 58.8,
-      "profit_factor": 1.52,
-      "mdd_saved_pct_pts": 28.13
+      "profit_factor": 2.12,
+      "mdd_saved_pct_pts": 34.68
     }
   ]
 }

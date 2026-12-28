@@ -1,12 +1,12 @@
 {
-  "collected_at_utc": "2026-12-25T08:27:38.560982+00:00",
+  "collected_at_utc": "2026-12-28T08:45:32.800510+00:00",
   "sources": {
     "naver_ohlcv": {
       "ok": true,
       "rows": 240,
-      "start": "2026-01-05",
-      "end": "2026-12-24",
-      "latest_close_krw": 1175000.0
+      "start": "2026-01-06",
+      "end": "2026-12-28",
+      "latest_close_krw": 1124000.0
     },
     "naver_flows_json": {
       "ok": true,
@@ -40,7 +40,7 @@
     },
     "news": {
       "ok": true,
-      "count": 129
+      "count": 126
     }
   },
   "cross_check_fchart_vs_trend": {
