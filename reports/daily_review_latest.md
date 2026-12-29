@@ -1,25 +1,25 @@
-# SK海力士 (KRX: 000660 / Nasdaq: SKHY) 实证因子复盘与趋势报告 (2026-12-28)
+# SK海力士 (KRX: 000660 / Nasdaq: SKHY) 实证因子复盘与趋势报告 (2026-12-29)
 
-> **生成时间 (UTC):** `2026-12-28T08:45:50` | **行情源:** Naver Finance (KRX 000660) | **数据窗口:** 2026-06-29 至 2026-12-28 (124 交易日)
+> **生成时间 (UTC):** `2026-12-29T08:32:55` | **行情源:** Naver Finance (KRX 000660) | **数据窗口:** 2026-06-29 至 2026-12-29 (125 交易日)
 > **双接口价格校验:** Naver fchart vs Mobile Trend 重叠 180 天，最大相对收盘偏差 `0%`
 
 ## 一、核心结论（数据实锤优先，保守估计）
 
-- **最新价格与回撤：** 收盘 **₩1,124,000**（日涨跌 -4.34%），较近半年高点 **₩2,742,000**（2026-06-30）回撤 **-59.01%**，距半年低点 **₩1,003,000**（2026-11-25）空间有限。
-- **保守战术状态：** 综合评分 **-40.3 / 100** → **防御偏空 / 左侧筑底观察 (Defensive Bearish)**。
-- **核心背离实锤：** 2026年Q2/Q3公司基本面创历史纪录（Q3营收 104.62万亿韩元、营业利润 83.33万亿韩元、OPM 80%、净现金 98.7万亿韩元），但股价半年腰斩以上。实证数据表明主导因子按权重排序为：**① 外资持续大规模净流出 + 纳斯达克 SKHY ADR 套利溢价（当前 +48.40%）**；**② 公司 60万亿韩元回购护盘期与退出后的供需真空**；**③ 美国对华芯片出口管制（S.6088 待签署 + 12月31日中国厂许可续期）与 USTR 301 关税调查**。
+- **最新价格与回撤：** 收盘 **₩1,162,000**（日涨跌 +3.84%），较近半年高点 **₩2,742,000**（2026-06-30）回撤 **-57.62%**，距半年低点 **₩1,003,000**（2026-11-25）空间有限。
+- **保守战术状态：** 综合评分 **-29.6 / 100** → **防御偏空 / 左侧筑底观察 (Defensive Bearish)**。
+- **核心背离实锤：** 2026年Q2/Q3公司基本面创历史纪录（Q3营收 104.62万亿韩元、营业利润 83.33万亿韩元、OPM 80%、净现金 98.7万亿韩元），但股价半年腰斩以上。实证数据表明主导因子按权重排序为：**① 外资持续大规模净流出 + 纳斯达克 SKHY ADR 套利溢价（当前 +39.00%）**；**② 公司 60万亿韩元回购护盘期与退出后的供需真空**；**③ 美国对华芯片出口管制（S.6088 待签署 + 12月31日中国厂许可续期）与 USTR 301 关税调查**。
 
 ## 二、关键指标仪表盘
 
 | 指标维度 | 最新实测值 | 说明 / 参考基准 |
 |---|---|---|
-| KRX 最新收盘价 | ₩1,124,000 | MA20=₩1,222,750 / MA60=₩1,292,550 |
-| 近半年区间涨跌 / 高低点 | -57.23% | 高 ₩2,742,000 (2026-06-30) / 低 ₩1,003,000 (2026-11-25) |
-| 量能与波动 | 0.8x 均量 / 成交额 2.98万亿 | RSI(14)=42.1 / 20日年化波动=70.9% |
-| 外资净买入 (近半年 / 近20日 / 近5日) | -47.69万亿 / N/A / N/A | 连续净买/卖: 0.0 天；外资持股 None% |
-| 其他法人(含公司回购) / 散户 (近半年) | +58.56万亿 / -3.50万亿 | 近5日其他法人(回购): N/A |
-| 机构净买入 (近半年 / 近5日) | -7.38万亿 / N/A | 阶段性战术摆动 |
-| 纳斯达克 SKHY ADR 溢价率 | +48.40% | ADR折合韩元 ₩1,667,486 |
+| KRX 最新收盘价 | ₩1,162,000 | MA20=₩1,218,150 / MA60=₩1,281,367 |
+| 近半年区间涨跌 / 高低点 | -55.78% | 高 ₩2,742,000 (2026-06-30) / 低 ₩1,003,000 (2026-11-25) |
+| 量能与波动 | 0.69x 均量 / 成交额 2.47万亿 | RSI(14)=45.9 / 20日年化波动=56.7% |
+| 外资净买入 (近半年 / 近20日 / 近5日) | -49.80万亿 / N/A / N/A | 连续净买/卖: 0.0 天；外资持股 None% |
+| 其他法人(含公司回购) / 散户 (近半年) | +58.56万亿 / -3.93万亿 | 近5日其他法人(回购): N/A |
+| 机构净买入 (近半年 / 近5日) | -4.84万亿 / N/A | 阶段性战术摆动 |
+| 纳斯达克 SKHY ADR 溢价率 | +39.00% | ADR折合韩元 ₩1,615,563 |
 
 ## 三、放量与回购护盘实证统计（近半年）
 
@@ -28,41 +28,41 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 放量上涨 (≥1.5x) | 3 | +15.35% | +1.00% | -7.78% | -11.99% | 0.0% |
 | 放量下跌 (≥1.5x) | 4 | -9.71% | -2.69% | +1.33% | +4.43% | 50.0% |
-| 常规量能 (<1.5x) | 117 | -0.59% | -0.45% | -2.39% | -4.75% | 39.3% |
+| 常规量能 (<1.5x) | 118 | -0.56% | -0.42% | -2.43% | -4.73% | 38.9% |
 
 ### 2. 公司回购护盘期 vs 无回购真空期
 | 阶段 | 交易日数 | 日均涨跌 | 区间累计涨跌 | 外资日均净买入(十亿韩元) | 平均量比 |
 |---|---:|---:|---:|---:|---:|
-| Buyback Active (回购护盘期) | 78 | -0.33% | -30.30% | -447.8 | 0.96x |
-| No Active Buyback (无回购/真空期) | 46 | -0.78% | -39.67% | -300.4 | 0.92x |
+| Buyback Active (回购护盘期) | 78 | -0.33% | -30.30% | -460.4 | 0.96x |
+| No Active Buyback (无回购/真空期) | 47 | -0.70% | -37.63% | -318.8 | 0.92x |
 
 ## 四、五维保守战术得分与未来情景边界
 
-- **趋势与均线结构:** `-20.0` / ±20
+- **趋势与均线结构:** `-16.0` / ±20
 - **放量与波动风险:** `-6.0` / ±20
 - **外资/机构与回购筹码:** `-5.0` / ±25
-- **全球半导体与ADR溢价:** `-1.7` / ±15
-- **新闻与政府政策面:** `-7.6` / ±20
+- **全球半导体与ADR溢价:** `-3.3` / ±15
+- **新闻与政府政策面:** `+0.7` / ±20
 
 ### 保守情景推演（基于近20日实测波动率与关键技术位，非投资建议）
-- **悲观情景 (Bear, 30%)：** 1个月下探 **₩854,000**（考验下半年低点 ₩1,003,000），3个月区间 **₩667,000 – ₩1,003,000**。触发条件：2027中国厂年度许可续期受阻、外资持续大额净流出、USTR 301落地高关税。
-- **基准保守情景 (Base, 50%)：** 1个月 **₩966,000 – ₩1,191,000**，3个月 **₩881,000 – ₩1,270,000**。低估值与高现金流托底，但在回购空窗与政策不确定期内难以单边反转，以箱体筑底为主。
-- **右侧修复情景 (Bull, 20%)：** 站稳 MA20（₩1,223,000）后上看 **₩1,303,000**（3个月 **₩1,445,000**+）。硬性证伪前提：外资连续≥3日转净买入且5日净买入>1万亿韩元 + 2027中国厂许可获批 + Q4财报验证HBM4份额与利润率韧性。
+- **悲观情景 (Bear, 30%)：** 1个月下探 **₩942,000**（考验下半年低点 ₩1,003,000），3个月区间 **₩789,000 – ₩1,003,000**。触发条件：2027中国厂年度许可续期受阻、外资持续大额净流出、USTR 301落地高关税。
+- **基准保守情景 (Base, 50%)：** 1个月 **₩1,035,000 – ₩1,220,000**，3个月 **₩966,000 – ₩1,287,000**。低估值与高现金流托底，但在回购空窗与政策不确定期内难以单边反转，以箱体筑底为主。
+- **右侧修复情景 (Bull, 20%)：** 站稳 MA20（₩1,218,000）后上看 **₩1,313,000**（3个月 **₩1,432,000**+）。硬性证伪前提：外资连续≥3日转净买入且5日净买入>1万亿韩元 + 2027中国厂许可获批 + Q4财报验证HBM4份额与利润率韧性。
 
-## 五、当日实时抓取新闻与政策摘要（共 126 条，正面 33 / 负面 31）
+## 五、当日实时抓取新闻与政策摘要（共 126 条，正面 48 / 负面 17）
 
-- `[2026-12-28]` **[Earnings/Financials | Positive]** ['14조' SK하닉 배당금, 外人·SK스퀘어가 10조 받는다](https://n.news.naver.com/mnews/article/014/0005625543)
-- `[2026-12-28]` **[Flows/Ratings | Neutral]** [“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미...](https://n.news.naver.com/mnews/article/016/0002742459)
-- `[2026-12-28]` **[Competitor | Neutral]** [방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다](https://n.news.naver.com/mnews/article/014/0005625545)
-- `[2026-12-28]` **[HBM/AI/Nvidia | Positive]** [SK Hynix Beats Samsung to HBM4E Production, but the Real Fight for Nvidia's Next AI Chips Is Set for 2027 - International Business Times Australia](https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2RRUTJ2ZGF2enlHYlZzVFkxOXpVWXQ2RDlWcXpZeVQ0aV9LSHVIajYwRDEzWnE4R1BjVEVCMEN2czlZZmlfUDlEN2JwcUUybXZ2a3dOXzhpYndXbTlpb2stU2RFSHlEaVhmdmhPZ01ZaW5fT1dNbV9mQmtiZlFRMw?oc=5)
-- `[2026-12-28]` **[General | Neutral]** [美中갈등에 양도세 회피 매물까지 … 코스피 반도체株 와르르](https://n.news.naver.com/mnews/article/009/0005783758)
-- `[2026-12-28]` **[HBM/AI/Nvidia | Positive]** [HBM4E 다음은 HBM5…삼성·SK, '미세화·발열 제어' 승부수](https://n.news.naver.com/mnews/article/003/0014410748)
-- `[2026-12-28]` **[HBM/AI/Nvidia | Neutral]** [&quot;AI칩 성능 확 높인다&quot;…삼전닉스 '3D 적층 메모리' 상용화 속도](https://n.news.naver.com/mnews/article/015/0005370535)
-- `[2026-12-28]` **[HBM/AI/Nvidia | Neutral]** ["AI칩 성능 확 높인다"…삼전닉스 '3D 적층 메모리' 상용화 속도 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5)
-- `[2026-12-28]` **[General | Positive]** [삼성은 12단 품질 검증, 하이닉스는 8단 양산](https://n.news.naver.com/mnews/article/015/0005370534)
-- `[2026-12-28]` **[General | Positive]** [반도체 투톱·LG전자 집중 매수…상위 1%가 판 바이오 급등주는 [주식...](https://n.news.naver.com/mnews/article/022/0004186372)
-- `[2026-12-28]` **[Flows/Ratings | Negative]** [개미들, 삼전닉스 1.8조 던졌다…기관·외인 매수에도 코스피 2% 하락...](https://n.news.naver.com/mnews/article/011/0004697234)
-- `[2026-12-28]` **[General | Neutral]** [하이닉스 핵심조직, 이천 떠나 SK심장부 서린빌딩 간다](https://n.news.naver.com/mnews/article/009/0005783713)
-- `[2026-12-28]` **[Policy/Geopolitics | Negative]** [美, 대중 반도체 수출통제 강화… 삼전닉스엔 '독'일까 '약'일까](https://n.news.naver.com/mnews/article/469/0000974066)
-- `[2026-12-28]` **[HBM/AI/Nvidia | Negative]** [하나證, SK하이닉스 목표가 280만원 유지…"메모리 가격 하락해도 주가 낙폭 제한적" - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueHUySkpOaWpmdkFWZG45UWNBQlpyRXh1TGNvaE56UWtIVVNDaFd6NjlvZU1VUmN2dmdFV3B5QVJnX2xYellvb0RuazJRTnZ0QWNiRmhiLVBQR3VnRkN3bGdILUE?oc=5)
-- `[2026-12-28]` **[Policy/Geopolitics | Negative]** [삼성전자·SK하이닉스 동반 급락…美 반도체 수출 규제 여파 - 산경투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V3BoLXhoREl0SWZHRHY1OFZEVlBvOTlsdkU2LU1LazFUX0p1Zlo0djZ5QnR5XzlFcHNRMHdyZDZ0QzVWWGw4czFKakZUbnhaS1gxb20yLWo3TkVkQWxndGFDVGxrZ3lyT2dob3o4YkvSAXRBVV95cUxPdHU3S0REcmNQSThRZk01dHE3XzZrQXkzOXl1TTM2a0FER1JFRkszSnBfbXBsRGMxZks1aFVWblN2STVEeXB1Wk5iWnNFVngxY0ljQncwUy1BUnZIVUhwN0JqanBCaENYaWYtenhZX3UxMmJBWA?oc=5)
+- `[2026-12-29]` **[General | Neutral]** [코스피 5200선 회복했지만…개미 '본전'까지는 7764](https://n.news.naver.com/mnews/article/079/0004224990)
+- `[2026-12-29]` **[HBM/AI/Nvidia | Neutral]** [D램 칩 속까지 쌓는다⋯삼성·SK, 2029년 '3D D램' 승부](https://n.news.naver.com/mnews/article/031/0001087999)
+- `[2026-12-29]` **[Competitor | Neutral]** [넷리스트 &quot;삼성·마이크론서 15억佛 특허료 수입&quot;](https://n.news.naver.com/mnews/article/015/0005371021)
+- `[2026-12-29]` **[General | Mixed]** [코스피, 전날 하락 반등하며 5200선 회복…미 쿠바 공습 등 타격 없어](https://n.news.naver.com/mnews/article/057/0001984708)
+- `[2026-12-29]` **[HBM/AI/Nvidia | Neutral]** [[2026년 해외 10대뉴스]젠슨 황에 울고 웃다..롤러코스터 탄 엔비디아](https://n.news.naver.com/mnews/article/030/0003501987)
+- `[2026-12-29]` **[General | Neutral]** [고용시장에도 반도체 훈풍…SK하이닉스, LG전자 국민연금 가입자 수 추월·격차 확대 - 스트레이트뉴스](https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOWtQWXItSlZlVnplN3BXNzFvMmhSdmtjTmE0NjljdExzbWpranFDQ05BTzJQTDh2a0Y2aHlGMzJURW1ZX2tFMTNNYkZyUjVCVldxazdUMjI0dXZmLVNnTE80LVpBc2pfMTNnMDE3SnlVVWvSAXdBVV95cUxNTzB2bTQzWk9LdUxfT3psQWlILXhuWGcxZE40SGZmVGo5MjRZamNGSm11czBjTzV1ekhiNHFTekp4NDlEcUVfcV9pcTNjNGNXRkg0UUN5Qkx5ZXUwUi03UnVtV2pZYUUzQ2haQ05XUTJYNURqZ3RXSQ?oc=5)
+- `[2026-12-29]` **[Competitor | Positive]** [[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 ...](https://n.news.naver.com/mnews/article/030/0003501984)
+- `[2026-12-29]` **[General | Positive]** ['쿠바 공습'에도 코스피 훈풍…코스닥도 상승 마감](https://n.news.naver.com/mnews/article/422/0000940895)
+- `[2026-12-29]` **[HBM/AI/Nvidia | Neutral]** [&quot;2029년 첫 3D D램 등장&quot;… 삼성·SK, 산화물 트랜지스터로 차세대 HBM ...](https://n.news.naver.com/mnews/article/138/0002253669)
+- `[2026-12-29]` **[Earnings/Financials | Positive]** [[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적 - 전자신문](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zNGNUTVVxYzdsbzV1SnZvRUpfSzJ2aWRXaVFkRkpmSU8tSElyaGZhQWMxdDREQWZTZTJ2VWVpa284eU9INXJtc1NSRzA?oc=5)
+- `[2026-12-29]` **[General | Neutral]** [삼전닉스 이어 은행도 연말 성과급 잔치 벌이나](https://n.news.naver.com/mnews/article/018/0006432386)
+- `[2026-12-29]` **[General | Positive]** [휴장일 앞둔 코스피, '상승' 피날레 관심… &quot;美-中 갈등 주목&quot;](https://n.news.naver.com/mnews/article/008/0005461566)
+- `[2026-12-29]` **[HBM/AI/Nvidia | Neutral]** [삼성·SK, HBM5 속도만으론 부족…용량 경쟁 채비](https://n.news.naver.com/mnews/article/293/0000095563)
+- `[2026-12-29]` **[HBM/AI/Nvidia | Neutral]** [세계 D램 4위 中 창신, 美 군사기업 꼬리표 뗐다](https://n.news.naver.com/mnews/article/025/0003575965)
+- `[2026-12-29]` **[Earnings/Financials | Positive]** [코스피, 배당락에도 반등…내년까지 상승세 이어갈까 [증시 인사이트...](https://n.news.naver.com/mnews/article/374/0000551940)
