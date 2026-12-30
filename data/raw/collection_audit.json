@@ -1,18 +1,18 @@
 {
-  "collected_at_utc": "2026-12-29T08:32:41.200466+00:00",
+  "collected_at_utc": "2026-12-30T08:29:10.031840+00:00",
   "sources": {
     "naver_ohlcv": {
       "ok": true,
       "rows": 240,
-      "start": "2026-01-07",
-      "end": "2026-12-29",
-      "latest_close_krw": 1162000.0
+      "start": "2026-01-08",
+      "end": "2026-12-30",
+      "latest_close_krw": 1121000.0
     },
     "naver_flows_json": {
       "ok": true,
       "rows": 180,
-      "start": "2026-04-02",
-      "end": "2026-12-28"
+      "start": "2026-04-03",
+      "end": "2026-12-29"
     },
     "naver_snapshot": {
       "ok": true
@@ -40,13 +40,13 @@
     },
     "news": {
       "ok": true,
-      "count": 126
+      "count": 122
     }
   },
   "cross_check_fchart_vs_trend": {
     "overlap_days": 180,
     "max_relative_close_diff": 0.0,
-    "latest_fchart_close": 1119000.0,
-    "latest_trend_close": 1119000.0
+    "latest_fchart_close": 1156000.0,
+    "latest_trend_close": 1156000.0
   }
 }
