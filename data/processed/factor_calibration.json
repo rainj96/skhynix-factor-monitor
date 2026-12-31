@@ -1,5 +1,5 @@
 {
-  "calibrated_at_utc": "2026-12-30T08:30:43.851908+00:00",
+  "calibrated_at_utc": "2026-12-31T08:30:50.552841+00:00",
   "ledger_summary": {
     "total_predictions": 9,
     "closed_count": 2,
@@ -20,25 +20,25 @@
     {
       "factor": "rsi_14",
       "ic_value": -0.387,
-      "calibrated_weight_pct": 15.0,
+      "calibrated_weight_pct": 14.9,
       "status": "核心有效"
     },
     {
       "factor": "foreign_cum_20d_t",
-      "ic_value": 0.28,
-      "calibrated_weight_pct": 10.9,
+      "ic_value": 0.322,
+      "calibrated_weight_pct": 12.4,
       "status": "核心有效"
     },
     {
       "factor": "USDKRW_ret_20d",
       "ic_value": -0.244,
-      "calibrated_weight_pct": 9.5,
+      "calibrated_weight_pct": 9.4,
       "status": "核心有效"
     },
     {
       "factor": "ret_20d",
       "ic_value": -0.224,
-      "calibrated_weight_pct": 8.7,
+      "calibrated_weight_pct": 8.6,
       "status": "核心有效"
     },
     {
@@ -60,9 +60,9 @@
       "status": "核心有效"
     },
     {
-      "factor": "inst_cum_5d_t",
-      "ic_value": -0.158,
-      "calibrated_weight_pct": 6.1,
+      "factor": "realized_vol_20d_ann",
+      "ic_value": 0.156,
+      "calibrated_weight_pct": 6.0,
       "status": "核心有效"
     }
   ],
@@ -70,8 +70,8 @@
     {
       "code": "601398",
       "name": "工商银行",
-      "win_rate_pct": 53.3,
-      "profit_factor": 1.43,
+      "win_rate_pct": 54.2,
+      "profit_factor": 1.41,
       "mdd_saved_pct_pts": -3.03
     },
     {
@@ -79,28 +79,28 @@
       "name": "北方华创",
       "win_rate_pct": 55.6,
       "profit_factor": 1.39,
-      "mdd_saved_pct_pts": 48.95
+      "mdd_saved_pct_pts": 48.07
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "win_rate_pct": 64.9,
-      "profit_factor": 2.32,
-      "mdd_saved_pct_pts": 81.05
+      "win_rate_pct": 64.3,
+      "profit_factor": 2.1,
+      "mdd_saved_pct_pts": 81.18
     },
     {
       "code": "300604",
       "name": "长川科技",
       "win_rate_pct": 58.0,
       "profit_factor": 1.7,
-      "mdd_saved_pct_pts": 80.11
+      "mdd_saved_pct_pts": 80.26
     },
     {
       "code": "002979",
       "name": "雷赛智能",
       "win_rate_pct": 60.0,
       "profit_factor": 2.23,
-      "mdd_saved_pct_pts": 37.22
+      "mdd_saved_pct_pts": 35.19
     }
   ]
 }

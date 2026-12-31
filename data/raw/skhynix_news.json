@@ -1,186 +1,23 @@
 [
   {
-    "published_utc": "2026-12-30T08:22:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "아시아경제",
-    "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다…메모리 수요 대응",
-    "link": "https://n.news.naver.com/mnews/article/277/0005862762",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "published_utc": "2026-12-31T08:21:37+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "중앙일보",
+    "title": "삼성·SK하이닉스 中공장 장비 반입 허가 오늘 만료…美 승인 지연에 공급망 차질 우려 - 중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVFdnc29lZ1dRSVlXWVYwa0c1bjJOU3o5TWZ6S1lpWkZqNXk2Rko5SDZpaUpKOUVmMlEyQzBKSjVHb0dkcnlsU0pxUjQxT3dqQmxIZnJR?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
     "matched_keywords": [
-      "메모리"
+      "공장",
+      "허가"
     ]
   },
   {
-    "published_utc": "2026-12-30T08:21:00+00:00",
+    "published_utc": "2026-12-31T08:21:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "조선일보",
-    "title": "이런 웃픈 일이... 올해 코스피 상승률 22.9%로 주요 20국 중 1위",
-    "link": "https://n.news.naver.com/mnews/article/023/0004018399",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:21:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "강원일보",
-    "title": "[속보]‘9000’ 찍었던 코스피, 5,177로 올해 마감…최고치 대비반토막...",
-    "link": "https://n.news.naver.com/mnews/article/087/0001241700",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:19:54+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "이데일리",
-    "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입 - 이데일리",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVZYMmtPbUdqNU1NeUlLbUV6enhsT2NuYkdzNjlkUG54dVRqVXBDU0xHVzdabkxyZ0Z3VUhibjk1RlRRMmZwZlZ2RTBSZzdtOWlJQUU5T2pPX1ZBU0tRS25DT19NcU9IWXZRckp4YjdlSG9pZy1MR19rNklEY05uRg?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:19:09+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Reuters",
-    "title": "South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:19:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "머니투데이",
-    "title": "4214.17→9114.55→5177.80…역대급 '롤러코스터' 탄 K-증시",
-    "link": "https://n.news.naver.com/mnews/article/008/0005462120",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:17:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "뉴스1",
-    "title": "&quot;남편 집 나갔다&quot; &quot;3억 손실 이혼 앞둬&quot;…'본전만!' 외치는 개미들",
-    "link": "https://n.news.naver.com/mnews/article/421/0009373348",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:15:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "동부건설, SK 용인 반도체 단지서 3213억 수주",
-    "link": "https://n.news.naver.com/mnews/article/015/0005371502",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "용인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T08:13:19+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "연합인포맥스",
-    "title": "SK하이닉스, ASML 장비 9.3조원어치 취득…\"메모리 생산 대응\" - 연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRXZIRzZiVHd5eUJXbExNdURHOThQNFo2UHBmQm5NVVFZQ1YtWE03bm53SkhnTUJjczhscEk2aENrejF4azhybDhqN0haXzgtU0ktazN5eDlDRDBJSnNhOEVqSEl6OEw3N3RVdnVBdFY?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "메모리"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T08:13:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "헤럴드경제",
-    "title": "“그린벨트 푼다” 호남반도체산단 토지이용계획안 공개",
-    "link": "https://n.news.naver.com/mnews/article/016/0002743574",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:10:21+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "매일경제 마켓",
-    "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약 - 매일경제 마켓",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXc3hWUjVjZmNZR1IwWjVFQlo3QVc0LTJ1R3pzV2ZWUnp5VkYxNXYyMHpwczRKTzh0OFVxbXdtWlFkSWVMNVAxRUU5ZzJMZ1NYa3c?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:10:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "연합뉴스",
-    "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
-    "link": "https://n.news.naver.com/mnews/article/001/0016528716",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:09:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "동아일보",
-    "title": "구천피 직진 코스피, 5177 마감…고점대비 시총 3100조 증발",
-    "link": "https://n.news.naver.com/mnews/article/020/0003773557",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:08:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "경향신문",
-    "title": "숫자로 본 2026년 코스피…1년새 23% 오르고 최고점 보다 43% 떨어져",
-    "link": "https://n.news.naver.com/mnews/article/032/0003492218",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:06:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한겨레",
-    "title": "‘일장춘몽’ 코스피, 올해 마지막 종가 5177…씁쓸한 성적표",
-    "link": "https://n.news.naver.com/mnews/article/028/0002839247",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:05:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "전자신문",
-    "title": "롤러코스터 탄 올해 코스피…고점 대비 급락에도 연간 상승률 G20 1위",
-    "link": "https://n.news.naver.com/mnews/article/030/0003502459",
-    "category": "General",
-    "tone": "Mixed",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:02:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
-    "title": "고점 대비 50∼60%대 '뚝'…17만전자·112만닉스로 올해 마무리",
-    "link": "https://n.news.naver.com/mnews/article/374/0000552163",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T08:01:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "전자신문",
-    "title": "삼성·SK 中 반도체 공장 美 장비 허가 31일 만료…'연말 막판 승인' 재...",
-    "link": "https://n.news.naver.com/mnews/article/030/0003502455",
+    "publisher": "중앙일보",
+    "title": "삼성·SK하이닉스 中공장 장비 반입 허가 오늘 만료…美 승인 지연에...",
+    "link": "https://n.news.naver.com/mnews/article/025/0003576586",
     "category": "Policy/Geopolitics",
     "tone": "Neutral",
     "matched_keywords": [
@@ -189,168 +26,67 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T08:00:03+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "한국경제",
-    "title": "서학개미가 쓸어담은 SOXL…SK하이닉스 주식 빌려줬다 [김주완의 글로벌머니 X파일] - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hb0s1Rm9BTE1LdHBtSExiR0JTQ1YtcmtjNDJxclpyVHBTcjdpMWhVcV9ydnJaNUkwOE5vVm5OdmxyOUk5YTE4YzVZME1kWmgwNEwxWkxnM2NaUQ?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:59:00+00:00",
+    "published_utc": "2026-12-31T08:21:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "연합뉴스TV",
-    "title": "코스피 1%대 하락 마감…코스닥 사흘 연속 강세",
-    "link": "https://n.news.naver.com/mnews/article/422/0000941249",
-    "category": "General",
-    "tone": "Mixed",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:59:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "TV조선",
-    "title": "&quot;중학생도 하이닉스 얘기할 때 의심했어야&quot; 증권사의 반성문",
-    "link": "https://n.news.naver.com/mnews/article/448/0000660645",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:49:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 30일)",
-    "link": "https://n.news.naver.com/mnews/article/015/0005371488",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:48:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "머니투데이",
-    "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
-    "link": "https://n.news.naver.com/mnews/article/008/0005462090",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:47:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "노컷뉴스",
-    "title": "올해 마지막 코스피 파란불에 '5177' 마감…변동성의 한해",
-    "link": "https://n.news.naver.com/mnews/article/079/0004225377",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:47:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "아이뉴스24",
-    "title": "동부건설, SK하이닉스 용인 반도체 클러스터 3213억원 규모 공사 수주",
-    "link": "https://n.news.naver.com/mnews/article/031/0001088336",
+    "publisher": "조선비즈",
+    "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
+    "link": "https://n.news.naver.com/mnews/article/366/0001215174",
     "category": "CapEx/Supply",
     "tone": "Neutral",
     "matched_keywords": [
-      "용인",
-      "클러스터"
+      "공장",
+      "삼성전자"
     ]
   },
   {
-    "published_utc": "2026-12-30T07:46:37+00:00",
+    "published_utc": "2026-12-31T08:20:00+00:00",
     "source_feed": "GoogleNews-KR",
-    "publisher": "아이뉴스24",
-    "title": "동부건설, SK하이닉스 용인 반도체 클러스터 3213억원 규모 공사 수주 - 아이뉴스24",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sLUd4WlZDRHNnUVN6VU53T09hU0t0d2t3WWNFa2laTkZldU5QdVgtRUdDcm1tMXp6RjIzbFhGR0RZTkZlUzVRNmpFUQ?oc=5",
+    "publisher": "Chosunbiz",
+    "title": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV2SXRxMXhVcnBOanBnMVFDZw?oc=5",
     "category": "CapEx/Supply",
     "tone": "Neutral",
     "matched_keywords": [
-      "용인",
-      "클러스터"
+      "공장",
+      "삼성전자"
     ]
   },
   {
-    "published_utc": "2026-12-30T07:46:00+00:00",
+    "published_utc": "2026-12-31T08:18:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "이데일리",
-    "title": "외국인 역대 최대 순매도에 ATM 된 코스피…삼전닉스 샀다가 200조원 ...",
-    "link": "https://n.news.naver.com/mnews/article/018/0006432913",
-    "category": "Flows/Ratings",
-    "tone": "Mixed",
-    "matched_keywords": [
-      "순매도",
-      "외국인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T07:42:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "디지털타임스",
-    "title": "풀리는 낸드 품귀…AI 서버용 SSD만 가격 지킨다",
-    "link": "https://n.news.naver.com/mnews/article/029/0003067103",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai",
-      "낸드",
-      "서버"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T07:42:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
-    "title": "수급이 희비 가른 국내증시…내년에도 순환매 이어질까 [증시 인사이...",
-    "link": "https://n.news.naver.com/mnews/article/374/0000552157",
-    "category": "Flows/Ratings",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "수급"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T07:40:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "뉴스1",
-    "title": "&quot;중2도 하이닉스 얘기할 때 무시했다&quot;…베테랑 애널 반도체 급락 '사과...",
-    "link": "https://n.news.naver.com/mnews/article/421/0009373269",
+    "publisher": "서울경제",
+    "title": "목표가 하향 리포트 50% 급증…반도체·車 ‘희비’",
+    "link": "https://n.news.naver.com/mnews/article/011/0004698504",
     "category": "General",
     "tone": "Negative",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:39:00+00:00",
+    "published_utc": "2026-12-31T08:10:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "비즈워치",
-    "title": "'9000피' 찍었던 코스피…5177로 올해 거래 마무리",
-    "link": "https://n.news.naver.com/mnews/article/648/0000053896",
+    "publisher": "디지털타임스",
+    "title": "경제에 목소리 낸 한동훈 “코스피 수치는 목표 아닌 결과였어야”",
+    "link": "https://n.news.naver.com/mnews/article/029/0003067213",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:38:00+00:00",
+    "published_utc": "2026-12-31T08:06:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "서울경제",
-    "title": "강달러에 하이닉스 배당금 역송금 경계까지…환율 2.7원 오른 1333원 마...",
-    "link": "https://n.news.naver.com/mnews/article/011/0004698085",
-    "category": "Earnings/Financials",
-    "tone": "Positive",
-    "matched_keywords": [
-      "배당"
-    ]
+    "publisher": "매일경제",
+    "title": "청소년 디지털 인재 키운 SK하이닉스",
+    "link": "https://n.news.naver.com/mnews/article/009/0005785432",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:37:00+00:00",
-    "source_feed": "GoogleNews-Policy",
+    "published_utc": "2026-12-31T08:00:00+00:00",
+    "source_feed": "GoogleNews-EN",
     "publisher": "TradingView",
-    "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRndWLTlBY2dvRzY1eVdxZjVpUjJjLVd4M1FIVGJ3b25PSjl2OHJ3X1B1aGl6XzN3VGo2MV9YSTBLMzg2SkxfMDBrWE43Q3p1RTNyRThIdFAzei1remlpYXVoTm1wYm5hd3RFSlFZQkdnLTZ2WjRrNUlfUGVIMGk4ajJVNUh0ZVRVV3NYeTBzQTRmQTViaXVPam5STE1qdXZaSkN3ZjFxZzIwSWUzemdaRlNNbGV1ZjM0R09BSDdncTRlRGpvUXA4MmFfM1E0VU9zYkpUYldOQTh2ZW5MTTN1SjBDY1RxQ1BEY0pFemNZYkplM1JHb3RsVW5CWWJ4VGs?oc=5",
+    "title": "Key facts: ASML SK Hynix plans buy; bill may align allies; Dutch lawmakers seek China relief - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaER0SU1WblduR1BLWldIVGtjUXV3aUswQTVTb1pfWE5IZ0FBWjlKUWxadndiX3VwVUEyMHB5Y3RQdTBWLW9yQURka0tVaTBpeXRPTE1LNUIyRGExZ3RaZkZTUkFQdk9aYTJOdndKVE04aVc4QWdlNXNRQlVrNXhwekg3aThySDBrQ0V1LWpLT01DXzNscS11Y3JzSWdsRE1sSFlBeFQwMVBaeUtSM3MwT19ubXNPcWpKVWVtU2VmUUZ3MVg2LU5mTGFOYjFzY1p0QjdPNjRlYktUY3NFME1LRXpQLXREZw?oc=5",
     "category": "Policy/Geopolitics",
     "tone": "Neutral",
     "matched_keywords": [
@@ -358,11 +94,71 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T07:35:00+00:00",
+    "published_utc": "2026-12-31T07:52:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "뉴시스",
+    "title": "[올댓차이나] 홍콩 증시, 中 정책 기대에 사흘 연속 상승 마감…H주 0...",
+    "link": "https://n.news.naver.com/mnews/article/003/0014417903",
+    "category": "Policy/Geopolitics",
+    "tone": "Positive",
+    "matched_keywords": [
+      "정책"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:50:35+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Tech Times",
+    "title": "SK Hynix Orders Older-Tech ASML Chip Scanners Worth 94% of Its Record Cutting-Edge Buy - Tech Times",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHhsVHhqdlFRdEs5RVRCVTdjc19kNWVxdHZnOXNhNTJDTXREdlFqT29MdWZ3NHlYaXY5UmduLVRYTXhuMDdRWXJBdkx6VzlkdjZFaVNWRHVtVHlXazFBdnVjVlVnWFFxd0pWLUwwTGVhZzN4UEJyRFFILVR1bmhuM1FRcG1ETFpTMURkWEg4bkVRX0hWZmpoWFRlNWxYd040YV9ROG1XVTJsSUdyRGNjenlDemM0SWNueGx5emRTSGxDSGFpeTlGRXdyZ3g5bGlfTzBN?oc=5",
+    "category": "General",
+    "tone": "Mixed",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T07:50:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "이데일리",
-    "title": "&quot;삼성전자, 이렇게 벌 줄 몰랐다&quot;…고개 숙인 증권가의 '이례적 고백'",
-    "link": "https://n.news.naver.com/mnews/article/018/0006432902",
+    "title": "달러 쓸어담은 외환당국…3분기 180억달러 순매수",
+    "link": "https://n.news.naver.com/mnews/article/018/0006433460",
+    "category": "Flows/Ratings",
+    "tone": "Positive",
+    "matched_keywords": [
+      "순매수"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:44:24+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합뉴스",
+    "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZS1CWlpHUnEwTXg0aDJGa29TLWhqS0lKc05CbjIwZC1MLWNHUG9wb19GZXdpdGFuU3p2V281ZXNoT194N0dCcVBsQjdwVUNMdi13S0dvdDQybnfSAWBBVV95cUxOZmRZeUdSdDFoaVRSM1A3dlpGNUYtalVuMDhidHNUbHp0TW1SRkxHdHhkNE5oTmxqeFdvVGcyRUN5aGstOVFKUHpKVldkN0c1MkdIZjNGeEZZalVrSDRWcnM?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "공장",
+      "미국",
+      "중국"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:43:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "&quot;AI로 돈 버는 기업이 승자…자본 쟁탈전 더 격화&quot;",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371954",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:40:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371948",
     "category": "Competitor",
     "tone": "Neutral",
     "matched_keywords": [
@@ -370,21 +166,86 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T07:33:00+00:00",
+    "published_utc": "2026-12-31T07:37:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "YTN",
-    "title": "올해 거래 마감 ...9천 찍었던 코스피 5177.8로 마감",
-    "link": "https://n.news.naver.com/mnews/article/052/0002454041",
+    "publisher": "SBS Biz",
+    "title": "환희와 충격이 공존한 2026년 증시…내년은 어떨까 [증시 인사이트]",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552361",
+    "category": "General",
+    "tone": "Negative",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T07:35:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "동아일보",
+    "title": "美, 삼성·SK 中공장 장비 반입 허가 미뤄…불확실성 확대",
+    "link": "https://n.news.naver.com/mnews/article/020/0003773821",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
+    "matched_keywords": [
+      "공장",
+      "허가"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:34:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "한국서 9조원 벌고도…韓 정부에 '1000억' 달라는 이 회사",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371939",
+    "category": "Policy/Geopolitics",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "정부"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T07:32:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371934",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:32:00+00:00",
+    "published_utc": "2026-12-31T07:31:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "전자신문",
-    "title": "4224→9114→5177…AI·반도체에 웃고 운 코스피",
-    "link": "https://n.news.naver.com/mnews/article/030/0003502440",
+    "publisher": "아이뉴스24",
+    "title": "[CES 2027] 반도체 거물들 라스베이거스 집결⋯연쇄 회동 주목",
+    "link": "https://n.news.naver.com/mnews/article/031/0001088696",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T07:29:41+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "KED Global",
+    "title": "SK Hynix to buy $7 billion worth of DUV chipmaking equipment from ASML - KED Global",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BN3ZQaEVuYnk4c2NYVWJtSWlhTUhDTUszaWlva1phYVR0VEtNaWxGM1dfQXZ1Q0l1NW1CeVV4MS1memhGUW8ydHZ6VVJPUzVKVE9OUGxYWENPRGZMSXZJYXpFM2RZYlhFOWZQb0RjT052QzVzQ0Z3?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T07:25:37+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Stocktwits",
+    "title": "SK Hynix Stock Rises Premarket After $7B ASML Order - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U19ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T07:12:04+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "녹색경제신문",
+    "title": "SK하이닉스, 지역 청소년 AI 교육 확대…5개 거점서 8785명 참여 - 녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XVThEbDV1MWMwT2lwTTZtZnpnOHdxV3dmQUQ4d1FWdHozSU9sOHJSSjJOcEJKaXR4MXNQMnc1NTdiN0JvUlhhaW9iSHpJNWxSQ3h0WkVKVmJTZTlpQ2ROam5FZmtlbnRv?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
@@ -392,266 +253,894 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T07:25:00+00:00",
+    "published_utc": "2026-12-31T07:04:36+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "자본시장뉴스",
+    "title": "[연말결산 / 10대 그룹②] 최태원의 SK, 하이닉스 최대 실적에도 계열사 매각 나섰다 - 자본시장뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSkt0MnZMWHFMYWcyUEpjeG45eDR3M2pmaHlHczk2VURQdVNiU0xwVjVfVjBwVVBQcEh1RjFaR1c3dmNOa3FXTkVUN3VMYjVMYm5KTEJBU3FCamtqenczRl93V2ZwdGNp?oc=5",
+    "category": "Earnings/Financials",
+    "tone": "Positive",
+    "matched_keywords": [
+      "실적"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T06:56:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "매일신문",
-    "title": "'9000피' 찍었던 코스피, 5177로 올해 마감…고점 대비 45% 급락",
-    "link": "https://n.news.naver.com/mnews/article/088/0001048710",
+    "publisher": "SBS Biz",
+    "title": "국내 증시 다시 날아오를까? &quot;2027년 변곡점은 2분기&quot; [오후장 체크포...",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552349",
     "category": "General",
-    "tone": "Negative",
+    "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:23:00+00:00",
+    "published_utc": "2026-12-31T06:56:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "전자신문",
-    "title": "올해 9000 찍었던 코스피, 5177.80 하락 마감",
-    "link": "https://n.news.naver.com/mnews/article/030/0003502429",
+    "publisher": "SBS Biz",
+    "title": "챗봇 때와는 차원이 다르다 30년차 엔지니어 &quot;AI 보안의 현실&quot; [셀럽의...",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552351",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T06:55:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "'반도체 달러'에 1280원 갈 수도 vs 하반기 1400~1500원 '유턴' 가능성",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371898",
     "category": "General",
-    "tone": "Negative",
+    "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:22:00+00:00",
+    "published_utc": "2026-12-31T06:53:52+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "매일일보",
+    "title": "SK하이닉스, 핵심 조직 서린빌딩으로…반도체 중심 경영 가속 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ZW0xd2s3OElFcTlweFNUZkxXVV9JTFRRZ2EwLU9DaTNLcGc2cHZxTXc1UlJhZ3RWdzJPRXVKZlZwcVBQZ21yUEVnSWtSb0tCTzk4dkdvdy1hd1V1UXI0bEg4cWM?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T06:45:00+00:00",
     "source_feed": "NaverStockNews",
     "publisher": "MBC",
-    "title": "코스피, 올해 5177로 마감‥연간 상승률 22.9%",
-    "link": "https://n.news.naver.com/mnews/article/214/0001545383",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:22:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "KBS",
-    "title": "‘9천’ 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%",
-    "link": "https://n.news.naver.com/mnews/article/056/0012323033",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:18:45+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "The Globe and Mail",
-    "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWllFUGNHY2RfRWtNdUtxTkRITDY4a0oyY0J2TUgzdE52ZUtEdzVzWElDWVFYQkVucmlVVVN5c29UOGt4V2JYVVRlYnY5d1FmUFVWb2MxQ3phdTA5UHJ4azlfMVVPMnFFeC0zR3FZQ3M0MkJGNWxtSDhFWWhJQ003UXp3V3FTa3VMMnZFMjBzM2xmQnR2ZzFoN0otSzRQeWp1dVNrVEFwcVpfLUtzSnJScnVKMUJMUFgyaEVVcGlkdWhldDVzTVkyWGhrbXJaaDNJYy1QeDZPbU1Zbzg?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "ai"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T07:18:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "헤럴드경제",
-    "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투...",
-    "link": "https://n.news.naver.com/mnews/article/016/0002743536",
+    "title": "[경제쏙] 내년 주도주는 '보안' 분야?‥옥석 가리기 미리 따져보니‥",
+    "link": "https://n.news.naver.com/mnews/article/214/0001545609",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:15:00+00:00",
+    "published_utc": "2026-12-31T06:41:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "뉴스1",
-    "title": "코스피 5177.80 마감 '올해 23%↑'…9000선 고점서 43% 급락[시황종합]",
-    "link": "https://n.news.naver.com/mnews/article/421/0009373175",
-    "category": "General",
-    "tone": "Negative",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T07:12:53+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "제민일보",
-    "title": "SK하이닉스, 폐장일 2.85% 하락…메모리 업황 둔화 우려 부각 - 제민일보",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVUJfajJTV0lVdFBRVDVhZkE0cmFSd0E1VFk5WGw0TndWRHlnTV9sXzBoLWxzaTl3eFZKTzF1MlpXTWVKVS1RR3BQN3FtTDRoWHN1RE1aVnVKa2hOS1E1SkluYm9RQQ?oc=5",
+    "publisher": "조세일보",
+    "title": "1년 만에 10배 뛰더니…中서 삼성 중고 D램값 60% 넘게 폭락",
+    "link": "https://n.news.naver.com/mnews/article/123/0002397269",
     "category": "HBM/AI/Nvidia",
-    "tone": "Negative",
+    "tone": "Neutral",
     "matched_keywords": [
-      "메모리"
+      "d램"
     ]
   },
   {
-    "published_utc": "2026-12-30T07:11:50+00:00",
+    "published_utc": "2026-12-31T06:31:04+00:00",
     "source_feed": "GoogleNews-EN",
-    "publisher": "Invezz",
-    "title": "Why Shinhan just slashed its Samsung and SK Hynix price targets - Invezz",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjlaeE1DWjB0Q1dyUndvY05ZUEpzX2wyYUJrVExCRVFYcEk5Q01pZzRaTUhzNGhIQ2dPeFp2ejBHZE9RWXAzdWVjdkFZQVJUNDVHOEdNSnJ4cHdPcWFYeVNZN1Jka3NjanlQVW1PdEpzVUkwRm5DWmxoWXVLREJuaTk3OUNvWmRQclBHMHZuOHJkQmlHOC1KSHFBdk92dlhoYTdNSA?oc=5",
-    "category": "Competitor",
-    "tone": "Neutral",
+    "publisher": "조선일보",
+    "title": "Samsung and SK Hynix Face Delays in U.S. Permit Renewal for China - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTBTeVBMaGZPWThtVXctdnZLT21HRWtEMkxDOG9xQVIwa3AyZmhaOHVaLUh0blI4YlpxRDlwcTZBQTN2Ym02QXdSai1lQWJKNmg3c2ptUmhEakxvVFlSUzFwWnRyakJoQkJYdUNNTmhwRlc2M01JWWJPLU5LQ2FPY3VhOHNSZzU0?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
     "matched_keywords": [
+      "china",
       "samsung"
     ]
   },
   {
-    "published_utc": "2026-12-30T07:11:00+00:00",
+    "published_utc": "2026-12-31T06:30:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "데일리안",
-    "title": "2026년 거래 마친 韓 증시…코스피 내리고 코스닥 올랐다 [시황]",
-    "link": "https://n.news.naver.com/mnews/article/119/0003172429",
+    "publisher": "뉴시스",
+    "title": "&quot;내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라&quot;",
+    "link": "https://n.news.naver.com/mnews/article/003/0014417679",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:10:00+00:00",
+    "published_utc": "2026-12-31T06:30:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "아이뉴스24",
-    "title": "'2026년 마감' 코스피 1% 하락 '5170선'⋯반도체株 '흔들'",
-    "link": "https://n.news.naver.com/mnews/article/031/0001088324",
+    "publisher": "블로터",
+    "title": "[단독] 창원기전, 엘에스이 지분 먼저 샀다…3000억 반도체 빅딜",
+    "link": "https://n.news.naver.com/mnews/article/293/0000095688",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T06:13:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "시사저널",
+    "title": "기승전 반도체…10위권서 사라진 '조방원' [2026 증시 결산]",
+    "link": "https://n.news.naver.com/mnews/article/586/0000145428",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T06:05:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "매경이코노미",
+    "title": "SK하이닉스, 9.3조 규모 DUV 노광 장비 도입",
+    "link": "https://n.news.naver.com/mnews/article/024/0000110720",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T06:00:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "뉴시스",
+    "title": "&quot;급매물 걷히면 삼전·닉스 반등?&quot;…새해 첫 장, 외국인 수급 주목",
+    "link": "https://n.news.naver.com/mnews/article/003/0014417611",
+    "category": "Flows/Ratings",
+    "tone": "Positive",
+    "matched_keywords": [
+      "수급",
+      "외국인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:57:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "머니투데이",
+    "title": "'억대 성과급' 삼전닉스 직원만 돈 펑펑...&quot;한국은 세계경제 예고편&quot;[...",
+    "link": "https://n.news.naver.com/mnews/article/008/0005462549",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:48:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "뉴스1",
+    "title": "4대 그룹 총수 정미년 화두 'AI 성과 창출'…불확실성 돌파 주력",
+    "link": "https://n.news.naver.com/mnews/article/421/0009375029",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Mixed",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:44:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "이데일리",
+    "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보",
+    "link": "https://n.news.naver.com/mnews/article/018/0006433375",
+    "category": "Flows/Ratings",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "외국인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:42:55+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "마켓인",
+    "title": "개인 '삼전닉스' 사고 ‘셀트리온’ 팔고…외국인과 정반대 행보 - 마켓인",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Gb2RRamszcThqZTZXRjQ4SEpiQ2FiZld4ZW1PSVM4Yk9feHh1ZWdNOFlRU3J0dnM3TVpjc3R6dEJydm5WWjFZdHRjMlNvYVN0ZTg1X1U0RHo2eE8zUHpFNG00dFlQOGc4YzZNc184UjhRdkU?oc=5",
+    "category": "Flows/Ratings",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "외국인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:41:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "지디넷코리아",
+    "title": "'SK하이닉스 협력사' BKM, CNS시스템즈 특허분쟁 법원으로",
+    "link": "https://n.news.naver.com/mnews/article/092/0002451532",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:40:34+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "지디넷코리아",
+    "title": "'SK하이닉스 협력사' BKM, CNS시스템즈 특허분쟁 법원으로 - 지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GMHVVZGdEVUxhclZVd3MzdFZZOWdhc2FzNll1SVY4UGpOVldQYWN3ay1yampNM2NlSU5jTGw3SUQwcG41Tnk0N19KN25kQ195WVFJX3B3?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:38:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "이데일리",
+    "title": "美 구리 관세 신설·中 배터리 혜택 폐지…1월 1일 바뀌는 주요국 통상",
+    "link": "https://n.news.naver.com/mnews/article/018/0006433369",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
+    "matched_keywords": [
+      "관세",
+      "통상"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:30:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "파이낸셜뉴스",
+    "title": "&quot;내 반대로 하면 꿀 빤다&quot;…비트코인 3배 벌고도 쪽박 찬 서동주의 '눈...",
+    "link": "https://n.news.naver.com/mnews/article/014/0005627251",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:26:25+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "매일경제",
+    "title": "SK hynix Sets Up ‘Happiness AI Lab’ in Yeoju; Fosters Digital Talent Among Young People - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GV3hzQ0VXZ09WZnZBV0N2b2FvYjFra053Vnc4RmMtd0Y2NGYzUlQ0ZnA5aV9CZVBnREltMEpuTGdDUzk5SmpBU1NKOVJ6cHY4RUtR?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:26:08+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "비즈니스포스트",
+    "title": "SK 새 주주환원책에 'SK하이닉스 초호황' 반영될까, 최태원 '손 크기' 좌우할 그룹 사업재편 비용 - 비즈니스포스트",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pdW1jUVJVbDNGUVREc3JLWGhzTmx0bmxra05Oc3ZoX2U0cHNxZ3puQkFZVEJPb2drSTVEOE5vVU5uS3UxS25NeWZiWm0yamh0X1M2T3FCd2R1N2pMVW9zMWprOVZHWnVyWk9VdFpISm9DWFE?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:20:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "조선일보",
+    "title": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와 - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "공장",
+      "삼성전자",
+      "허가"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T05:18:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "매경이코노미",
+    "title": "반도체에 웃고 반도체에 울었다…다사다난했던 2026 증시",
+    "link": "https://n.news.naver.com/mnews/article/024/0000110714",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T05:09:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "디지털데일리",
+    "title": "SK하이닉스 '행복AI스터디랩' 여주 5호점, 지역 AI 교육 격차 해소 성...",
+    "link": "https://n.news.naver.com/mnews/article/138/0002253900",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T04:36:44+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "한국재난안전뉴스",
+    "title": "SK하이닉스 '행복AI스터디랩', 대한민국 공익활동 임팩트 어워드 행안부 장관상 수상 - 한국재난안전뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fY2Q1ZXQ2S3J2TDB1WjJ4cHpqVTh5b3NwUzl6RXFycks0ekxKMk0tTks1QXZidXdIQjMwQUJrS0pMRTlPeFptVlBTa3BicDJmdnVOb2JzWnppbjBLUnc?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T04:31:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "SBS Biz",
+    "title": "서울 집값, 대세 하락장 진입했을까? [직설]",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552325",
     "category": "General",
     "tone": "Negative",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:10:00+00:00",
+    "published_utc": "2026-12-31T04:14:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "블로터",
-    "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
-    "link": "https://n.news.naver.com/mnews/article/293/0000095620",
+    "publisher": "매일경제",
+    "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 ...",
+    "link": "https://n.news.naver.com/mnews/article/009/0005785234",
+    "category": "Policy/Geopolitics",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "232",
+      "외국인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T04:12:30+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "digitimes",
+    "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race - digitimes",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkVRYjBuMl9PeHZKR0VZN1pwcGhESjB3d29xeERXcHNtTld0NTluUVhadVU3RWROWmFGbWdzUHF6MmdkVVJkZlNCd29DcURmVGNFSzZUY2JFOUdUQTJEUXRXcTBzRkhCd25Pb3J6ZGM0SzVRa2lKSTVuUlJINkVnRHU3YjhjQQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai",
+      "dram",
+      "samsung"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T04:07:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "연합뉴스TV",
+    "title": "'대중국 수출통제법 코 앞' 미 반도체 향방은…30일 주가 일제히 하락",
+    "link": "https://n.news.naver.com/mnews/article/422/0000941512",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
+    "matched_keywords": [
+      "수출통제",
+      "중국"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T03:39:47+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "NAI500",
+    "title": "HBM Supply Remains Tight, SK Hynix Seizes the Initiative with Share and Technology - NAI500",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObk9IMmJjQ3k0NFZsMnJYN2FycmJUN19SX2w0VzFrdGhDWGdSTXh2MXZ5N1Nxb1JFY3doMVNBek9ORzduN3JhSUU5T0IzX29EV0NCUVkwbzZWTXBJamNPZDI4T3hfYy1xRFNCSHpJM1VzOHA5OHQ0ZzYxSTlFOUF4eVNvdUZMS0pKdHlwdEZ3NUp0QUZxcm15dlpiSnVHaHoydEF4Y0VDa3llZURMTVRBVEV0VEQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai",
+      "hbm"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T03:39:03+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "The Defiant",
+    "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal - The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVBQTzFZUUItM1lTS1I3VXVfVkFuZkRjeHRiWW5IYUNFREtEMWxKZWQ0dFBEXzZ2dWdQSEVyMHdxZ3Vtdmh3UF81ODJNYVpQZGVJTEhYZVVwMUVVbVhxOTRtNlFaLXp0eWphdzhMaVhISl95WmRlang1TEZObk1hSk5jUUlGTld3eVk0YldrejUxZVZSalNKd0l4WUNpUk1r?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:52:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "오마이뉴스",
+    "title": "왜 '용인' 인근서만 무리수와 편법이 끊이지 않을까 [반도체 특별과외...",
+    "link": "https://n.news.naver.com/mnews/article/047/0002541262",
+    "category": "CapEx/Supply",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "용인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:45:00+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "SiliconANGLE",
+    "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML - SiliconANGLE",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZWQS12OXNRUFlRcTFqT2RpT3RXeUdCQUNZQVZSZjBzdFZzcEFJaVZDRVFRajdZZlFGR3Z4Sk1BOW1qQjVINTZWQVlsYWZ6eUtJMnEwYkJHTkJZSW5pSW5pcHhBN3JhOUkzTGQzRVNES0wwVHIyTjBfQW5wSk84MVhjd1ZwRkZvMWt1amNSd2dHTGRoUFQtdjRncTdwZmM3cnVXMHZjRndWbGYwWTVTYmRBSEN2QQ?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:43:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "반도체 넘어 전력·조선까지 번진 AI 특수…수익성 검증 ‘시험대’ ...",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743924",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:35:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "머니투데이",
+    "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
+    "link": "https://n.news.naver.com/mnews/article/008/0005462465",
+    "category": "Competitor",
+    "tone": "Negative",
+    "matched_keywords": [
+      "마이크론"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:25:00+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Yahoo Finance",
+    "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWFjY3VkTDJSck53U3YtdTZZOS1xSUdrUHQtQWVYUzAtSnBzME5FOVU2TFdmUndCX1dzUXZaM3Q2YlQyN1pYYXpTWk9pSVI5Q3dQeWxrMzY0bm02Y1JPX1VQMllhTU91ZzJKaDh1Z2FWbk1uWHdoZXc0U0NJa25Bc2JEd1ROazZxLUNmRFpKaGUxbkxkMFQ0amQ0cmZFNnJ4LWdCaUtQakhFN00?oc=5",
+    "category": "Competitor",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "micron",
+      "samsung"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:24:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "외인 232조 ‘폭풍 매도’할 때 기타법인&lt;자사주 등&gt; 순매수 8배 급증",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743878",
+    "category": "Policy/Geopolitics",
+    "tone": "Positive",
+    "matched_keywords": [
+      "232",
+      "순매수",
+      "자사주"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:24:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "주주환원 열풍…‘100조’ 자사주 매입·소각",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743876",
+    "category": "Earnings/Financials",
+    "tone": "Positive",
+    "matched_keywords": [
+      "소각",
+      "자사주"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:24:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "“온통 주식 얘기였는데”…‘포모’에 뛰어들고 ‘빚투’에 주저앉...",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743874",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:22:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "1555원→1330원 ‘역 V자’ 원/달러 환율…내년 1200원대 전망도 [혼돈...",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743865",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:22:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한국경제",
+    "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
+    "link": "https://n.news.naver.com/mnews/article/015/0005371821",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
+    "matched_keywords": [
+      "232",
+      "외국인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:20:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "아이뉴스24",
+    "title": "&quot;월급보다 밥이 좋다?&quot;⋯직장인 꼽은 회사 장점 3년째 '식대' 1위",
+    "link": "https://n.news.naver.com/mnews/article/031/0001088546",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:18:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "군사기업 꼬리표는 뗀 中CXMT…칩통제법·기술적 한계 ‘높은 벽’ [美...",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743857",
+    "category": "Competitor",
+    "tone": "Negative",
+    "matched_keywords": [
+      "cxmt"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:17:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "머니투데이",
+    "title": "&quot;레드오션도 기회는 있어&quot;…영어교육 시장 1위 노리는 이 기업",
+    "link": "https://n.news.naver.com/mnews/article/008/0005462450",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:17:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "美 칩통제법 새해 첫날 발효…삼성·SK 中공장 예외에도 ‘긴장모드’...",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743856",
+    "category": "CapEx/Supply",
+    "tone": "Negative",
+    "matched_keywords": [
+      "공장"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T02:17:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "매일경제",
+    "title": "“동탄아파트 공구하면 축하금 쏩니다”…삼전닉스 직원용 이벤트 뭐...",
+    "link": "https://n.news.naver.com/mnews/article/009/0005785196",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:10:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "헤럴드경제",
+    "title": "반도체에 울고 웃은 코스피…9000피 환희는 너무 짧았다",
+    "link": "https://n.news.naver.com/mnews/article/016/0002743844",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T02:08:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "뉴스핌",
+    "title": "美 장비 허가 오늘 만료…삼성·SK하이닉스 中공장, D램·낸드 셈법 갈려 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HYlVva0x6d2hlNTNMS0ZBQ0dObHAyVjY4RU15aFlrU2QyQ2NBZHdranJRSW42Y3BjUmktVXQ4dGZYb3BLSmhfU1k4OE5Kdjlxc29MemxWb0hLTTlN?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
       "d램",
-      "경쟁"
+      "공장",
+      "낸드",
+      "허가"
     ]
   },
   {
-    "published_utc": "2026-12-30T07:10:00+00:00",
+    "published_utc": "2026-12-31T02:02:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "머니투데이",
-    "title": "&quot;개미 1.5조 매수 역부족&quot;...올해 마지막 거래일, 코스피 '약세 마감'",
-    "link": "https://n.news.naver.com/mnews/article/008/0005462063",
+    "publisher": "뉴스1",
+    "title": "새해 첫 거래 앞둔 코스피, 악재 겹쳤다…美 반도체 하락·금리 인상 ...",
+    "link": "https://n.news.naver.com/mnews/article/421/0009374423",
     "category": "General",
     "tone": "Negative",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:07:00+00:00",
+    "published_utc": "2026-12-31T02:00:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "강원도민일보",
-    "title": "9000선까지 올랐던 코스피, 5177.80에 한 해 마감…연간 22.9%↑",
-    "link": "https://n.news.naver.com/mnews/article/654/0000219881",
+    "publisher": "KBS",
+    "title": "오천피에 웃고 오천피에 울고…10년 같았던 1년",
+    "link": "https://n.news.naver.com/mnews/article/056/0012323681",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:07:00+00:00",
+    "published_utc": "2026-12-31T02:00:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "서울경제",
-    "title": "‘9000’ 고지 밟았던 코스피, 올해 5177.8로 마감 [마켓시그널]",
-    "link": "https://n.news.naver.com/mnews/article/011/0004698061",
+    "publisher": "아시아경제",
+    "title": "11월까지 국세수입 454조, 전년比 100조 증가…법인세 52조↑",
+    "link": "https://n.news.naver.com/mnews/article/277/0005863032",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:06:00+00:00",
+    "published_utc": "2026-12-31T01:56:28+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "digitimes",
+    "title": "SK Hynix plans KRW9.31 trillion DUV scanner purchase from ASML for memory production - digitimes",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGM4dVRTWTBkWGlZTjltTmdZd294dlBad2ViRmNCMmU0S3hQNG5UM2lKOE5HajM2czVsUHRhUzlDei1zS0x0SkFzVl9FNFctRGhtc0hyeVJnYVI0Qm5JN2NhclRMZHdSLUt6bmlHNndIVVIxdFI5ZmZPNUc1ZGZXVG1wd3Jjcm9HVjg5NmdnTUdsWVE?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T01:47:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "한국경제TV",
-    "title": "101% 폭등→39% 급락…롤러코스터에 웃지 못한 개미",
-    "link": "https://n.news.naver.com/mnews/article/215/0001278017",
+    "publisher": "아이뉴스24",
+    "title": "에코프로비엠, SK이노 양극재 공급계약 10.1조→1.5조",
+    "link": "https://n.news.naver.com/mnews/article/031/0001088511",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T01:42:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "한경비즈니스",
+    "title": "'삼전닉스 효과' 못누린 이천·평택 집값은 왜 떨어졌을까[아기곰의 ...",
+    "link": "https://n.news.naver.com/mnews/article/050/0000115162",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T01:38:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "뉴스1",
+    "title": "&quot;SK하닉 시총 1위하면 거품&quot;…9000서 하락 예견 '여의도 족집게들'",
+    "link": "https://n.news.naver.com/mnews/article/421/0009374352",
     "category": "General",
     "tone": "Negative",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:03:00+00:00",
+    "published_utc": "2026-12-31T01:36:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "매일경제",
-    "title": "“1만피는 헛된 꿈이었나” 코스피 5100선 마감…올해 상승분 80% 반납",
-    "link": "https://n.news.naver.com/mnews/article/009/0005784773",
+    "publisher": "SBS Biz",
+    "title": "2027년 코스피, 어디까지 갈 수 있을까? [증시타임]",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552282",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T01:32:28+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "시사저널e",
+    "title": "D램·낸드 가격 상승 공식 '흔들'···삼성전자·SK하이닉스 내년 실적은 - 시사저널e",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN3V1dlRJTm9JWU56cjhGNTNuYzBGWllDaFBaSEhhSC1LY3VsdU1NbTZXTG9scXdUZzhNY04tSXUtc3NfYWswM0Z3d2RZSjVkN3ItVUtoSl9OYXB1V1FoUkpxTXZQRFpreWg1cmlFbVNjd9IBdkFVX3lxTFBINDIwS1U1NDBfS3pKS1FjNUpsUlJ2NFc5RktMWUJHbEstNktOOUtrMmNXT1pvclJWcmlONUg0M3Rya0otVE5Ud0pVSlpWSnQ1bHZ3YUtyQXMwd0I4M2lwMm5TUkRON3JIN0N3QV9PY19tYUhjRGc?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Positive",
+    "matched_keywords": [
+      "d램",
+      "낸드",
+      "삼성전자",
+      "실적"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T01:32:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "뉴시스",
+    "title": "10대 그룹 시총 3300조 돌파…삼성·SK만의 잔치였다",
+    "link": "https://n.news.naver.com/mnews/article/003/0014416890",
     "category": "General",
     "tone": "Positive",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T07:02:00+00:00",
+    "published_utc": "2026-12-31T01:20:00+00:00",
     "source_feed": "NaverStockNews",
-    "publisher": "시대신문",
-    "title": "코스피 올해 5177로 마감…반도체 한파 주의보",
-    "link": "https://n.news.naver.com/mnews/article/417/0001169729",
+    "publisher": "YTN",
+    "title": "성큼 다가온 'AI 시대' 속...훈풍 타고 수출 1조까지",
+    "link": "https://n.news.naver.com/mnews/article/052/0002454301",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T01:19:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "아주경제",
+    "title": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각 - 아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRFJMdTZxaUR0Vk5MM2Iya2lJVFRfQl9GUU8ydmJqV18wN09iMWdkYS1QSkRPdWtsTV9keEJ1ZktwQVZEZEEwdnZYRk5HUTVCejl4RUlIcDlGQQ?oc=5",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T06:59:50+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "title": "Kospi Drops Over 1%, SK Hynix and Samsung Fall Over 2%; Kioxia Jumps 4% - NewsBreak: Local News & Alerts",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGNWZ1V1WVZndUxQYUxub2o1YmJTQlRQRTBDY0tFaWthLUQwc1o2aFY0TTBYNFJGSVJzY0l4MlhFVUt1VDhJRElFclpwcnBtczBSdEF0TDdULXA5Q0Y2QUtPd2JhN3ZfRVltNnFMd1VzQjFZbXhOVjUzUXgzTlZ0MFVjTWVpSlo0SVN3cW4zTGNpV2ZUQ3ZSNWRlbWJVQ05FX0ozdWRGSGtKQTY2STE1TFh2TXoyODY5T2NRcV94NmVJNTBiUlE?oc=5",
-    "category": "Competitor",
+    "published_utc": "2026-12-31T01:18:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "SBS Biz",
+    "title": "“HBM 수요 35배 폭증” 대박 전망 나왔다…처참했던 삼전닉스 주가, ...",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552275",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "hbm"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T00:50:00+00:00",
+    "source_feed": "NaverStockNews",
+    "publisher": "SBS Biz",
+    "title": "대신증권 &quot;반도체 실적·미중 갈등, 연초 코스피 좌우&quot;",
+    "link": "https://n.news.naver.com/mnews/article/374/0000552266",
+    "category": "Earnings/Financials",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "실적"
+    ]
+  },
+  {
+    "published_utc": "2026-12-31T00:43:00+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "뉴스핌",
+    "title": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iS3pGUmRLTHhnUW11bmJsVEpRZTNvYV8wT1kxN1UzVENFY1czSUJQWEdqSzREYkZQck5aeVgzbWE4Qk90c3BILTMtN18xYThvci1zYndLNnJRSDV0?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-31T00:14:13+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "디일렉",
+    "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입 - 디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-30T23:30:31+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "SK hynix",
+    "title": "[상생 IN사이드] “로봇청소기가 자꾸 부딪혀서…” 학생들이 AI코딩으로 일상을 바꾸는 여주 ‘행복AI스터디랩’ - SK hynix",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOVpPYklsWDB6dVp5RlFQeXVLWnNzSl8yOGUyYzdqR0NxRDkxY2FwdnFxRHMxTzJ6bHBNbTJBOXZJSWMxVUtCMmNac3RObURqR2xYNlduMXU0akNKc2paaXVB?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T21:54:18+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "Tech Times",
+    "title": "Samsung, SK Hynix Stocks Sink 34% and 37% in Fourth Quarter as Analysts Forecast Memory Price Peak - Tech Times",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkIwSE5NQXVveVp6RjVJTnVFa3JsMERxRjRjRmp0cmdIdlpCTmgwZC10SGNORGFCQXVSVHZRX0pTYVdtS0E4NjV1dkRyaXhTZlRvd0d5bmZkWE4wWUlqTzU0QUFzRVpNS3hKTFN2d3R0VGVzN2FPRmloQWpxQ3RaQ054a0VpSEFhT1hiQ1oxOTFqWnNZbnE4amRMWGlqMGFzWnRKenhJaFVoV0h6ME1KZHJHWWk1a0hXblhNMEN0dzBiNW1Pb2RSejdRTGFGX3VXOHBpdkFKbw?oc=5",
+    "category": "Earnings/Financials",
     "tone": "Negative",
     "matched_keywords": [
+      "quarter",
       "samsung"
     ]
   },
   {
-    "published_utc": "2026-12-30T06:57:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "동아일보",
-    "title": "젠슨 황 사태 후 빨라진 ‘탈엔비디아’… 구글·아마존 자체 칩 공세...",
-    "link": "https://n.news.naver.com/mnews/article/020/0003773520",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "published_utc": "2026-12-30T21:04:40+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "GuruFocus",
+    "title": "SK Hynix (SKHY) Cuts Estimates on China Demand, Keeps Buy - GuruFocus",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3I1TVJFZVdBNUNKaVppaXdfRVhQdFlnWGJqdlB3LWdyNUI5YUxtVGxEMXQwekg5V2FJZTg1a3JqUGkxdDlHbEVVYzNJeU1TaDJRNEdZZ0hqeWRJVGZtTXhvR25tWlY1eU10bFQ5VUxIWXlkeHlfUm5Ocmx6MERITkZEOTM1WnI2bFBIUm1XTlNnQXByMGoxWQ?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
     "matched_keywords": [
-      "엔비디아"
+      "china",
+      "skhy"
     ]
   },
   {
-    "published_utc": "2026-12-30T06:51:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "더팩트",
-    "title": "코스피, 5200선 내주고 올해 마침표…코스닥은 2%↑",
-    "link": "https://n.news.naver.com/mnews/article/629/0000566642",
+    "published_utc": "2026-12-30T20:28:43+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Seeking Alpha",
+    "title": "SK Hynix in spotlight as BofA cuts estimates on weak China demand (SKHY) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFMdVdTUlg0bEFBcWhiSWdFN0x0UkhUMkJlV0pOeUgtb0toQm5lWFc0R0djRXpsVEtlZHBUbFBGTUxzV3EwTXlOaFZsTVQ2d212czl4QU9TdXZ4WV9oOTNnamFLelJhRmtSV3pSamdlTFpVODZTb2VpMTUxU1RtaVRmRWRieVRQNUIyTzAwVGxXcXhDMVpqMEVKUUFjZjVwb210Sk1n?oc=5",
+    "category": "Policy/Geopolitics",
+    "tone": "Negative",
+    "matched_keywords": [
+      "china",
+      "skhy"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T19:39:34+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "The Motley Fool",
+    "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQm95VWdSTVlKNUlqcmtvN3g2bEN5TEwzVWI4OE82MHoxQ08wdEE4ZzNyYndDWGcyRTd4Tm04TEJfaHhFbEtETGVScXB2ZExCU1hqYXlyaWZLZUNsazl5NUpCaTRBSERaM0E4UUU4bU5leE9qa0JESzgzMm95d0xNZ0p2RXdOb24ycDFtQm51aU1Ob3NUN0dZY1RMMVNJbjM4dXZfTlk5dm8tSDRqVHF5MWpYMkUyX3MwSWZHWUlmNFJlNjZELWRJVW9zTlpOSFpp?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "ai",
+      "micron"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T18:39:00+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Barron's",
+    "title": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem - Barron's",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5",
+    "category": "Competitor",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "micron"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T18:05:42+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Yahoo Finance",
+    "title": "SK Hynix Stock: Why Next-Generation AI Memory Could Fuel Massive Growth in 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcm5XV0xGcGowS0puVXlVanhKdG8yUHJJXzZXVG9xbGhVMV9LenVZWlEyNGZhV01nZ0hNSTFla2huTjF1ZDlSVHlLTVdEQnN5Tkl1RUJzMlo0YkhCcDgwWEo3VDBJUFV3WndzOTZxWXJRd0FmRTREeWNHWF9FaF81Y1ctYWttbXNzYXRuU0dHX1I?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Positive",
+    "matched_keywords": [
+      "ai"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T17:17:34+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Zacks Investment Research",
+    "title": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now? - Zacks Investment Research",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmswYVpqSktXN2l0dU5PZ056QmRFVS04eTlUclhNZzQ1UmY0WnJISTMyZVBKcktLX2ltRlQ2OXhkd3VQSWRBb1hybGtHbE9wbE5SRFp0MFhabm9YZHhucEp5bHo2OFhidmRSaldWbnpQWjZFSmRsRGFQX09RMHUyQnl6N012RjNUbmRzNk4tQmhBbmRWM2NnZUIzaDdQSkdNOUV3?oc=5",
+    "category": "CapEx/Supply",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "investment"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T16:57:00+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Nasdaq",
+    "title": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now? - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnNzYW9wbmlqV3NGNnJySVBEdWhtLUstT3QwUXYtMlQ2Wm5sTHJkRV9OYXJ6eGdxaDM0YXRPeWttS0F1NGc1UktvWVZqTnc0V1hlR2M4NlpQS20tSThFTFA1XzQ0ci1TamQ2eHNLUkpIOERWeU1JZ25wdG1tQlpQbS1IZ184SU11MWVkWVRR?oc=5",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T06:50:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "조선비즈",
-    "title": "[마켓뷰] 2026 ‘마지막 거래일’ 코스피 하락 마감…코스닥은 상승",
-    "link": "https://n.news.naver.com/mnews/article/366/0001214934",
+    "published_utc": "2026-12-30T16:29:01+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "Eurasia Business News",
+    "title": "SK Hynix Orders $7 Billion in ASML DUV Chip Equipment - Eurasia Business News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXlfLVdvN1ZwVHVQRExHQ3VkeGFWS29PYkR4dmc5SWg4UkZidVNDU29RNWF4TmxoOXBScElHWkU3SDJLZnhVdnR5aElOU21VUTk3eWpUdlFrY0ZHcHoxWERSVWRCVklYRndwX3FYSXZRM2dKOVVqUG1MVWQ3NEF6VnBIcFdLc3RoWGtTSHNrQ2JfY1NGcnQxTlBwcHgtRVRPY0hBVTFFcVhZbzhQVG5PY3FqN05YaVNWMWlBdE4yUQ?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
+  },
+  {
+    "published_utc": "2026-12-30T15:54:00+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "24/7 Wall St.",
+    "title": "'Its Shares Could Rebound the Most in the Sector,' Says Shinhan's Kim Hyung-tae. SK Hynix Has Fallen 30% Since July. Here's What It Means for a 60-Year-Old With $150,000 in SK Hynix - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXkwTXpCX3pZUVJlMExNcXlSUHpUY3phRUdhbEFmOHE3VUdzdE9FTWs0ZDZQUHlqdHFpTURVQ01jczZrVjZsRENWUnpVcldoLTF2X0t6YUk0ZTE5MlI1eVVzejNVaW5XUUF3RHRyVHYxWE04ZDh0Y2IwQWdLaGRPQ3pWOGNlbGhZS19ubkJaOEhsdElqckh3M2dfaFVaNVlvNzQ0Z1pibzFpQURmdVIzWV9QYTZKTzNxVFpYVUpweEFnNzhRUjIwVzJPRVNzNnY1UFphb3owUlJXMUdKYV9XMTJPN2JhSjhpS2VZSGdXalpFVVdnTWNnWHE2VEMxcWYyVHlDbzVjRlI2NFNNMldRbVBMb1VvM241Q1Y2MWprVk1MN1FvdjNGV3hObVM1U3hYRzdzTHN4T1M1UW8?oc=5",
     "category": "General",
     "tone": "Mixed",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T06:48:00+00:00",
+    "published_utc": "2026-12-30T15:33:00+00:00",
     "source_feed": "GoogleNews-KR",
-    "publisher": "Chosunbiz",
-    "title": "동부건설, 3213억 용인 SK하이닉스 공사 수주… 올해 반도체 수주액 1조 돌파 - Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzhYbi1PVHc3UHdRdTZYSDhQZ3pkM3M3OFpOTnR0bVRvVUloVWZCamF0SGRfQjktay16el9zbVU0bTliVklGSDJOWVRvOHpWcm9TWDdlMVprSnB0WW8xamh6RkRUOTFRYXU1UFJXeXo2WVlnWHFyMzJTRzE3OHM0elk0cVdCZzR2VTVsc3NKbmQ2YmIwUHNmbw?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Positive",
-    "matched_keywords": [
-      "용인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T06:44:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "국민일보",
-    "title": "‘9000’ 찍었던 코스피…5177.8로 올해 거래 마감",
-    "link": "https://n.news.naver.com/mnews/article/005/0001894336",
+    "publisher": "조선일보",
+    "title": "‘SK의 심장’ 서린빌딩, 하이닉스 들어오고 이노베이션 떠난다 - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejdRX3B2dGpOd0hMLS1hcTdNUFp3QTdjLXB1UEtVNTV4aXJ6ZWpSanBWR3ZqSFlUSXF1bUdFMkN6bktBRlJzZEtyVm1udG80UlpEUnJMbmdRdGpMaUVyaXRPaW10NWJJRUJoOWx0ckxnTnFoRElSZWRTMXlPS0JaeXdsdVprWkRsVzNlWk9Raw?oc=5",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T06:43:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
-    "title": "AI 불안 재부각…코스피 도로 5100선 '미끌'",
-    "link": "https://n.news.naver.com/mnews/article/374/0000552150",
+    "published_utc": "2026-12-30T15:21:20+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Yahoo Finance",
+    "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmJDcnZ6SE9xVEtaSFZqOXNLLTV5Z0NSS0w0a2VkbTh4dXVGNGczdEJoMm5ZTDBHN2JiMW9IZ2MwRFI1S2I1WFNwbTlrWHZLSTB2UjR3YllzTXVxckxyOWlZYlp5SWFLSjBKc2pnMk5ZWXhpbW9NR2pKMm5XWHByNTU0aWIxMzhFSVJVa1Zud0VDY2Nra2hSdWI5VDh1ZkU0OEFOZUx0YkhWOHhMQU5pQ0JaT1pYempJVlFUVV9GNHhtbkVVVk1iblNHSkxQSFJlY2VCMkJ0bGl4QQ?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
@@ -659,159 +1148,57 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T06:41:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "뉴시스",
-    "title": "'마지막 거래일' 美반도체 악재에 삼전·닉스 3% 동반 하락[핫스탁](종...",
-    "link": "https://n.news.naver.com/mnews/article/003/0014415430",
-    "category": "General",
-    "tone": "Negative",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:41:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "SBS Biz",
-    "title": "반도체가 가른 3분기 지역 경제…충북, 역대 최고 17.6% 성장",
-    "link": "https://n.news.naver.com/mnews/article/374/0000552148",
+    "published_utc": "2026-12-30T14:20:00+00:00",
+    "source_feed": "GoogleNews-Policy",
+    "publisher": "NL Times",
+    "title": "ASML secures €6.5 billion order from South Korean chipmaker SK Hynix - NL Times",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5",
     "category": "General",
     "tone": "Neutral",
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-30T06:40:58+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "한국건설신문",
-    "title": "동부건설, SK하이닉스 용인서 3,213억원 수주... - 한국건설신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sblhoSGt5dFZfM1NHTklwTjdSYzJyNl9nQWR2Y2VBTndJNm00U0ZLRXE4eTJWTVpReGFOSl90YzJwa2JCN1NheXYtSXZlN19FeXFNTUl2Mmo0bmlETjlmWlM4ZUtWMmFTdXJB?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "용인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T06:40:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "거침없이 달린 코스피…5000선 지키고 올해 마침표",
-    "link": "https://n.news.naver.com/mnews/article/015/0005371445",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:38:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "YTN",
-    "title": "[속보] 코스피, 1.16% 내린 5,177.80으로 장 마감",
-    "link": "https://n.news.naver.com/mnews/article/052/0002454020",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:36:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "이데일리",
-    "title": "[속보]AI·반도체 악재 속 코스피 5177.80에 마감…전년比 22.9%↑",
-    "link": "https://n.news.naver.com/mnews/article/018/0006432865",
+    "published_utc": "2026-12-30T11:30:05+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Yahoo Finance",
+    "title": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjZQNklxOXNXM0RpNDhMYzVwMnl3cmZjTTQ0cnhyYkx2cnJ2bHp1ZVprN1hmWjBxTGVtN2ZNUnROWEpOUWhBMllJNkRkUE5ETmxSeExxSFpkZUIzX0ZsQVZHWG1rZmo1V2g1cW8tSWxUZFdJUUY3QzZGdkc1ZWZPWVNiM0xvOXBudklWV3lSc3FURnoy?oc=5",
     "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
+    "tone": "Mixed",
     "matched_keywords": [
       "ai"
     ]
   },
   {
-    "published_utc": "2026-12-30T06:35:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "조세일보",
-    "title": "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 ...",
-    "link": "https://n.news.naver.com/mnews/article/123/0002397196",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:34:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "한국경제",
-    "title": "삼전닉스, 운수대통하나…새해부터 '돈방석' 예고 떴다",
-    "link": "https://n.news.naver.com/mnews/article/015/0005371443",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:33:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "중앙일보",
-    "title": "[속보] ‘9000’ 찍었던 코스피, 5177.8로 올해 거래 마감",
-    "link": "https://n.news.naver.com/mnews/article/025/0003576244",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:30:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "블로터",
-    "title": "[엘티씨 M&amp;A]① 창원기전, 2000억에 엘티씨 인수…밸류체인 강화",
-    "link": "https://n.news.naver.com/mnews/article/293/0000095614",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:29:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "매일경제",
-    "title": "“배당받으려고 연말까지 버텼는데”…3년 새 연말 배당 종목 수 ‘반...",
-    "link": "https://n.news.naver.com/mnews/article/009/0005784755",
-    "category": "Earnings/Financials",
-    "tone": "Positive",
-    "matched_keywords": [
-      "배당"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T06:27:00+00:00",
-    "source_feed": "NaverStockNews",
-    "publisher": "헤럴드경제",
-    "title": "“목욕탕·마트마다 온통 주식 얘기였는데” ‘포모’에 뛰어들고 ‘...",
-    "link": "https://n.news.naver.com/mnews/article/016/0002743511",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:24:15+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "비즈니스포스트",
-    "title": "SK하이닉스 '전·현직 전략 책임자' 최태원 곁으로, 윤풍영·류병훈 반도체 사업 존재감 커진다 - 비즈니스포스트",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KV1F3ZWh0RkI0RXE4b0RFSWNDMkF0TU9BUnlEZEk0YTRiY2M2Rk9zNjZCdGJHM2JOZUNiY21WOUlkN1pmalYyQTB6MFJEblEtbDc2RDNMbnJVRU1Lc3lmdnpReF9Vbl9WLTNYSlYyaThQMXc?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T06:16:44+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "조세일보",
-    "title": "AI칩 판도 흔드는 구글…삼성·SK하이닉스 순위도 바뀌나 - 조세일보",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95N193U2ZoUERWazNmdDcxQmhKSlVENHZQdUgybjBmNGQ4YXRPbFB3U3N2YnltMWFXNEVza29rdzVXaWlmRmJoeU45SGthMm1FUTQ1aGdQajZPT1dJSEU0?oc=5",
+    "published_utc": "2026-12-30T11:00:19+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "Barchart.com",
+    "title": "SK hynix Will Pour $10 Billion into U.S. AI. These Heavy Investments Will Protect Market Share for SKHY Stock. - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSlVLempnaHpWY1EzRkpLSTlnLUxZU2FUWUk1SXBuX2FCQlJIbU05d3liLUtranp2S25CN01RYmhRWG1IMlV3d1laQkt3NVo0RDdLQXpkaGU3R1dSWUMyam1Va2xCS2o3bnhZenJzZWRaWFpFT3hWUWhNSHFOcERMTFROYzAxZ3BzcGdhTWl6a3cwS180dmZ1SjQtWmc2NXRtamFVV05lRlcxeTltRGpkS3M1a1lGckhuTnRPd0RZQlNtUTlPRG5OaTEwQzF0RU56ZWVrYTRoX2VmNFZqbGgtMVhrM1U?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
     "matched_keywords": [
-      "ai"
+      "ai",
+      "investment",
+      "skhy"
     ]
+  },
+  {
+    "published_utc": "2026-12-30T08:10:21+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "연합뉴스",
+    "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5",
+    "category": "General",
+    "tone": "Neutral",
+    "matched_keywords": []
   },
   {
     "published_utc": "2026-12-30T05:48:27+00:00",
     "source_feed": "GoogleNews-KR",
     "publisher": "에너지경제신문",
     "title": "동부건설, SK하이닉스 용인서 3213억 수주… 반도체 수주 1조 돌파 - 에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoXzU1TkdNT1ZqRFlwQ2VzZXhIWVRSQkZ1WVlzWHZoUkdSeGxjUWhvQWdrUVctRUJpcVk5UDRWdTF0clNvUEQ5S3BVUmZGSS1fSEZnVWtQQU5XZ3pNVG52OVJNZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBreUVXNHZzcU5SOEpyRTZhRC1UUzJ0dFNVUWNxNzlORTFaaGV4UERhdDV6Q0NNTE1pTGRtQWZBODhPLUFlel9URTRnSHhqQUQ1OWxGV2lxcDBGcjA?oc=5",
     "category": "CapEx/Supply",
     "tone": "Positive",
     "matched_keywords": [
@@ -819,191 +1206,29 @@
     ]
   },
   {
-    "published_utc": "2026-12-30T05:47:28+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "뉴스토마토",
-    "title": "동부건설, SK하이닉스 용인 공사 3213억원 수주 - 뉴스토마토",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EbDlMTU45SnR4eE5sby00WWRTUkM3UkJtZ25Ma21HbnFuZlNVQ2NlbE4zY3N3a1pUYVpPSW1vUnd6OFo5Zm1WOGJLdElqWGE5MkxDV3ZKTjhldzRDSk90QQ?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "용인"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T05:42:46+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "The Korea Herald",
-    "title": "Samsung, SK hynix chiefs dominate Korean executives' stock awards - The Korea Herald",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HdVlIb3pzZTVkaXFtbjZmUFpqZzFvRFVHdjNnU092NUdVcVp3MHJuN3FsTjNiSGx2R3FJakxPSEtTT3VQQVFLYjhoRERJSVlvYmRvY2JqZw?oc=5",
-    "category": "Competitor",
-    "tone": "Negative",
-    "matched_keywords": [
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T05:40:12+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "아시아투데이",
-    "title": "동부건설, 3213억대 SK하이닉스 용인 클러스터 부속시설 단독수주 - 아시아투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tb3NHSVlFRnp6UUkzVVFZSG1xUEh5MEJQMjVXVTJ3anJmTDZ5Y012Sm1fb08wMlNQWDNtMXFiRTI5SVJhR2tJeHhFMjM3eXZYSnpoRE9KUmlGeHZiS2Z1OE92VFlNTnpseWI2NA?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "용인",
-      "클러스터"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T03:43:20+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "Mashable India",
-    "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027 - Mashable India",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW1PcWN5Ql9KOVlYdDVMMVhaNFFCMDlCeDJNVzh3UDloWWFYNzUwb1d2c0hVTk5VcWNOVm8xOE52WTRkQ3loRy1JVGp4eDY2Rmd6bXJEb29EZHJJT1hqQU1va1FBU05oeUJrdXdnYkxoNjBQMV9nWVZJVEdRY0F4d0tZM043eWtzS1BncVRKV1BOUTZaSjlnRDBxeEloSTh6bzdtVWc3Z2hYRmtf?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "hbm",
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T02:51:52+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Finimize",
-    "title": "SK Hynix Considers Moving Key Teams To Seoul - Finimize",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvQWdKanhXaTR0TlpCWHYwbUtXcVJSM2VVUzlONEFObHNzVGdwMnFFenoyVllockNqZFYwcUFVYUNuVVJMbVJCSS1YZjRMenZfNzk0ZTJuaTJDVEpnV09NSGZRRUgzSnlaTFVzWWtoOEdWVXVIbzA5QW10ZHUzQQ?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-30T02:47:09+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Investing.com",
-    "title": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVF3MnZCRUVsUS01S0RGY2VJdjJ6dllRd1RPWTdtMHhVOVlBaW5JUnItZzdUMmVtdjhyZS1PT2J1MFRHYnRWZ19UaWp3OUZOQ0xJc1dBY0N5UWhEdTc4dmJfMTBlYkJPYmdrVS03dFhjZ2s2MzZJU0dBdndqdEs0VkVrSlRnZnBTQVgzbEF1SnM2NDh0b3V5YmFlSjZZbTVTZUk3VVoyUUl1S1NRLXF0U25QSkRIb3daYW1LSjNR?oc=5",
-    "category": "Competitor",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "cxmt",
-      "micron",
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T02:32:06+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "연합뉴스",
-    "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "용인",
-      "클러스터"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T02:05:51+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Coinpaper",
-    "title": "SK Hynix Begins HBM4E Mass Production: Is Micron Falling Behind? - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR05YalJ0VEwxc2s3T2RVZGhHa2RTcEtHbVdpOVQ1cVUxMEp3MDluZEp2cWJtNE5fTF9aU2EtYjROYmxiM3BjT0N0a1gzWWlJenhnbG9MazB1aGlMbDF6NkhWa05seF9SWllkcVVyYkc4bjdzdjNwWTctUnFILXpzelVXUTBzRWFSRjIxZFJUNzNwcG1LSHdB?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "hbm",
-      "hbm4",
-      "micron"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T00:56:58+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "digitimes",
-    "title": "2026 review: AI boom drives multiyear memory deals for Samsung, SK Hynix and Micron - digitimes",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHYzU21EZlNpcWl6am03cGRiaFBBbkZpNmo4MmFSSnU2SUc3bk0wdmxWd0xTQTZKX09SWUdhTlg3MFVmQmZ5b2I1RndaR01iNzZjbkJjVHRuWHlmREtlRWVwdjRBVk5oZFh1Nk9NUUNtVWNoY2pTeF9sU2hCQzZSNmpDZklhUXgzbE0xVg?oc=5",
-    "category": "Competitor",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai",
-      "micron",
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T00:37:17+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "글로벌이코노믹",
-    "title": "[특징주] 삼성전자·SK하이닉스, 올 마지막 거래일 동반 '약세' - 글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGpsbWtVNzNEeEoyTklFSFR5dXpKdDgwQXBhYS0zQ3FGbXcxQklpN0U1NWxWMVQwUVhEWVFWUElncTVGc3hIWlFHbk9LOFd0RDJUbHZNNy0xMXdBQk95aFN4OFZ1WkNmLUR5TDFvUi1yR2ZwQjd2OGN5TjkwdzBHOTlCNUg?oc=5",
-    "category": "Competitor",
-    "tone": "Negative",
-    "matched_keywords": [
-      "삼성전자"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T00:11:00+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "JTBC",
-    "title": "올해 자사주 취득액 휩쓴 삼성전자·SK하이닉스…노태문 144억·곽노정 91억 - JTBC",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85YWR1MGlWem5Cc1VOREh2aHJOMWlWdVNSQ0VaTk9PUmtWaGRqdTlaLXJSTDA4TXh2cVlxOVJSdzZVLVlBRWl6ZzdIOGtkYUJMMHFTdA?oc=5",
-    "category": "Earnings/Financials",
-    "tone": "Positive",
-    "matched_keywords": [
-      "삼성전자",
-      "자사주"
-    ]
-  },
-  {
-    "published_utc": "2026-12-30T00:02:21+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "매일경제",
-    "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서] - 매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5",
-    "category": "Flows/Ratings",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "목표주가",
-      "삼성전자"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T23:46:49+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "전남일보|진일보",
-    "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향 - 전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5",
-    "category": "Competitor",
-    "tone": "Negative",
-    "matched_keywords": [
-      "삼성전자"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T23:30:00+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "뉴스핌",
-    "title": "[리포트 브리핑]SK하이닉스, '다시 한 번 언급될 Sold-out' 목표가 1,900,000원 - 신한투자증권 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85N1BuSnlDeWJ4UmZmNnNNaFNtVVIxMkhnMnpfZzZlRXhyYThNc0prZXp0WnVXVmhjUkswSG5nUmJkNmhDTk15cTVzN2pLQlBZTUhJT2tvRDNBVFZv?oc=5",
-    "category": "CapEx/Supply",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "투자"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T23:02:15+00:00",
+    "published_utc": "2026-12-30T05:32:48+00:00",
     "source_feed": "GoogleNews-KR",
     "publisher": "파이낸셜뉴스",
-    "title": "SK하이닉스, 목표가 37% 내렸지만…\"4분기 영업익 100조 넘을 것\" - 파이낸셜뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQzNpM1FNMTBtb1hhOURibTVHcEkydnBsWGxHMVQ4cEJCeHJlbVBabVJka0JxUHNnNnpWRTVWNllJeUh1Qmh0TjJuLURqY3hNeU9YUVlvTjlKUQ?oc=5",
-    "category": "General",
+    "title": "동부건설, SK하이닉스 용인 반도체 공사 수주...3213억원 규모 - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZTHdGdUhxcnpxU2hZZGlGVVAxNmNTeE51enNWNkxTOVBNR0lQWVpWT3Z2VGk3eXp1WDZDeHRzb1RJeW9JRlI2dFNuTXVya0JBWEJ5NFZMbllRQQ?oc=5",
+    "category": "CapEx/Supply",
     "tone": "Neutral",
-    "matched_keywords": []
+    "matched_keywords": [
+      "용인"
+    ]
+  },
+  {
+    "published_utc": "2026-12-30T02:19:56+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "매일경제",
+    "title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Sjh1U3l2VDY2RXdKUFRxQUdSZmQ3VkZJbUtMdFZIRG5fNHNPYzRpUHVDVDlKNWJNX1NpSENTSkVkdjd1Yk8tQTZGaS1jUVZtcnVLYnZRNHY?oc=5",
+    "category": "CapEx/Supply",
+    "tone": "Neutral",
+    "matched_keywords": [
+      "용인",
+      "클러스터"
+    ]
   },
   {
     "published_utc": "2026-12-29T22:27:45+00:00",
@@ -1016,36 +1241,8 @@
     "matched_keywords": []
   },
   {
-    "published_utc": "2026-12-29T21:51:21+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "SammyGuru",
-    "title": "Samsung Could Beat SK hynix to Become the World’s Biggest HBM Supplier - SammyGuru",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUpLYm1LclpjM2RDS1Y1VTRqMURuLTdLUzVhM3RyNWIwN1lnZlkxLU92dFdYUXFNa3dUSG9fTkw5UXRzbVFHSExIWWI1NjYycDlRNUNJamR2RlpHWmVESzhCT3lodTFNSXJIOWlnb3pCajlibTdHZk5qckJhY2NkMkFHbjlqdWRG?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "hbm",
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T21:19:55+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "TradingView",
-    "title": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGZfS0FPaENSc0xERnowVm9Pa0tDaTZfNGQwcmxudHQ4Q25VOVc2dFpaUi1KODJoQ3V4RGVrOHk3cG9reXRlQWNjc1h3WkRscWozcko1MkhFUUk5dDEydUZaZUVWM3o2Z3BNanczZkJ2dHJPVXY0SVRsYlQySDJnZmU5SkxkVmJqTXJQWGEyQmdScHg4bkhoX3JuR2gyTlg3My1OeC1sdDJMSWRXZHdPdWVYZlp1S3hwVHF3SDBKTHplMmVlYkV0VUZ4Yw?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "hbm",
-      "hbm4",
-      "margin",
-      "quarter"
-    ]
-  },
-  {
     "published_utc": "2026-12-29T18:48:00+00:00",
-    "source_feed": "GoogleNews-EN",
+    "source_feed": "GoogleNews-Policy",
     "publisher": "24/7 Wall St.",
     "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
@@ -1060,19 +1257,6 @@
     ]
   },
   {
-    "published_utc": "2026-12-29T17:57:02+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "The Motley Fool",
-    "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "ai",
-      "micron"
-    ]
-  },
-  {
     "published_utc": "2026-12-29T16:06:35+00:00",
     "source_feed": "GoogleNews-EN",
     "publisher": "Tom's Hardware",
@@ -1080,18 +1264,6 @@
     "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFJ5ZGNfUnZieWlVblhoSUlpaFFLekt2bEszTzdkcV9HVjdra0xxQUpHczF1RnN1ZjJvSXJQc2xycm5oQU9aVnJOcjZfc2lwVG9Lc296eWlGSkhiMWl3M1hZOFlYaEpsTlZKNUw1MDVCVWUwaGJoNGV1U01MYnNBR0FsZUNudi0tRG1lZW9rX2dENVpMMmRqNnJsdXpNNndBZ3M0OHVPUERCbEFESXlWOXNPRVRsNjNVRVBWT2JvOHNXYTlPMUhDZjF2QmhOX3RsclFBclhIajlNYkJja3hlcUdQUHBqWlZpdVRQcVdtcHdfcFp1akZMWE84bS1SczhqLWhPQUJXVVJhVWxuTmdieDJLcFJ5UnZzTFMzdVN5TzE1ZDZrVHdnVThzREl0cW5TWFNxbk84azF5dkhtTFEtV2FPVFZYUQ?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Neutral",
-    "matched_keywords": [
-      "ai"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T16:01:00+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Yahoo! Finance Canada",
-    "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture - Yahoo! Finance Canada",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2VxQ05JM1I0ZnE0UzdoNmZweU14N24tZFpBcDFULWFuY0ktZFZSZUg3Z3I5NEJEQTctdWFPQ2h0YkM4cTNKdGhoNkRtUXRCc3hLSzc2V3diRTByOXNpNXp1RzR2aEpJZU1ZYnFGSUhqelIzWURXX0RncTZldW1NTF9kVUw?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
     "matched_keywords": [
       "ai"
     ]
@@ -1110,42 +1282,17 @@
     ]
   },
   {
-    "published_utc": "2026-12-29T10:18:00+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "TechSpot",
-    "title": "Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist - TechSpot",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2dTZVh2YUJudGk2QUprMURPeUlrVmdmZHMtX18wbmM1WHJmZEdxeWZEZ19BQ0NvQ3phVk5GYjlhX0V0VHM5UzRxMjZ3SDZCTVpsZzNaYUhnbFlfUUI3SXBoeHRhYkFqZk9CQkkwTThNd3lHYzBfYTlSZHZ4NjhRSFpYOXZwNk1TMjNWdVUyVnh0bHlt?oc=5",
-    "category": "Policy/Geopolitics",
-    "tone": "Negative",
-    "matched_keywords": [
-      "china",
-      "micron"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T08:00:00+00:00",
+    "published_utc": "2026-12-29T04:49:22+00:00",
     "source_feed": "GoogleNews-KR",
-    "publisher": "전자신문",
-    "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적 - 전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTXBXdHZCSmJPNVMxLVhpZ3NIdmR5R0Vud3NPTFFKbkxUN05UMUtxZU04cEcyckVpcnVnWnFTdU54ZWRBOVpVa2ktdE5hZw?oc=5",
-    "category": "Earnings/Financials",
+    "publisher": "블로터",
+    "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비 - 블로터",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MU2M1UEJjZVF3aHN5bHF4YXp6M0tNblNXX1ZodWdPM2pyeHVkbUJ6a1pjbVc2bkstTlByRDVnQlA1Sm1XbzNubE1BbWtwa0p2QUkxaWtzMGcwYV9MelMyaXVGRGJ5ZHU00gFsQVVfeXFMT1d1TFRTZEk5MzhiWUktQy0tRVNNdEctQVc2ejdkX19HQWJNZkNXUW9td19RS2xHQVVVWnFEOWROTFpjd2daOW1tLXRGOWdhLWQ2d0hBWlR5LXN2RUVqRlU1d0p0TTNBZXI5VkpT?oc=5",
+    "category": "HBM/AI/Nvidia",
     "tone": "Positive",
     "matched_keywords": [
-      "삼성전자",
-      "실적"
-    ]
-  },
-  {
-    "published_utc": "2026-12-29T05:10:23+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "지디넷코리아",
-    "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의 - 지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yT0FxZERZM1lzQkVjMDBFbmdJclk2QnJrV0YtbUUxLXh6RlV5UnhWa1lPbXRCY1V3cFZ2OHpCQzVLa29pblFxMWhFX1UyYl96SXpSUkt3?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "낸드",
-      "투자"
+      "hbm",
+      "hbm4",
+      "청주"
     ]
   },
   {
@@ -1159,6 +1306,19 @@
     "matched_keywords": [
       "hbm",
       "samsung"
+    ]
+  },
+  {
+    "published_utc": "2026-12-29T03:48:57+00:00",
+    "source_feed": "GoogleNews-EN",
+    "publisher": "ServeTheHome",
+    "title": "SK hynix Starts Mass Production of 8-High HBM4E - ServeTheHome",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONG1BT1BqWGxuMmxjODJWeHJZODlaZWp2OWU0b250RXNvUkw3MjN3QmtBeEFqN2NESmxYYm1qdGp2UldYY01EM3RwcHhKWGI0bGROSk5PUC1FN2J2Y0V0YTJTdHRoMVlZVlZHRGIwejctdGRxMGRzVDFlNEZNOXZTM0lNVQ?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Positive",
+    "matched_keywords": [
+      "hbm",
+      "hbm4"
     ]
   },
   {
@@ -1189,21 +1349,8 @@
     ]
   },
   {
-    "published_utc": "2026-12-28T14:39:18+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "TIKR.com",
-    "title": "SK Hynix’s $10 Billion AI Fund Equals About 15 Days of Its Operating Profit. Holders Shouldn’t Sweat the Spend - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLXA0UFlYczBwMnpFM2hZTVU4U0NTc19XZUdZY1BOM0xuSEk2WTFZcUJldlB4aUhvQ1FzS3NyTDVBd2xINVlRTW1tN2tOb0Q0ODdhWUtfakIwUzNpamgyM3ZwbmF4R21GdV9xSXVlTU83NEZjYlV5Yl9Dd1NkalM3WHRxTzB6cXpVWHlBd00zREl2dlZ1Szl6MndkbUZUcTRETVo2TGpFeENyU3VqN1hqQ1VTbUk5WnlvNU12a3UydUpwZXBHRmJvUnVXWnQ?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "ai",
-      "operating profit"
-    ]
-  },
-  {
     "published_utc": "2026-12-28T12:09:50+00:00",
-    "source_feed": "GoogleNews-Policy",
+    "source_feed": "GoogleNews-EN",
     "publisher": "TechPowerUp",
     "title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor - TechPowerUp",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVdYM3NnX1hiSUkxUExPUTk1dVUtWDdCSGE1S01raGVtTlc3X1B2ZHpMRkwyMTVqQmdub19iZjM4X242TFZlcTRjUmw4bXZFUjJsb2MtMjJzWk5tZVNwdTdTSm53V0VvcHdIOWdVU3Itel9uWjhhM3VDOHVKZkRTMnFaN1dPdVF6LWp1OWJfSnF3WC1ZUVlWenJqcUxrSlM3a19VOWRtRkwxb3FwTk5R0gG0AUFVX3lxTE9NSTY5UVFfSTl0c3NhekJlU0NoUHZiMXRJa2tLNDc4Tm9CQzB2ZTg0VW9YS0NLdkRzQnozam9RX2NhaG9mYm1RcjR6Y1J3YVEtN3B5QUJKN0M2bHNYZ21EdmR1WUtlRXhLVW0xRGtxRlJUX0V2M25tZlptMDV1dks0b2J2Vm15OWp1dDRDMFFyUXZLd2R5dmdwd29CTEZVN04weFUycVR5TFF4VU01ZWNzaEpNTg?oc=5",
@@ -1215,94 +1362,11 @@
     ]
   },
   {
-    "published_utc": "2026-12-28T12:02:00+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "24/7 Wall St.",
-    "title": "SK Hynix and Samsung Stocks Slide in Asia’s First Trade on Trump’s Chip-Bill Flip - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTU9yS3VNNzMtamhERjBnUV9UbWhZdUFmUEFkWFJjZXFYR3ZvRHFaR2pYTGJnTkZyX2RiRzVnTFBMSHplQTJlUnBKa0xncm9OajdKZHpRaTFGR1Nock1SMXVnSFpfSmdtLWlkTWg3d2g3X0tsVXN2TUVWeWNzTXV0cXh4QkQtcXptT2FTZ21PcG5RWmhsQ3Btbk1nbnFXOXU5WGQzRkZpMHVPMUQ5UEpoeVFyTmd3dXBfU05VNE1kVWE?oc=5",
-    "category": "Competitor",
-    "tone": "Negative",
-    "matched_keywords": [
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-28T11:02:15+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "TipRanks",
-    "title": "SK Hynix Stock Falls as U.S. Bill Targets China’s Access to AI Chips - TipRanks",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlREeW94SDZJaWVSaDZJbGlDTDhhRUd5RGRKbWdXdHNJdzJRNzVzNzdnR2xYTGNOTzFOWGdsdVVadFFldTJIR1lUbzlpYnRvOWNtQ2owakpzaEoyYl9jaUNfaTBCaGY1b3BmSFk4ZkQxaVdKOGQxT2JRbmZwelBSQlo2YVpCVnUtczJHVUlBNlBoVmd1YlptT3VzRl8?oc=5",
-    "category": "Policy/Geopolitics",
-    "tone": "Negative",
-    "matched_keywords": [
-      "ai",
-      "china"
-    ]
-  },
-  {
     "published_utc": "2026-12-28T10:47:39+00:00",
     "source_feed": "GoogleNews-Policy",
     "publisher": "The Next Web",
     "title": "Early SK Hynix HBM4E looks like ‘commercial samples’, Omdia says - The Next Web",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XWEJkTlFCM0I1cGpLdG9PMGNCZ2hrTmY1c1lFR29LOUlNbnNwNUJZUjFmRDdBdWZGQnJ4djJiaW53LU9TajJQY1d6dm8wMWdZRmRSakVoTDBIeHJuLVU2NUZIZ25Va0tRZ2hpRUZPU3doQXE3?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "hbm",
-      "hbm4"
-    ]
-  },
-  {
-    "published_utc": "2026-12-28T09:43:00+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "Nasdaq",
-    "title": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027? - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3pVME9BMmVOYzBaYy1DN3Z1a1BUaXBQZUZ4RmtwaUtDSXg0NmtWZDJNVlpRWUFLSjNOeXpQekREN3hSMllYaV9nWUZaZGVYOGtIaGh6YWFaVWhIZ1drNHRkTXh3Yjl2R3dCRlpRSk9tWnlCYS12blhqeEZYUEpXcVRvdjlRN0RzQXRrcVVpb2NoaldiRTZjMGltVFF6VHJLOFRlNmY4ejhYcjE0MVZlNGU5Q0JyOU1XTmc?oc=5",
-    "category": "General",
-    "tone": "Positive",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-28T06:34:00+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "인베스트조선",
-    "title": "13조원 굴릴 운용사 찾는 SK하이닉스…위탁운용 시장 '큰손' 부상 - 인베스트조선",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDB0bXZyX1hUQk9QWDRLTGRUMkhwckVuQXM0aVlJR0MxRlV1RnBOM0Y3d1VCQ0RubFZyRmpWMHdOTFpuRnVENGRlU2xwYklYVVc2X2taazRJQlg3U3lFZnFORS1GSnJ2VjNxUms0aEp0V1puQXE3WjRraDcyaWtYdVhXVQ?oc=5",
-    "category": "General",
-    "tone": "Neutral",
-    "matched_keywords": []
-  },
-  {
-    "published_utc": "2026-12-28T06:20:08+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "digitimes",
-    "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC - digitimes",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2tydGpIRGF5SnRmT2ZtQ1pPdkQ3REI0Y2VrMXJwa0RrbEVJTFgzN081dk1QcU5FMnJMMUItUnJqSEppTFZ6eXItZ1ZRcEZrazhmUWNDNVhvVnFTOGg1NF82SUthOFlTa2RkZ0s5cEJCV2REc2xRcTNJRzhwb0xIWjJ4MmZfdzE4N2NoVFQ4bF8?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai",
-      "tsmc"
-    ]
-  },
-  {
-    "published_utc": "2026-12-28T06:01:43+00:00",
-    "source_feed": "GoogleNews-KR",
-    "publisher": "한국경제",
-    "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부 - 한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "hbm"
-    ]
-  },
-  {
-    "published_utc": "2026-12-28T02:08:00+00:00",
-    "source_feed": "GoogleNews-EN",
-    "publisher": "SiliconANGLE",
-    "title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production - SiliconANGLE",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajhhNDVsRnlXdHhQdDItc0hqSnl0WWwtUlUyODRFOFAyTmptaTR1MkU4Qk5xVDk4M0ZUTnBOTjJWMVFGWFE5Rjc1bTNyRHplVXhMWmRKaDBtSjVrWVlMX01WazBQRWlVcEdwVFdwQkdSVHotUTZYRlM4RnhvQURfS3F6M1lmTVpTZzhmRVMyeUprSHkta2o1eWZ0ay1DVkVnUS1pUlhWQWEzSEtG?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Positive",
     "matched_keywords": [
@@ -1325,46 +1389,7 @@
     ]
   },
   {
-    "published_utc": "2026-12-27T23:30:00+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "BeInCrypto",
-    "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy? - BeInCrypto",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoU2hmVUJDNGdpWm44Vmhzd3kyM1NnQmF4dGV2VTBZbEgzVDlyc1lNUHFvWXpvSm5CREVya3UxS3NxeF94MjZVTFhIZXhLaERSSzhjc2w1NE9oemN0dF9aNjFZdw?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai"
-    ]
-  },
-  {
-    "published_utc": "2026-12-27T16:00:00+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "Taipei Times",
-    "title": "SK Hynix launches next-gen chip mass production - Taipei Times",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Xzlia3Z4Wi1IMWZCdEtEUm9UQkpQLUVfbjhNU24xWDlBYmtqZng0ZXRZNDJ1SlNKallJWm1oOFY5dElaSmZZMmxGQU5GNldLSzN2aFFrNTlpTkhUYXl6dkxEd240dnBlUTJKNHZDWXJ5a3BXNWc?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Positive",
-    "matched_keywords": [
-      "ai"
-    ]
-  },
-  {
-    "published_utc": "2026-12-27T05:04:27+00:00",
-    "source_feed": "GoogleNews-Policy",
-    "publisher": "Korea JoongAng Daily",
-    "title": "Samsung eyes HBM crown as Nvidia's dominance wanes - Korea JoongAng Daily",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjYzd3c5Xzl2cE8wUndLd1pzRTlDdHVPSmg4WHFZVEQyOUJ2TVJPMzR6aUpXUlBmM0FlWnY1YnU4aHZkZTZBV2E1akpuYlY1X0U5UlpJOXEyb25BLThTNVh3cVBHV0oxYUNzeUJ1NkFmaFoxZWE1QU90MDNIcUhTNElNUWdXNU1OU1NNd0FWUW1yakNlZUstdWZ6bnZxQWwxY2I4VA?oc=5",
-    "category": "HBM/AI/Nvidia",
-    "tone": "Neutral",
-    "matched_keywords": [
-      "ai",
-      "hbm",
-      "nvidia",
-      "samsung"
-    ]
-  },
-  {
-    "published_utc": "2026-12-27T00:12:00+00:00",
+    "published_utc": "2026-12-27T00:32:35+00:00",
     "source_feed": "GoogleNews-EN",
     "publisher": "Reuters",
     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
@@ -1383,6 +1408,19 @@
     "publisher": "SK hynix",
     "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVeE0yVUJHdFpDS3VkdndDZVRNLW9IdUJaeEEwMnNDeDlvdG5Qd1gwcHVZV2N1N2RoV0dUa0FrQWxZc1dRZUkwSVRNSVRoQ1l4RUYyc1BBN2VsdElkT2xV?oc=5",
+    "category": "HBM/AI/Nvidia",
+    "tone": "Positive",
+    "matched_keywords": [
+      "hbm",
+      "hbm4"
+    ]
+  },
+  {
+    "published_utc": "2026-12-26T23:30:10+00:00",
+    "source_feed": "GoogleNews-KR",
+    "publisher": "SK hynix",
+    "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시 - SK hynix",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mcDhVd2ZEcGhKeGxjZVo1SlhNSEtjMkFIWUVscVRBS0JQd2VkYzlaV1E5RWN2RjZuOWdwcGM5TlV6cl9HTjhWcDFOUFBSREhVWkhKcTBsU1VtODJtMVE?oc=5",
     "category": "HBM/AI/Nvidia",
     "tone": "Positive",
     "matched_keywords": [

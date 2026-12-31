@@ -1,33 +1,49 @@
 {
-  "fetched_at_utc": "2026-12-30T08:29:14.126584+00:00",
+  "fetched_at_utc": "2026-12-31T08:29:01.463411+00:00",
   "stock_name": "SK하이닉스",
   "total_infos": {
     "lastClosePrice": "1,157,000",
     "openPrice": "1,130,000",
     "highPrice": "1,133,000",
     "lowPrice": "1,109,000",
-    "accumulatedTradingVolume": "2,251,213",
-    "accumulatedTradingValue": "2조 5,168억",
-    "marketValue": "791조 6,150억",
+    "accumulatedTradingVolume": "2,357,112",
+    "accumulatedTradingValue": "2조 6,358억",
+    "marketValue": "797조 9,762억",
     "foreignRate": "49.05%",
     "highPriceOf52Weeks": "3,002,000",
     "lowPriceOf52Weeks": "647,000",
-    "per": "4.28배",
+    "per": "4.32배",
     "eps": "261,625원",
-    "cnsPer": "3.16배",
-    "cnsEps": "354,010원",
-    "pbr": "2.58배",
+    "cnsPer": "3.19배",
+    "cnsEps": "353,934원",
+    "pbr": "2.60배",
     "bps": "433,826원",
     "dividendYieldRatio": "1.96%",
     "dividend": "22,625원"
   },
   "consensus": {
     "itemCode": "000660",
-    "createDate": "2026-12-29",
+    "createDate": "2026-12-30",
     "recommMean": "4.00",
-    "priceTargetMean": "2,920,952"
+    "priceTargetMean": "2,868,571"
   },
   "deal_trend_latest": [
+    {
+      "itemCode": "000660",
+      "bizdate": "20261230",
+      "foreignerPureBuyQuant": "+4,773",
+      "foreignerHoldRatio": "49.05%",
+      "organPureBuyQuant": "-389,780",
+      "individualPureBuyQuant": "+380,353",
+      "closePrice": "1,129,000",
+      "compareToPreviousClosePrice": "-28,000",
+      "compareToPreviousPrice": {
+        "code": "5",
+        "text": "하락",
+        "name": "FALLING"
+      },
+      "accumulatedTradingVolume": "1,543,521"
+    },
     {
       "itemCode": "000660",
       "bizdate": "20261229",
@@ -91,22 +107,6 @@
         "name": "RISING"
       },
       "accumulatedTradingVolume": "1,687,026"
-    },
-    {
-      "itemCode": "000660",
-      "bizdate": "20261222",
-      "foreignerPureBuyQuant": "-256,614",
-      "foreignerHoldRatio": "49.02%",
-      "organPureBuyQuant": "-47,233",
-      "individualPureBuyQuant": "+296,764",
-      "closePrice": "1,170,000",
-      "compareToPreviousClosePrice": "-77,000",
-      "compareToPreviousPrice": {
-        "code": "5",
-        "text": "하락",
-        "name": "FALLING"
-      },
-      "accumulatedTradingVolume": "1,764,513"
     }
   ],
   "source": "https://m.stock.naver.com/api/stock/000660/integration"
