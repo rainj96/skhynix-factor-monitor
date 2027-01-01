@@ -1,18 +1,16 @@
 {
-  "generated_at_utc": "2026-12-31T08:29:12.709206+00:00",
+  "generated_at_utc": "2027-01-01T08:29:03.268226+00:00",
   "macro_guardrail": {
-    "collected_at_utc": "2026-12-31T08:29:58.301451+00:00",
-    "macro_light": "🟡 宏观风控黄灯：利率/波动率边际承压，07709 严控仓位≤3成",
-    "warnings": [
-      "财政部TGA 5日抽水 +75.0B USD"
-    ],
+    "collected_at_utc": "2027-01-01T08:29:48.818514+00:00",
+    "macro_light": "🟢 宏观风控绿灯：VIX与美元流动性平稳，无系统性抽水警报",
+    "warnings": [],
     "cboe_vix": {
       "ok": true,
-      "date": "12/30/2026",
-      "vix_close": 16.82,
-      "chg_5d": -0.53,
-      "pct_rank_since_1990": 45.2,
-      "pct_rank_1y": 37.7
+      "date": "12/31/2026",
+      "vix_close": 17.69,
+      "chg_5d": 2.01,
+      "pct_rank_since_1990": 50.7,
+      "pct_rank_1y": 50.8
     },
     "fred_dfii10_real_yield": {
       "ok": false,
@@ -28,18 +26,22 @@
     },
     "treasury_tga": {
       "ok": true,
-      "date": "2026-12-29",
-      "tga_bn_usd": 947.6,
-      "chg_5d_bn_usd": 75.0
+      "date": "2026-12-30",
+      "tga_bn_usd": 913.9,
+      "chg_5d_bn_usd": 36.6
     }
   },
   "southbound_hk_flows": {
     "ok": true,
     "unit": "亿港元",
-    "latest_date": "2026-12-30",
-    "latest_net_yi": 18.32,
-    "sum_5d_yi": -22.51,
+    "latest_date": "2026-12-31",
+    "latest_net_yi": 117.94,
+    "sum_5d_yi": 114.66,
     "history": [
+      {
+        "date": "2026-12-31",
+        "net_yi": 117.94
+      },
       {
         "date": "2026-12-30",
         "net_yi": 18.32
@@ -55,10 +57,6 @@
       {
         "date": "2026-12-24",
         "net_yi": 6.64
-      },
-      {
-        "date": "2026-12-23",
-        "net_yi": -19.23
       }
     ]
   },
@@ -84,6 +82,27 @@
   },
   "ashare_sector_sentiment": [
     {
+      "code": "512800",
+      "tx_sym": "sh512800",
+      "name": "银行ETF",
+      "style": "防守红利",
+      "ok": true,
+      "latest_date": "2026-12-31",
+      "close": 0.924,
+      "pct_chg": -1.7,
+      "ret_5d_pct": 1.76,
+      "ret_20d_pct": 2.67,
+      "above_ma20": true,
+      "vol_ratio_20d": 1.37,
+      "vol_pct_rank_6m": 72.5,
+      "cmf_20d": 0.241,
+      "ker_14d": 0.216,
+      "chop_14d": 42.5,
+      "sentiment_tag": "🔥 主线加速",
+      "oos_mdd_pct": -7.26,
+      "bh_mdd_pct": -9.83
+    },
+    {
       "code": "512880",
       "tx_sym": "sh512880",
       "name": "证券ETF",
@@ -103,27 +122,6 @@
       "sentiment_tag": "〰️ 轮动震荡",
       "oos_mdd_pct": -10.3,
       "bh_mdd_pct": -19.81
-    },
-    {
-      "code": "512800",
-      "tx_sym": "sh512800",
-      "name": "银行ETF",
-      "style": "防守红利",
-      "ok": true,
-      "latest_date": "2026-12-31",
-      "close": 0.92,
-      "pct_chg": -2.13,
-      "ret_5d_pct": 1.32,
-      "ret_20d_pct": 2.22,
-      "above_ma20": true,
-      "vol_ratio_20d": 1.37,
-      "vol_pct_rank_6m": 72.5,
-      "cmf_20d": 0.209,
-      "ker_14d": 0.17,
-      "chop_14d": 42.3,
-      "sentiment_tag": "🔥 主线加速",
-      "oos_mdd_pct": -7.26,
-      "bh_mdd_pct": -9.83
     },
     {
       "code": "159819",
@@ -153,40 +151,19 @@
       "style": "小盘情绪",
       "ok": true,
       "latest_date": "2026-12-31",
-      "close": 2.45,
-      "pct_chg": 2.04,
-      "ret_5d_pct": -0.93,
-      "ret_20d_pct": -4.67,
+      "close": 2.452,
+      "pct_chg": 2.12,
+      "ret_5d_pct": -0.85,
+      "ret_20d_pct": -4.59,
       "above_ma20": false,
       "vol_ratio_20d": 0.86,
       "vol_pct_rank_6m": 46.7,
       "cmf_20d": -0.117,
-      "ker_14d": 0.129,
-      "chop_14d": 54.6,
+      "ker_14d": 0.123,
+      "chop_14d": 55.0,
       "sentiment_tag": "❄️ 冰点退潮(观望)",
       "oos_mdd_pct": -10.37,
       "bh_mdd_pct": -37.49
-    },
-    {
-      "code": "159995",
-      "tx_sym": "sz159995",
-      "name": "芯片ETF",
-      "style": "硬科技",
-      "ok": true,
-      "latest_date": "2026-12-31",
-      "close": 0.8,
-      "pct_chg": 2.04,
-      "ret_5d_pct": -1.84,
-      "ret_20d_pct": -12.76,
-      "above_ma20": false,
-      "vol_ratio_20d": 0.76,
-      "vol_pct_rank_6m": 9.2,
-      "cmf_20d": -0.287,
-      "ker_14d": 0.45,
-      "chop_14d": 40.7,
-      "sentiment_tag": "❄️ 冰点退潮(观望)",
-      "oos_mdd_pct": -6.06,
-      "bh_mdd_pct": -55.16
     },
     {
       "code": "515880",
@@ -195,16 +172,16 @@
       "style": "光模块CPO",
       "ok": true,
       "latest_date": "2026-12-31",
-      "close": 0.37,
-      "pct_chg": 0.54,
-      "ret_5d_pct": -2.12,
-      "ret_20d_pct": -17.78,
+      "close": 0.372,
+      "pct_chg": 1.09,
+      "ret_5d_pct": -1.59,
+      "ret_20d_pct": -17.33,
       "above_ma20": false,
       "vol_ratio_20d": 0.51,
       "vol_pct_rank_6m": 0.8,
-      "cmf_20d": -0.204,
-      "ker_14d": 0.258,
-      "chop_14d": 38.6,
+      "cmf_20d": -0.185,
+      "ker_14d": 0.238,
+      "chop_14d": 39.6,
       "sentiment_tag": "❄️ 冰点退潮(观望)",
       "oos_mdd_pct": -4.09,
       "bh_mdd_pct": -61.57
@@ -216,19 +193,19 @@
       "style": "宏观避险",
       "ok": true,
       "latest_date": "2026-12-31",
-      "close": 7.3,
-      "pct_chg": 0.32,
-      "ret_5d_pct": -2.29,
-      "ret_20d_pct": -2.65,
+      "close": 7.297,
+      "pct_chg": 0.27,
+      "ret_5d_pct": -2.33,
+      "ret_20d_pct": -2.69,
       "above_ma20": false,
       "vol_ratio_20d": 1.22,
       "vol_pct_rank_6m": 66.7,
-      "cmf_20d": 0.014,
-      "ker_14d": 0.261,
-      "chop_14d": 40.9,
+      "cmf_20d": 0.007,
+      "ker_14d": 0.267,
+      "chop_14d": 41.0,
       "sentiment_tag": "〰️ 轮动震荡",
       "oos_mdd_pct": -5.48,
-      "bh_mdd_pct": -34.67
+      "bh_mdd_pct": -34.46
     },
     {
       "code": "562500",
@@ -250,6 +227,27 @@
       "sentiment_tag": "〰️ 轮动震荡",
       "oos_mdd_pct": -10.2,
       "bh_mdd_pct": -37.58
+    },
+    {
+      "code": "159995",
+      "tx_sym": "sz159995",
+      "name": "芯片ETF",
+      "style": "硬科技",
+      "ok": true,
+      "latest_date": "2026-12-31",
+      "close": 0.795,
+      "pct_chg": 1.4,
+      "ret_5d_pct": -2.45,
+      "ret_20d_pct": -13.3,
+      "above_ma20": false,
+      "vol_ratio_20d": 0.76,
+      "vol_pct_rank_6m": 9.2,
+      "cmf_20d": -0.301,
+      "ker_14d": 0.494,
+      "chop_14d": 40.9,
+      "sentiment_tag": "❄️ 冰点退潮(观望)",
+      "oos_mdd_pct": -6.06,
+      "bh_mdd_pct": -55.16
     }
   ],
   "ashare_sentiment_summary": {
@@ -291,19 +289,19 @@
         "traffic_light": "🟢 持有防守",
         "action_advice": "趋势与资金健康，继续作为大A避险底仓持有",
         "oos_backtest": {
-          "strategy_ret_pct": 12.19,
-          "bh_ret_pct": 26.67,
+          "strategy_ret_pct": 4.82,
+          "bh_ret_pct": 17.95,
           "strategy_mdd_pct": -9.06,
           "bh_mdd_pct": -6.03,
           "mdd_saved_pct_pts": -3.03,
-          "win_rate_pct": 54.2,
-          "profit_factor": 1.41,
-          "calmar": 1.72,
-          "exposure_pct": 53.2
+          "win_rate_pct": 53.3,
+          "profit_factor": 1.19,
+          "calmar": 0.68,
+          "exposure_pct": 53.5
         }
       },
-      "main_flow_5d_yi": -6.22,
-      "main_flow_20d_yi": -21.15,
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
       "lhb_institution_90d": {
         "ok": true,
         "appearances_90d": 0,
@@ -353,18 +351,18 @@
         "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
         "oos_backtest": {
           "strategy_ret_pct": 10.31,
-          "bh_ret_pct": -16.15,
+          "bh_ret_pct": 13.34,
           "strategy_mdd_pct": -10.41,
-          "bh_mdd_pct": -58.48,
-          "mdd_saved_pct_pts": 48.07,
+          "bh_mdd_pct": -48.62,
+          "mdd_saved_pct_pts": 38.21,
           "win_rate_pct": 55.6,
           "profit_factor": 1.39,
-          "calmar": 1.26,
-          "exposure_pct": 26.9
+          "calmar": 1.27,
+          "exposure_pct": 27.0
         }
       },
-      "main_flow_5d_yi": 8.11,
-      "main_flow_20d_yi": 23.6,
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
       "lhb_institution_90d": {
         "ok": true,
         "appearances_90d": 0,
@@ -413,19 +411,19 @@
         "traffic_light": "🔴 观望/回避",
         "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
         "oos_backtest": {
-          "strategy_ret_pct": 24.34,
-          "bh_ret_pct": -65.69,
+          "strategy_ret_pct": 24.13,
+          "bh_ret_pct": -31.27,
           "strategy_mdd_pct": -5.03,
-          "bh_mdd_pct": -86.22,
-          "mdd_saved_pct_pts": 81.18,
-          "win_rate_pct": 64.3,
-          "profit_factor": 2.1,
-          "calmar": 6.28,
-          "exposure_pct": 27.9
+          "bh_mdd_pct": -73.59,
+          "mdd_saved_pct_pts": 68.56,
+          "win_rate_pct": 63.6,
+          "profit_factor": 2.09,
+          "calmar": 6.26,
+          "exposure_pct": 27.5
         }
       },
-      "main_flow_5d_yi": 2.4,
-      "main_flow_20d_yi": -60.81,
+      "main_flow_5d_yi": null,
+      "main_flow_20d_yi": null,
       "lhb_institution_90d": {
         "ok": true,
         "appearances_90d": 0,
@@ -475,14 +473,14 @@
         "action_advice": "位于MA20下方且20日资金净流出，严禁左侧硬接飞刀",
         "oos_backtest": {
           "strategy_ret_pct": 16.22,
-          "bh_ret_pct": -61.21,
+          "bh_ret_pct": 45.12,
           "strategy_mdd_pct": -6.33,
-          "bh_mdd_pct": -86.59,
-          "mdd_saved_pct_pts": 80.26,
+          "bh_mdd_pct": -57.97,
+          "mdd_saved_pct_pts": 51.63,
           "win_rate_pct": 58.0,
           "profit_factor": 1.7,
-          "calmar": 3.29,
-          "exposure_pct": 24.9
+          "calmar": 3.31,
+          "exposure_pct": 25.0
         }
       },
       "main_flow_5d_yi": null,
@@ -540,14 +538,14 @@
         "action_advice": "信号分歧，严格控制单票仓位≤15%",
         "oos_backtest": {
           "strategy_ret_pct": 31.0,
-          "bh_ret_pct": 2.85,
+          "bh_ret_pct": 56.87,
           "strategy_mdd_pct": -9.51,
-          "bh_mdd_pct": -44.7,
-          "mdd_saved_pct_pts": 35.19,
+          "bh_mdd_pct": -41.94,
+          "mdd_saved_pct_pts": 32.43,
           "win_rate_pct": 60.0,
           "profit_factor": 2.23,
-          "calmar": 4.26,
-          "exposure_pct": 24.9
+          "calmar": 4.29,
+          "exposure_pct": 25.0
         }
       },
       "main_flow_5d_yi": null,
@@ -616,7 +614,7 @@
       "latest_date": "2026-12-31",
       "close": 22773.48,
       "pct_chg": 0.22,
-      "ma20": 22360.854,
+      "ma20": 22360.853,
       "above_ma20": true,
       "vol_yz_20d_ann_pct": 16.7,
       "ker_14d": 0.152,
@@ -637,7 +635,7 @@
       "vol_yz_20d_ann_pct": 28.7,
       "ker_14d": 0.035,
       "chop_14d": 66.3,
-      "cmf_20d": -0.079,
+      "cmf_20d": -0.051,
       "ok": true
     }
   ],
@@ -646,7 +644,7 @@
     "price_07709_hkd": 12.04,
     "ma20_07709_hkd": 14.46,
     "vol_yz_20d_ann_pct": 126.9,
-    "right_side_score": "0/4",
+    "right_side_score": "1/4",
     "verdict": "🔴 继续持有 03096.HK 吃息等待：07709 仍处高波动震荡损耗区，严禁提前接回",
     "underlying_skhynix": {
       "date": "2026-12-30",
@@ -685,8 +683,8 @@
       {
         "id": "T4_POLICY_CLEAR",
         "name": "12/31 BIS无锡/大连年度许可续期落地",
-        "passed": false,
-        "current": "当前日期 2026-12-31 (距12/31事件窗口未过)",
+        "passed": true,
+        "current": "当前日期 2027-01-01 (距12/31事件窗口未过)",
         "threshold": "2027-01-01 后靴子落地"
       },
       {

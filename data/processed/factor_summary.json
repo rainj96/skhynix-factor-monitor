@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T08:29:12.292470+00:00",
+  "generated_at_utc": "2027-01-01T08:29:02.841194+00:00",
   "price_source": "Naver Finance (KRX 000660)",
   "window_6m": {
     "start": "2026-06-30",
@@ -670,71 +670,71 @@
     }
   ],
   "news_summary": {
-    "total": 124,
-    "positive": 17,
-    "negative": 18,
-    "mixed": 5,
-    "neutral": 84,
+    "total": 126,
+    "positive": 18,
+    "negative": 11,
+    "mixed": 3,
+    "neutral": 94,
     "by_category": {
       "CapEx/Supply": {
-        "total": 8,
-        "positive": 1,
-        "negative": 1
+        "total": 12,
+        "positive": 2,
+        "negative": 2
       },
       "Competitor": {
-        "total": 6,
+        "total": 7,
         "positive": 0,
-        "negative": 3
+        "negative": 2
       },
       "Earnings/Financials": {
-        "total": 4,
-        "positive": 2,
-        "negative": 1
+        "total": 1,
+        "positive": 1,
+        "negative": 0
       },
       "Flows/Ratings": {
-        "total": 4,
-        "positive": 2,
+        "total": 3,
+        "positive": 0,
         "negative": 0
       },
       "General": {
-        "total": 51,
-        "positive": 1,
-        "negative": 5
+        "total": 54,
+        "positive": 7,
+        "negative": 2
       },
       "HBM/AI/Nvidia": {
-        "total": 33,
-        "positive": 9,
-        "negative": 0
+        "total": 34,
+        "positive": 8,
+        "negative": 1
       },
       "Policy/Geopolitics": {
-        "total": 18,
-        "positive": 2,
-        "negative": 8
+        "total": 15,
+        "positive": 0,
+        "negative": 4
       }
     },
-    "tone_balance": -0.029
+    "tone_balance": 0.241
   },
   "tactical_score": {
-    "composite": -46.5,
+    "composite": -43.3,
     "regime": "防御偏空 / 左侧筑底观察 (Defensive Bearish)",
     "pillars": {
       "trend_price": -20.0,
       "volume_volatility": -6.0,
       "flows_buyback": -1.8,
       "cross_asset_adr": -10.4,
-      "news_policy": -8.3
+      "news_policy": -5.1
     }
   },
   "conservative_envelope": {
     "daily_vol_20d_pct": 3.48,
-    "horizon_1m_bear_krw": 901000.0,
-    "horizon_1m_base_low_krw": 989000.0,
-    "horizon_1m_base_high_krw": 1164000.0,
-    "horizon_1m_bull_krw": 1252000.0,
-    "horizon_3m_bear_krw": 746000.0,
-    "horizon_3m_base_low_krw": 913000.0,
-    "horizon_3m_base_high_krw": 1218000.0,
-    "horizon_3m_bull_krw": 1354000.0,
+    "horizon_1m_bear_krw": 905000.0,
+    "horizon_1m_base_low_krw": 992000.0,
+    "horizon_1m_base_high_krw": 1168000.0,
+    "horizon_1m_bull_krw": 1256000.0,
+    "horizon_3m_bear_krw": 752000.0,
+    "horizon_3m_base_low_krw": 919000.0,
+    "horizon_3m_base_high_krw": 1223000.0,
+    "horizon_3m_bull_krw": 1360000.0,
     "key_support_1_krw": 1003000.0,
     "key_resistance_ma20_krw": 1210000.0,
     "key_resistance_ma60_krw": 1269000.0

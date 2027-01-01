@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-31T08:28:57.960491+00:00",
+  "collected_at_utc": "2027-01-01T08:28:44.792928+00:00",
   "sources": {
     "naver_ohlcv": {
       "ok": true,
@@ -40,7 +40,7 @@
     },
     "news": {
       "ok": true,
-      "count": 124
+      "count": 126
     }
   },
   "cross_check_fchart_vs_trend": {
